@@ -1,78 +1,90 @@
 {
-    "CD Aguila - Fundacion F. Un Atleta": {
-        "Alt": 1.49,
-        "Üst": 1.78
+    "Atl La Paz - Atl Morelia": {
+        "Alt": 1.75,
+        "Üst": 1.51
     },
-    "Antigua - Deportivo Mixco": {
-        "Alt": 1.67,
+    "Birkenhead Utd AFC - Miramar Rangers": {
+        "Alt": 2.25,
+        "Üst": 3.58
+    },
+    "America - Monterrey": {
+        "Alt": 1.8,
         "Üst": 1.59
     },
-    "Dep. San Pedro - Dep. Guastatoya": {
+    "Portland Tim. - Dallas": {
+        "Alt": 2.39,
+        "Üst": 1.3
+    },
+    "Briobecca Urayasu - Tiamo Hirakata": {
+        "Alt": 1.65,
+        "Üst": 1.6
+    },
+    "Honda Lock - Azul Claro N.": {
+        "Alt": 1.6,
+        "Üst": 1.64
+    },
+    "J Lease - Maruyasu Okazaki": {
+        "Alt": 1.67,
+        "Üst": 1.58
+    },
+    "V. Hachinohe - Fujieda Myfc": {
+        "Alt": 1.46,
+        "Üst": 1.83
+    },
+    "R. Kumamoto - Osaka": {
         "Alt": 1.45,
         "Üst": 1.84
     },
-    "Malacateco - CD Marquense": {
-        "Alt": 1.45,
-        "Üst": 1.85
+    "Ulsan Hora - Jeonbuk": {
+        "Alt": 2.06,
+        "Üst": 1.42
     },
-    "Aurora - CSD Imperial": {
-        "Alt": 1.67,
-        "Üst": 1.57
+    "Cheonan City - Daegu": {
+        "Alt": 2.17,
+        "Üst": 1.29
     },
-    "Comunicacion - Xelaju": {
-        "Alt": 1.56,
-        "Üst": 1.68
+    "Jeonnam Dragons - S. S. Bluewings": {
+        "Alt": 2.14,
+        "Üst": 1.3
     },
-    "CD Suchitepequez - Municipal": {
-        "Alt": 1.47,
-        "Üst": 1.8
+    "Chungnam Asan - Busan I Park": {
+        "Alt": 1.7,
+        "Üst": 1.54
     },
-    "Coquimbo U. - Deportes Limache": {
+    "Gimpo Citizen - Hwaseong": {
         "Alt": 1.6,
         "Üst": 1.65
     },
-    "Guabira M. - U. de Vinto": {
-        "Alt": 2.06,
-        "Üst": 3.56
-    },
-    "Phila. Union - N. E. Revolution": {
-        "Alt": 2.26,
-        "Üst": 1.34
-    },
-    "Barcelona (Ekv) - SD Aucas": {
-        "Alt": 1.36,
-        "Üst": 2.0
-    },
-    "Deportes Quindio - Boca Juniors (Kol)": {
-        "Alt": 1.47,
-        "Üst": 1.82
-    },
-    "Dep. Madryn - Gimnasia Jujuy": {
-        "Alt": 1.46,
-        "Üst": 1.82
-    },
-    "V. Sarsfield - Independiente": {
-        "Alt": 1.43,
-        "Üst": 2.06
-    },
-    "Fortaleza CE - Criciuma": {
-        "Alt": 1.17,
-        "Üst": 2.62
-    },
-    "Unan Managua - Walter Ferretti": {
-        "Alt": 1.79,
-        "Üst": 3.43
-    },
-    "Auckland - Auckland City": {
-        "Alt": 1.89,
-        "Üst": 3.6
-    },
-    "Cincinnati - Nashville SC": {
-        "Alt": 2.11,
+    "Gyeongnam - Seoul E Land": {
+        "Alt": 1.91,
         "Üst": 1.41
     },
-    "Colo Colo - D. La Serena": {
-        "Alt": 2.23,
-        "Üst": 3.32
+    "Suwon City - Chungbuk Cheongju": {
+        "Alt": 2.06,
+        "Üst": 1.34
+    },
+    "Tokyo Musashino City - Grulla Morioka": {
+        "Alt": 1.61,
+        "Üst": 1.63
+    },
+    "M. Hollyhock - V Varen": {
+        "Alt": 1.54,
+        "Üst": 1.85
+    },
+    "Yokohama M. - Tokyo": {
+        "Alt": 1.83,
+        "Üst": 1.56
+    },
+    "Niigata - Ventforet": {
+        "Alt": 1.64,
+        "Üst": 1.6
+    },
+    "B. Akita - Yokohama": {
+        "Alt": 1.54,
+        "Üst": 1.7
+    },
+    "Iwata Jubilo - Tochigi City": {
+        "Alt": 2.09,
+        "Üst": 1.33
     }
 }
