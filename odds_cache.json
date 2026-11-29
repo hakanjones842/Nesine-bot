@@ -1,66 +1,74 @@
 {
-    "Wsc Hertha - Floridsdorfer": {
-        "Alt": 1.64,
-        "Üst": 1.6
+    "U. S. Gilloise - KAA Gent": {
+        "Alt": 1.76,
+        "Üst": 1.61
     },
-    "Meshakhte Tkibuli - Dinamo Tiflis": {
-        "Alt": 1.7,
-        "Üst": 3.43
+    "Sporting Hasselt - RFC Liege": {
+        "Alt": 2.28,
+        "Üst": 1.26
     },
-    "Central Western - Sham Shui Po SA": {
-        "Alt": 1.82,
-        "Üst": 3.6
+    "Viking - Valerenga": {
+        "Alt": 4.09,
+        "Üst": 1.06
     },
-    "Dagon - Yangon Utd": {
-        "Alt": 1.92,
-        "Üst": 3.42
+    "B. Dortmund - B. Leverkusen": {
+        "Alt": 2.54,
+        "Üst": 1.26
     },
-    "Orenburg - Rodina Moscow": {
-        "Alt": 1.67,
-        "Üst": 1.69
+    "Ingolstadt - Regensburg": {
+        "Alt": 2.14,
+        "Üst": 1.39
     },
-    "Schalke 04 U19 - Rot Weiss O. U19": {
-        "Alt": 1.81,
-        "Üst": 1.47
+    "SS Arezzo - AC Pisa": {
+        "Alt": 1.5,
+        "Üst": 1.92
     },
-    "B. Münih U19 - Munich 1860 U19": {
-        "Alt": 2.31,
+    "NEC Nijmegen - Twente": {
+        "Alt": 2.77,
         "Üst": 1.21
     },
-    "B. Dortmund U19 - F. Dusseldorf U19": {
-        "Alt": 2.51,
-        "Üst": 1.2
+    "Vitoria BA - Santos SP": {
+        "Alt": 1.95,
+        "Üst": 1.48
     },
-    "SC Escaldes - CE Carroi": {
-        "Alt": 1.74,
-        "Üst": 1.52
+    "Coritiba - Flamengo": {
+        "Alt": 1.72,
+        "Üst": 1.66
     },
-    "Neman Grodno - Gomel": {
-        "Alt": 1.54,
-        "Üst": 1.72
+    "AL Hilal (Sdn) - Horoya AC": {
+        "Alt": 1.44,
+        "Üst": 1.86
     },
-    "Torpedo Belaz Z. - Baranovich": {
-        "Alt": 1.69,
-        "Üst": 1.55
+    "USM Alger - AS Real Bamako": {
+        "Alt": 1.5,
+        "Üst": 1.76
     },
-    "Slavia Mozyr - Dinamo Brest": {
-        "Alt": 1.67,
-        "Üst": 1.57
+    "Inter Escaldes - CE Casa de Portugal": {
+        "Alt": 2.19,
+        "Üst": 3.57
     },
-    "RC Strasbourg A. U19 - Paris U19": {
+    "Club Aurora - Strongest": {
+        "Alt": 2.0,
+        "Üst": 1.36
+    },
+    "AL Ansar SC - Tripoli AC": {
         "Alt": 1.91,
         "Üst": 1.41
     },
-    "Granada B - Atl Mancha Real": {
-        "Alt": 1.52,
-        "Üst": 1.74
+    "AEK Athens - PAOK": {
+        "Alt": 1.72,
+        "Üst": 1.54
     },
-    "CD Guadalajara - CD Atletico Paso": {
-        "Alt": 1.76,
-        "Üst": 1.5
+    "J. Bialystok - Radomiak Radom": {
+        "Alt": 2.09,
+        "Üst": 1.33
     },
-    "Birzebbuga St. Peters - Gzira Utd": {
-        "Alt": 1.7,
-        "Üst": 1.55
+    "Murcia - UE Sant Andreu": {
+        "Alt": 1.47,
+        "Üst": 1.8
+    },
+    "Como 1907 - Juventus": {
+        "Alt": 1.79,
+        "Üst": 1.6
     }
 }
