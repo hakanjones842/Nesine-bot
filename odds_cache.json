@@ -1,74 +1,78 @@
 {
-    "U. S. Gilloise - KAA Gent": {
-        "Alt": 1.76,
-        "Üst": 1.61
+    "CD Guadalajara - Pachuca": {
+        "Alt": 1.78,
+        "Üst": 1.6
     },
-    "Sporting Hasselt - RFC Liege": {
-        "Alt": 2.28,
-        "Üst": 1.26
+    "Cruz Azul - Club Leon": {
+        "Alt": 1.9,
+        "Üst": 1.51
     },
-    "Viking - Valerenga": {
-        "Alt": 4.09,
-        "Üst": 1.06
+    "Administration Police - Muranga Seal": {
+        "Alt": 1.35,
+        "Üst": 2.03
     },
-    "B. Dortmund - B. Leverkusen": {
-        "Alt": 2.54,
-        "Üst": 1.26
+    "Kudrivka - Metalist 1925": {
+        "Alt": 2.02,
+        "Üst": 1.35
     },
-    "Ingolstadt - Regensburg": {
-        "Alt": 2.14,
-        "Üst": 1.39
+    "Besat Kermanshah - S Sazi Qeshm": {
+        "Alt": 1.17,
+        "Üst": 2.64
     },
-    "SS Arezzo - AC Pisa": {
-        "Alt": 1.5,
-        "Üst": 1.92
+    "Welwalu Adigrat - Ethiopia Nigd Bank": {
+        "Alt": 1.21,
+        "Üst": 3.44
     },
-    "NEC Nijmegen - Twente": {
-        "Alt": 2.77,
-        "Üst": 1.21
+    "FK Bokelj Kotor - FK Jezero Plav": {
+        "Alt": 3.89,
+        "Üst": 3.14
     },
-    "Vitoria BA - Santos SP": {
-        "Alt": 1.95,
-        "Üst": 1.48
+    "Mombasa Elite - Aps Bomet": {
+        "Alt": 1.35,
+        "Üst": 2.03
     },
-    "Coritiba - Flamengo": {
-        "Alt": 1.72,
-        "Üst": 1.66
+    "Mara Sugar - Kakamega Homeboyz": {
+        "Alt": 4.91,
+        "Üst": 3.35
     },
-    "AL Hilal (Sdn) - Horoya AC": {
-        "Alt": 1.44,
-        "Üst": 1.86
+    "KF Dukagjini - Ballkani": {
+        "Alt": 1.37,
+        "Üst": 1.99
     },
-    "USM Alger - AS Real Bamako": {
-        "Alt": 1.5,
-        "Üst": 1.76
-    },
-    "Inter Escaldes - CE Casa de Portugal": {
-        "Alt": 2.19,
-        "Üst": 3.57
-    },
-    "Club Aurora - Strongest": {
-        "Alt": 2.0,
-        "Üst": 1.36
-    },
-    "AL Ansar SC - Tripoli AC": {
-        "Alt": 1.91,
-        "Üst": 1.41
-    },
-    "AEK Athens - PAOK": {
+    "KF Drenica Skenderaj - KF Vushtrria": {
         "Alt": 1.72,
         "Üst": 1.54
     },
-    "J. Bialystok - Radomiak Radom": {
-        "Alt": 2.09,
-        "Üst": 1.33
+    "Songkhla - Muang Thong Utd": {
+        "Alt": 1.79,
+        "Üst": 1.48
     },
-    "Murcia - UE Sant Andreu": {
+    "AL Anwar - Al Zlfe": {
         "Alt": 1.47,
         "Üst": 1.8
     },
-    "Como 1907 - Juventus": {
-        "Alt": 1.79,
-        "Üst": 1.6
+    "Marek Dupnica - Fratria Varna": {
+        "Alt": 1.57,
+        "Üst": 1.68
+    },
+    "Mathare Utd - Gor Mahia": {
+        "Alt": 1.38,
+        "Üst": 1.96
+    },
+    "Metaloglobus - Cetate Suceava": {
+        "Alt": 1.72,
+        "Üst": 1.54
+    },
+    "AL Akhdood - Hajer Al Hasa": {
+        "Alt": 1.66,
+        "Üst": 1.59
+    },
+    "GOL Gohar - Fajr Sepasi": {
+        "Alt": 1.17,
+        "Üst": 1.19
+    },
+    "USM Khenchela - ES Setif": {
+        "Alt": 1.27,
+        "Üst": 2.25
     }
 }
