@@ -1,74 +1,82 @@
 {
-    "Manisa FK - Sebat SK": {
-        "Alt": 1.3,
-        "Üst": 3.91
+    "Psim Yogyakarta - Persikad Depok": {
+        "Alt": 3.33,
+        "Üst": 3.97
     },
-    "Myanmar (K) - Hong Kong (K)": {
-        "Alt": 2.32,
-        "Üst": 3.59
+    "Avustralya (K) - Kolombiya (K)": {
+        "Alt": 2.09,
+        "Üst": 3.32
     },
-    "FK Skopje - KF Shkendija Haracine": {
-        "Alt": 1.34,
-        "Üst": 3.23
-    },
-    "Avia Swidnik - Gornik Zabrze": {
-        "Alt": 1.96,
-        "Üst": 1.39
-    },
-    "Academico V. U23 - Santa Clara U23": {
-        "Alt": 2.13,
-        "Üst": 3.31
-    },
-    "CS Maritimo U23 - Farense U23": {
+    "Jeonbuk - Gamba Osaka": {
         "Alt": 1.86,
         "Üst": 1.44
     },
-    "Gil Vicente U23 - Torreense U23": {
-        "Alt": 1.5,
-        "Üst": 3.57
+    "CLB Viettel - Persib Bandung": {
+        "Alt": 1.7,
+        "Üst": 1.55
     },
-    "Ario Eslamshahr - N. Zamini Tehran": {
-        "Alt": 1.13,
-        "Üst": 1.6
+    "Seoul - Melbourne V.": {
+        "Alt": 1.89,
+        "Üst": 1.42
     },
-    "Mes Rafsanjan - Fard": {
-        "Alt": 1.34,
-        "Üst": 2.04
+    "Seoul E Land - Busan I Park": {
+        "Alt": 1.84,
+        "Üst": 1.45
     },
-    "Çin (K) - Arnavutluk (K)": {
-        "Alt": 3.56,
-        "Üst": 2.52
+    "Daegu - Hwaseong": {
+        "Alt": 1.88,
+        "Üst": 1.42
     },
-    "Nairea - Hetten": {
-        "Alt": 1.83,
-        "Üst": 1.46
+    "Migori Youth - 3K": {
+        "Alt": 3.64,
+        "Üst": 2.92
     },
-    "Balıkesirspor - İstanbulspor": {
-        "Alt": 1.64,
-        "Üst": 1.6
+    "Struga Trim - GFK Tikvesh 1930": {
+        "Alt": 1.67,
+        "Üst": 1.58
     },
-    "Farmel - Rans Cilegon": {
-        "Alt": 1.69,
-        "Üst": 1.56
+    "FK Shkendija - FK Arsimi 1973": {
+        "Alt": 3.59,
+        "Üst": 2.42
     },
-    "S. Wednesday U21 - Barnsley U21": {
-        "Alt": 3.15,
-        "Üst": 4.03
+    "Mashal Mubarek - FK Neftchi Fargona": {
+        "Alt": 3.42,
+        "Üst": 2.17
     },
-    "FK Bregalnica Stip - FK Sileks K.": {
-        "Alt": 1.48,
-        "Üst": 1.79
-    },
-    "Sırbistan (K) - Macaristan (K)": {
-        "Alt": 1.62,
-        "Üst": 1.61
-    },
-    "Beijing Guoan - Ratchaburi": {
-        "Alt": 2.39,
-        "Üst": 1.22
-    },
-    "Johor Darul - Daejeon Citizen": {
-        "Alt": 2.12,
+    "Legia Varşova II - Sandecja": {
+        "Alt": 2.13,
         "Üst": 1.31
+    },
+    "Dinamo Kiev - Levy Bereg Kiev": {
+        "Alt": 1.67,
+        "Üst": 1.58
+    },
+    "FK BSK Banja Luka - Siroki Brijeg": {
+        "Alt": 1.5,
+        "Üst": 1.77
+    },
+    "NK Slavonija Pozega - Hajduk Split": {
+        "Alt": 3.52,
+        "Üst": 1.88
+    },
+    "Nairobi Utd - Tusker": {
+        "Alt": 1.22,
+        "Üst": 3.5
+    },
+    "Vardar - FK Baskimi": {
+        "Alt": 3.65,
+        "Üst": 2.31
+    },
+    "Z Belgrade - Radnicki Nis": {
+        "Alt": 1.6,
+        "Üst": 1.65
+    },
+    "Karadağ (K) - Moldova (K)": {
+        "Alt": 3.44,
+        "Üst": 2.13
+    },
+    "Port - Kashima": {
+        "Alt": 2.26,
+        "Üst": 1.27
     }
 }
