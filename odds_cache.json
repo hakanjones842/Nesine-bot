@@ -1,90 +1,82 @@
 {
-    "Adelaide Utd - BG Pathum Utd": {
-        "Alt": 2.01,
-        "Üst": 1.34
+    "Preston Lions - Sydney Utd 58": {
+        "Alt": 1.66,
+        "Üst": 1.54
     },
-    "Shanghai S. - Preah Khan R. S.": {
-        "Alt": 2.34,
-        "Üst": 1.22
-    },
-    "Machida Zelvia - Tampines Rov.": {
-        "Alt": 1.14,
-        "Üst": 1.72
-    },
-    "Club Deportivo Aoiz - CD Beti Onak": {
-        "Alt": 1.58,
-        "Üst": 1.63
-    },
-    "G. Leczna - Wisla Plock": {
-        "Alt": 1.61,
-        "Üst": 1.59
-    },
-    "FK Agmk - Andijon": {
-        "Alt": 1.63,
-        "Üst": 1.58
-    },
-    "Bunyodkor - Qizilqum Zarafshon": {
-        "Alt": 1.6,
-        "Üst": 1.6
-    },
-    "Lokomotiv Taşkent - FK Buxoro": {
+    "Persik Kediri - Farmel": {
         "Alt": 1.9,
         "Üst": 1.39
     },
-    "Xorazm Fk Urganch - Nasaf": {
-        "Alt": 1.49,
-        "Üst": 1.72
+    "Bali Utd - PSM Makassar": {
+        "Alt": 1.65,
+        "Üst": 3.32
     },
-    "N. Namangan - Kokand 1912": {
-        "Alt": 1.84,
-        "Üst": 1.41
-    },
-    "PFK Dinamo Samarqand - Surkhon Termez": {
-        "Alt": 1.72,
-        "Üst": 1.5
-    },
-    "Kansanshi Dynamos - Power Dynamos": {
-        "Alt": 1.5,
-        "Üst": 2.98
-    },
-    "Kitchee SC - Kuching FA": {
+    "Meshakhte Tkibuli - Gagra": {
         "Alt": 1.92,
         "Üst": 1.37
     },
-    "Phnom Penh Crown - Gangwon": {
-        "Alt": 1.9,
+    "Dila Gori - Spaeri": {
+        "Alt": 1.99,
+        "Üst": 1.35
+    },
+    "Tokyo - Kawasaki Frontale": {
+        "Alt": 2.23,
+        "Üst": 1.33
+    },
+    "Slavya Sofya - Botev Vratsa": {
+        "Alt": 1.33,
+        "Üst": 2.02
+    },
+    "Myanmar (K) - Hong Kong (K)": {
+        "Alt": 2.41,
         "Üst": 1.39
     },
-    "Shabab AL Sahel - Tripoli AC": {
-        "Alt": 1.37,
-        "Üst": 1.92
+    "AL Shorta - Duhok": {
+        "Alt": 1.54,
+        "Üst": 1.66
     },
-    "Nejmeh SC - Reyady Abaseya": {
-        "Alt": 1.84,
-        "Üst": 1.42
+    "Marbelli - Motril": {
+        "Alt": 1.35,
+        "Üst": 1.99
     },
-    "Farco - Ismaily Sc": {
-        "Alt": 3.1,
-        "Üst": 2.89
-    },
-    "El Mansurah - El Sekka El Hadid": {
-        "Alt": 3.33,
-        "Üst": 3.09
-    },
-    "Team Cairo - AL Nasr Cairo": {
-        "Alt": 1.29,
-        "Üst": 3.29
-    },
-    "Kahrabaa Ismailia - Haras Hodood": {
-        "Alt": 3.66,
-        "Üst": 3.04
-    },
-    "Maan - AL Sarhan": {
+    "Tabora Utd - Polisi Tanzania": {
         "Alt": 1.47,
         "Üst": 1.77
     },
-    "Jerash - Amman": {
-        "Alt": 1.51,
-        "Üst": 1.71
+    "TP HO Chi Minh - Nam Dinh": {
+        "Alt": 1.54,
+        "Üst": 1.67
+    },
+    "Odisha - Bengaluru": {
+        "Alt": 1.72,
+        "Üst": 1.5
+    },
+    "Çin (K) - Malavi (K)": {
+        "Alt": 2.25,
+        "Üst": 3.73
+    },
+    "AL Safa - Nairea": {
+        "Alt": 1.8,
+        "Üst": 1.44
+    },
+    "Bhayangkara - Persija Jakarta": {
+        "Alt": 1.83,
+        "Üst": 1.43
+    },
+    "Dewa Utd - Madura Utd": {
+        "Alt": 1.71,
+        "Üst": 3.28
+    },
+    "NK Jarun Zagreb - Uljanik": {
+        "Alt": 1.73,
+        "Üst": 1.49
+    },
+    "NK Uskok - NK Radnik Krizevci": {
+        "Alt": 1.76,
+        "Üst": 1.47
+    },
+    "Hrvace - HNK Cibalia Vinkovci": {
+        "Alt": 1.42,
+        "Üst": 1.84
     }
 }
