@@ -1,27 +1,23 @@
 {
-    "U. Deportes - Huancayo": {
-        "Alt": 1.67,
-        "Üst": 1.53
-    },
     "Broad. Magic - South Melbourne": {
-        "Alt": 2.22,
-        "Üst": 1.25
+        "Alt": 1.96,
+        "Üst": 1.35
     },
     "Grulla Morioka - Briobecca Urayasu": {
+        "Alt": 1.5,
+        "Üst": 1.72
+    },
+    "Vonds Ichihara - Verspah Oita": {
         "Alt": 1.54,
         "Üst": 1.67
     },
-    "Vonds Ichihara - Verspah Oita": {
-        "Alt": 1.65,
-        "Üst": 1.56
-    },
     "JEF Utd - Kashima": {
-        "Alt": 1.78,
-        "Üst": 1.57
+        "Alt": 1.75,
+        "Üst": 1.59
     },
     "Jeju Utd - Bucheon": {
-        "Alt": 1.63,
-        "Üst": 1.71
+        "Alt": 1.68,
+        "Üst": 1.65
     },
     "Anyang - Gwangju": {
         "Alt": 1.86,
@@ -44,8 +40,8 @@
         "Üst": 1.44
     },
     "Fujieda Myfc - B. Akita": {
-        "Alt": 1.37,
-        "Üst": 1.94
+        "Alt": 1.35,
+        "Üst": 1.97
     },
     "T. Vortis - Iwata Jubilo": {
         "Alt": 1.44,
@@ -68,27 +64,43 @@
         "Üst": 1.42
     },
     "Matsumoto Y. - Kochi Utd SC": {
-        "Alt": 1.54,
-        "Üst": 1.66
+        "Alt": 1.52,
+        "Üst": 1.7
     },
     "SC Sagamihara - Thespakusatsu G.": {
         "Alt": 1.89,
         "Üst": 1.39
     },
     "G. Kitakyushu - Tochigi": {
-        "Alt": 1.54,
-        "Üst": 1.66
+        "Alt": 1.47,
+        "Üst": 1.76
     },
     "Cerezo Osaka - M. Hollyhock": {
         "Alt": 1.83,
         "Üst": 1.53
     },
     "V Varen - Shimizu": {
-        "Alt": 1.5,
-        "Üst": 1.87
+        "Alt": 1.47,
+        "Üst": 1.9
     },
     "Japonya (K) - Brezilya (K)": {
-        "Alt": 3.25,
-        "Üst": 3.67
+        "Alt": 1.99,
+        "Üst": 1.34
+    },
+    "Seoul E Land - Daegu": {
+        "Alt": 1.86,
+        "Üst": 1.41
+    },
+    "Davao Aguilas - DH Cebu": {
+        "Alt": 1.34,
+        "Üst": 3.69
+    },
+    "Persijap Jepara - Arema": {
+        "Alt": 1.77,
+        "Üst": 1.47
+    },
+    "W. S. Wanderers - Perth Glory": {
+        "Alt": 2.44,
+        "Üst": 1.26
     }
 }
