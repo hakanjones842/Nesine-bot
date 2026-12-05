@@ -1,106 +1,90 @@
 {
-    "Broad. Magic - South Melbourne": {
-        "Alt": 1.96,
-        "Üst": 1.35
+    "Amed Sportif - Alanyaspor": {
+        "Alt": 1.9,
+        "Üst": 1.48
     },
-    "Grulla Morioka - Briobecca Urayasu": {
-        "Alt": 1.5,
-        "Üst": 1.72
+    "Manisa FK - Bandırmaspor": {
+        "Alt": 1.57,
+        "Üst": 1.64
     },
-    "Vonds Ichihara - Verspah Oita": {
-        "Alt": 1.54,
-        "Üst": 1.67
-    },
-    "JEF Utd - Kashima": {
-        "Alt": 1.75,
-        "Üst": 1.59
-    },
-    "Jeju Utd - Bucheon": {
-        "Alt": 1.68,
-        "Üst": 1.65
-    },
-    "Anyang - Gwangju": {
-        "Alt": 1.86,
-        "Üst": 1.51
-    },
-    "Gimcheon S. - Pohang S.": {
-        "Alt": 1.55,
-        "Üst": 1.79
-    },
-    "Urawa Red - Nagoya": {
-        "Alt": 1.96,
-        "Üst": 1.45
-    },
-    "Tokyo Verdy - Kyoto Sanga": {
-        "Alt": 1.41,
-        "Üst": 2.02
-    },
-    "Tochigi City - Tegevajaro Mi.": {
-        "Alt": 1.8,
-        "Üst": 1.44
-    },
-    "Fujieda Myfc - B. Akita": {
-        "Alt": 1.35,
-        "Üst": 1.97
-    },
-    "T. Vortis - Iwata Jubilo": {
-        "Alt": 1.44,
-        "Üst": 1.81
-    },
-    "Sapporo - Niigata": {
-        "Alt": 1.52,
-        "Üst": 1.7
-    },
-    "Ventforet - Sagan Tosu": {
-        "Alt": 1.7,
-        "Üst": 1.52
-    },
-    "Yokohama - V. Hachinohe": {
-        "Alt": 1.47,
-        "Üst": 1.77
-    },
-    "Gifu - MIO Biwako Shiga": {
-        "Alt": 1.83,
-        "Üst": 1.42
-    },
-    "Matsumoto Y. - Kochi Utd SC": {
-        "Alt": 1.52,
-        "Üst": 1.7
-    },
-    "SC Sagamihara - Thespakusatsu G.": {
-        "Alt": 1.89,
-        "Üst": 1.39
-    },
-    "G. Kitakyushu - Tochigi": {
-        "Alt": 1.47,
-        "Üst": 1.76
-    },
-    "Cerezo Osaka - M. Hollyhock": {
-        "Alt": 1.83,
-        "Üst": 1.53
-    },
-    "V Varen - Shimizu": {
-        "Alt": 1.47,
-        "Üst": 1.9
-    },
-    "Japonya (K) - Brezilya (K)": {
-        "Alt": 1.99,
+    "Santander - Dep. La Coruna": {
+        "Alt": 2.2,
         "Üst": 1.34
     },
-    "Seoul E Land - Daegu": {
-        "Alt": 1.86,
-        "Üst": 1.41
+    "Orlando Pirates - RSB Berkane": {
+        "Alt": 1.23,
+        "Üst": 2.27
     },
-    "Davao Aguilas - DH Cebu": {
-        "Alt": 1.34,
-        "Üst": 3.69
+    "Red Arrows - Maniema Union": {
+        "Alt": 1.24,
+        "Üst": 2.26
     },
-    "Persijap Jepara - Arema": {
+    "Black Star - CR Belouizdad": {
+        "Alt": 1.29,
+        "Üst": 2.12
+    },
+    "Verl - Ingolstadt": {
+        "Alt": 2.32,
+        "Üst": 1.29
+    },
+    "Stuttgart II - Grossaspach": {
+        "Alt": 2.46,
+        "Üst": 1.26
+    },
+    "Fortuna Köln - H. Rostock": {
+        "Alt": 1.79,
+        "Üst": 1.55
+    },
+    "Würzburg - Viktoria Köln": {
+        "Alt": 2.21,
+        "Üst": 1.34
+    },
+    "Meppen - Weiss Essen": {
+        "Alt": 2.1,
+        "Üst": 1.38
+    },
+    "VfL Bochum II - Gutersloh 2000": {
         "Alt": 1.77,
         "Üst": 1.47
     },
-    "W. S. Wanderers - Perth Glory": {
-        "Alt": 2.44,
-        "Üst": 1.26
+    "Sportfreunde - Oberhausen": {
+        "Alt": 3.4,
+        "Üst": 2.14
+    },
+    "B. M. Gladbach II - SC Paderborn 07 II": {
+        "Alt": 2.73,
+        "Üst": 3.6
+    },
+    "Frankfurt 1899 - Mainz 05 II": {
+        "Alt": 2.57,
+        "Üst": 3.42
+    },
+    "Homburg Saar - SGV Freiberg": {
+        "Alt": 1.94,
+        "Üst": 1.36
+    },
+    "Sandhausen - Barockstadt": {
+        "Alt": 1.64,
+        "Üst": 1.57
+    },
+    "Hannoverscher - VfB Oldenburg": {
+        "Alt": 2.15,
+        "Üst": 3.34
+    },
+    "Weiss Erfurt - Hallescher": {
+        "Alt": 2.84,
+        "Üst": 3.54
+    },
+    "CSKA 1948 Sofia - Loko Sofya": {
+        "Alt": 1.88,
+        "Üst": 1.4
+    },
+    "Wa Mostaganem - GC Mascara": {
+        "Alt": 5.33,
+        "Üst": 3.53
+    },
+    "JSM Tiaret - MC EL Bayadh": {
+        "Alt": 1.41,
+        "Üst": 1.84
     }
 }
