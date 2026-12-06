@@ -1,94 +1,90 @@
 {
-    "Cruz Azul - D. Toluca": {
-        "Alt": 2.14,
-        "Üst": 1.36
+    "Erzurumspor FK - Kocaelispor": {
+        "Alt": 1.36,
+        "Üst": 2.14
     },
-    "Maruyasu Okazaki - Tokyo Musashino City": {
-        "Alt": 1.56,
-        "Üst": 1.65
+    "Kayserispor - Bodrum FK": {
+        "Alt": 1.91,
+        "Üst": 1.38
     },
-    "Okinawa SV - Yscc Yokohama": {
-        "Alt": 2.0,
-        "Üst": 1.34
+    "Batman Petrol - A. Keçiörengücü": {
+        "Alt": 2.02,
+        "Üst": 1.33
     },
-    "Veertien Mie - Reinmeer Aomori": {
+    "Shamakhi FK - FK Kapaz": {
         "Alt": 1.52,
         "Üst": 1.7
     },
-    "Tiamo Hirakata - Honda Lock": {
-        "Alt": 2.91,
-        "Üst": 3.52
-    },
-    "Criacao Shinjuku - J Lease": {
-        "Alt": 1.46,
-        "Üst": 1.78
-    },
-    "M. Yamagata - Iwaki": {
-        "Alt": 1.64,
-        "Üst": 1.57
-    },
-    "AC N. Parceiro - Z. Kanazawa": {
-        "Alt": 1.74,
-        "Üst": 1.48
-    },
-    "Gangwon - Seoul": {
-        "Alt": 1.78,
-        "Üst": 1.57
-    },
-    "Daejeon Citizen - Ulsan Hora": {
-        "Alt": 2.08,
-        "Üst": 1.39
-    },
-    "Jeonbuk - Incheon Utd": {
-        "Alt": 1.78,
-        "Üst": 1.57
-    },
-    "Azul Claro N. - Honda": {
-        "Alt": 1.41,
-        "Üst": 1.86
-    },
-    "S. Hiroshima - Vissel Kobe": {
-        "Alt": 2.02,
-        "Üst": 1.42
-    },
-    "Kat. Toyama - Omiya Ardija": {
-        "Alt": 2.26,
-        "Üst": 1.24
-    },
-    "Sendai - S. Bellmare": {
-        "Alt": 1.75,
-        "Üst": 1.47
-    },
-    "Gainare Tottori - Kagoshima Utd": {
-        "Alt": 1.9,
-        "Üst": 1.39
-    },
-    "Kamatamare S. - Fukushima Utd": {
-        "Alt": 1.96,
+    "Metz U19 - Clermont Foot U19": {
+        "Alt": 1.98,
         "Üst": 1.35
     },
-    "Nara Club - Osaka": {
-        "Alt": 1.97,
-        "Üst": 1.35
+    "Real Sociedad U19 - Dep. Alaves U19": {
+        "Alt": 2.78,
+        "Üst": 3.51
     },
-    "Renofa Y. - R. Kumamoto": {
+    "RC Alcobendas - Fuenlabrada": {
+        "Alt": 1.67,
+        "Üst": 1.53
+    },
+    "Torrellano - SC Torrevieja": {
+        "Alt": 1.5,
+        "Üst": 1.72
+    },
+    "CD Eldense B - Crevillente Deportivo": {
+        "Alt": 1.49,
+        "Üst": 1.73
+    },
+    "Getafe B - Real Madrid C": {
+        "Alt": 1.45,
+        "Üst": 1.79
+    },
+    "Ucam Murcia - UD Poblense": {
+        "Alt": 1.63,
+        "Üst": 1.58
+    },
+    "Tainan City - AC Taipei": {
+        "Alt": 1.71,
+        "Üst": 1.51
+    },
+    "Arda Kardzha - Dunav 2010": {
         "Alt": 1.55,
         "Üst": 1.66
     },
-    "Ehime - Ryukyu": {
-        "Alt": 3.23,
-        "Üst": 3.68
+    "Fundacio Esportiva G. - Montcada": {
+        "Alt": 1.74,
+        "Üst": 1.49
     },
-    "Resources Capital - Yuen Long": {
-        "Alt": 1.58,
-        "Üst": 3.7
+    "Shanghai Port - Yunnan Yukun": {
+        "Alt": 2.56,
+        "Üst": 1.17
     },
-    "Sydney - Melbourne V.": {
-        "Alt": 1.82,
-        "Üst": 1.53
+    "Trival U19 - Las Rozas U19": {
+        "Alt": 1.75,
+        "Üst": 1.47
     },
-    "Gamba Osaka - Yokohama M.": {
-        "Alt": 1.96,
-        "Üst": 1.45
+    "Elche U19 - Cartagena U19": {
+        "Alt": 2.45,
+        "Üst": 3.59
+    },
+    "Sevilla U19 - UD Tomares U19": {
+        "Alt": 3.69,
+        "Üst": 1.79
+    },
+    "CD Utrera U19 - San Felix U19": {
+        "Alt": 1.95,
+        "Üst": 1.36
+    },
+    "Malaga U19 - Arenas Armilla CD U19": {
+        "Alt": 3.89,
+        "Üst": 1.64
+    },
+    "Ath. Bilbao U19 - Danok Bat U19": {
+        "Alt": 3.48,
+        "Üst": 1.9
+    },
+    "UC Ceares - Praviano": {
+        "Alt": 1.42,
+        "Üst": 1.83
     }
 }
