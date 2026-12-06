@@ -1,74 +1,6 @@
 {
-    "SD Aucas - Uni. Catolica": {
-        "Alt": 1.51,
-        "Üst": 1.71
-    },
-    "LDU Quito - Independiente D.": {
-        "Alt": 1.57,
-        "Üst": 1.64
-    },
-    "Dep. Tachira - Carabobo": {
-        "Alt": 1.48,
-        "Üst": 1.74
-    },
-    "Fundacion F. Un Atleta - Angel Firpo": {
-        "Alt": 1.45,
-        "Üst": 1.8
-    },
-    "CA Bucaramanga - Millonarios": {
-        "Alt": 1.41,
-        "Üst": 1.86
-    },
-    "Deport Cali - America De Cali": {
-        "Alt": 4.35,
-        "Üst": 3.23
-    },
-    "Managua - Unan Managua": {
-        "Alt": 3.77,
-        "Üst": 2.07
-    },
-    "Nacional - CA Juventud De Las Piedras": {
-        "Alt": 1.45,
-        "Üst": 1.78
-    },
-    "N. E. Revolution - Columbus Cr.": {
-        "Alt": 1.67,
-        "Üst": 1.65
-    },
-    "Motagua - Lobos Upnfm": {
-        "Alt": 1.88,
-        "Üst": 1.4
-    },
-    "Wellington Oly. - Napier City R.": {
-        "Alt": 2.49,
-        "Üst": 3.65
-    },
-    "Auckland City - Ferrymead Bays": {
-        "Alt": 3.48,
-        "Üst": 1.83
-    },
-    "Miramar Rangers - Wellington P. 2": {
-        "Alt": 2.12,
-        "Üst": 3.64
-    },
-    "Eastern Suburbs - Auckland": {
-        "Alt": 2.1,
-        "Üst": 3.52
-    },
-    "Auckland Utd - Birkenhead Utd AFC": {
-        "Alt": 1.65,
-        "Üst": 3.58
-    },
-    "Wellington P. - Adelaide Utd": {
-        "Alt": 2.21,
-        "Üst": 1.34
-    },
-    "CD Fas - Metapan": {
-        "Alt": 1.55,
-        "Üst": 1.65
-    },
     "Cruz Azul - D. Toluca": {
-        "Alt": 2.13,
+        "Alt": 2.14,
         "Üst": 1.36
     },
     "Maruyasu Okazaki - Tokyo Musashino City": {
@@ -80,7 +12,83 @@
         "Üst": 1.34
     },
     "Veertien Mie - Reinmeer Aomori": {
-        "Alt": 1.54,
-        "Üst": 1.67
+        "Alt": 1.52,
+        "Üst": 1.7
+    },
+    "Tiamo Hirakata - Honda Lock": {
+        "Alt": 2.91,
+        "Üst": 3.52
+    },
+    "Criacao Shinjuku - J Lease": {
+        "Alt": 1.46,
+        "Üst": 1.78
+    },
+    "M. Yamagata - Iwaki": {
+        "Alt": 1.64,
+        "Üst": 1.57
+    },
+    "AC N. Parceiro - Z. Kanazawa": {
+        "Alt": 1.74,
+        "Üst": 1.48
+    },
+    "Gangwon - Seoul": {
+        "Alt": 1.78,
+        "Üst": 1.57
+    },
+    "Daejeon Citizen - Ulsan Hora": {
+        "Alt": 2.08,
+        "Üst": 1.39
+    },
+    "Jeonbuk - Incheon Utd": {
+        "Alt": 1.78,
+        "Üst": 1.57
+    },
+    "Azul Claro N. - Honda": {
+        "Alt": 1.41,
+        "Üst": 1.86
+    },
+    "S. Hiroshima - Vissel Kobe": {
+        "Alt": 2.02,
+        "Üst": 1.42
+    },
+    "Kat. Toyama - Omiya Ardija": {
+        "Alt": 2.26,
+        "Üst": 1.24
+    },
+    "Sendai - S. Bellmare": {
+        "Alt": 1.75,
+        "Üst": 1.47
+    },
+    "Gainare Tottori - Kagoshima Utd": {
+        "Alt": 1.9,
+        "Üst": 1.39
+    },
+    "Kamatamare S. - Fukushima Utd": {
+        "Alt": 1.96,
+        "Üst": 1.35
+    },
+    "Nara Club - Osaka": {
+        "Alt": 1.97,
+        "Üst": 1.35
+    },
+    "Renofa Y. - R. Kumamoto": {
+        "Alt": 1.55,
+        "Üst": 1.66
+    },
+    "Ehime - Ryukyu": {
+        "Alt": 3.23,
+        "Üst": 3.68
+    },
+    "Resources Capital - Yuen Long": {
+        "Alt": 1.58,
+        "Üst": 3.7
+    },
+    "Sydney - Melbourne V.": {
+        "Alt": 1.82,
+        "Üst": 1.53
+    },
+    "Gamba Osaka - Yokohama M.": {
+        "Alt": 1.96,
+        "Üst": 1.45
     }
 }
