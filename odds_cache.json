@@ -1,35 +1,19 @@
 {
-    "Rosario C. - Boca Juniors": {
-        "Alt": 1.36,
-        "Üst": 2.14
-    },
-    "CD Guadalajara - Monterrey": {
-        "Alt": 1.7,
-        "Üst": 1.63
-    },
-    "Dagon - Chinland": {
-        "Alt": 2.3,
-        "Üst": 3.72
-    },
-    "Yangon Royals - Ispe": {
-        "Alt": 3.71,
-        "Üst": 2.32
-    },
     "Araz Nakhchivan PFK - Karabağ": {
-        "Alt": 1.55,
-        "Üst": 3.5
+        "Alt": 2.46,
+        "Üst": 1.57
     },
     "Atl Madrid B - Rayo Majadah": {
-        "Alt": 1.84,
-        "Üst": 1.42
+        "Alt": 1.79,
+        "Üst": 1.45
     },
     "KF Shkendija Haracine - Vardar": {
-        "Alt": 1.5,
-        "Üst": 1.72
+        "Alt": 1.44,
+        "Üst": 1.81
     },
     "Gil Vicente U23 - Leixoes U23": {
-        "Alt": 1.19,
-        "Üst": 1.1
+        "Alt": 3.9,
+        "Üst": 3.85
     },
     "Veres Rivne - Levy Bereg Kiev": {
         "Alt": 1.38,
@@ -40,24 +24,24 @@
         "Üst": 1.38
     },
     "SHB Da Nang - CLB Viettel": {
-        "Alt": 1.35,
-        "Üst": 1.99
+        "Alt": 1.33,
+        "Üst": 2.02
     },
     "Fard - Foolad Khuzestan B": {
         "Alt": 1.2,
         "Üst": 1.14
     },
     "KF Drita - KF Dukagjini": {
-        "Alt": 1.59,
-        "Üst": 1.61
+        "Alt": 1.44,
+        "Üst": 1.81
     },
     "Prishtina - SC Gjilani": {
-        "Alt": 1.53,
-        "Üst": 1.68
+        "Alt": 1.48,
+        "Üst": 1.74
     },
     "GFK Tikvesh 1930 - FK Sileks K.": {
-        "Alt": 1.41,
-        "Üst": 1.85
+        "Alt": 1.47,
+        "Üst": 1.78
     },
     "Radnicki Nis - FK IMT Novi Beograd": {
         "Alt": 1.47,
@@ -70,5 +54,9 @@
     "Al Zlfe - Damac": {
         "Alt": 1.53,
         "Üst": 1.68
+    },
+    "FK Vora - Af Elbasani": {
+        "Alt": 1.53,
+        "Üst": 1.69
     }
 }
