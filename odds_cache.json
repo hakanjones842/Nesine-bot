@@ -1,62 +1,94 @@
 {
-    "Araz Nakhchivan PFK - Karabağ": {
-        "Alt": 2.46,
-        "Üst": 1.57
+    "Blooming - Real Potosi": {
+        "Alt": 1.86,
+        "Üst": 1.41
     },
-    "Atl Madrid B - Rayo Majadah": {
+    "Independiente P. - Strongest": {
+        "Alt": 2.26,
+        "Üst": 1.34
+    },
+    "Racing Utd - Cavalier": {
+        "Alt": 1.85,
+        "Üst": 1.41
+    },
+    "PSM Makassar - Persik Kediri": {
         "Alt": 1.79,
         "Üst": 1.45
     },
-    "KF Shkendija Haracine - Vardar": {
-        "Alt": 1.44,
-        "Üst": 1.81
+    "Cd Pozoblanco - Chiclana": {
+        "Alt": 1.6,
+        "Üst": 1.6
     },
-    "Gil Vicente U23 - Leixoes U23": {
-        "Alt": 3.9,
-        "Üst": 3.85
+    "CD Utrera - CD Egabrense": {
+        "Alt": 1.72,
+        "Üst": 1.5
     },
-    "Veres Rivne - Levy Bereg Kiev": {
+    "Atl Onubense - Dos Hermanas 1971": {
+        "Alt": 1.87,
+        "Üst": 1.4
+    },
+    "RB Linense - Xerez Deportivo": {
+        "Alt": 1.37,
+        "Üst": 1.93
+    },
+    "Cordoba B - Real Betis C": {
+        "Alt": 1.61,
+        "Üst": 1.59
+    },
+    "Ath Bilbao (K) - Deportivo Alaves (K)": {
+        "Alt": 1.61,
+        "Üst": 1.59
+    },
+    "Moreirense U23 - Farense U23": {
+        "Alt": 1.85,
+        "Üst": 1.41
+    },
+    "Barcelona U19 - Man. City U19": {
+        "Alt": 2.82,
+        "Üst": 1.12
+    },
+    "Viking FK U19 - Feyenoord U19": {
+        "Alt": 2.75,
+        "Üst": 1.13
+    },
+    "Churriana de la Vega - Atl Mancha Real": {
+        "Alt": 1.08,
+        "Üst": 1.12
+    },
+    "Benevento - Padova": {
+        "Alt": 1.75,
+        "Üst": 1.59
+    },
+    "Farmel - Persija Jakarta": {
+        "Alt": 1.73,
+        "Üst": 3.4
+    },
+    "Madura Utd - Bali Utd": {
+        "Alt": 1.47,
+        "Üst": 3.56
+    },
+    "L. Las Planas (K) - Valencia (K)": {
+        "Alt": 1.62,
+        "Üst": 1.59
+    },
+    "Mladost DG - FK Otrant Olympic U.": {
+        "Alt": 1.71,
+        "Üst": 1.51
+    },
+    "AL Raed - AL Bukayriyah": {
+        "Alt": 1.58,
+        "Üst": 1.63
+    },
+    "AL Jabalain - AL Jandal": {
+        "Alt": 1.77,
+        "Üst": 1.47
+    },
+    "AL Ansar SC - Al Ahed": {
+        "Alt": 1.76,
+        "Üst": 1.47
+    },
+    "Wigan Ath U21 - Peterborough Utd U21": {
         "Alt": 1.38,
-        "Üst": 1.92
-    },
-    "Zorya Luhansk - Kudrivka": {
-        "Alt": 1.91,
-        "Üst": 1.38
-    },
-    "SHB Da Nang - CLB Viettel": {
-        "Alt": 1.33,
-        "Üst": 2.02
-    },
-    "Fard - Foolad Khuzestan B": {
-        "Alt": 1.2,
-        "Üst": 1.14
-    },
-    "KF Drita - KF Dukagjini": {
-        "Alt": 1.44,
-        "Üst": 1.81
-    },
-    "Prishtina - SC Gjilani": {
-        "Alt": 1.48,
-        "Üst": 1.74
-    },
-    "GFK Tikvesh 1930 - FK Sileks K.": {
-        "Alt": 1.47,
-        "Üst": 1.78
-    },
-    "Radnicki Nis - FK IMT Novi Beograd": {
-        "Alt": 1.47,
-        "Üst": 1.75
-    },
-    "Prachuap - BG Pathum Utd": {
-        "Alt": 1.51,
-        "Üst": 1.71
-    },
-    "Al Zlfe - Damac": {
-        "Alt": 1.53,
-        "Üst": 1.68
-    },
-    "FK Vora - Af Elbasani": {
-        "Alt": 1.53,
-        "Üst": 1.69
+        "Üst": 4.19
     }
 }
