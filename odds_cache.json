@@ -1,78 +1,74 @@
 {
-    "Nouadhibou - Esperance T.": {
-        "Alt": 1.34,
-        "Üst": 2.0
+    "Rosario C. - Boca Juniors": {
+        "Alt": 1.36,
+        "Üst": 2.14
     },
-    "Ordino - CE Carroi": {
-        "Alt": 1.62,
-        "Üst": 1.59
-    },
-    "Gremio P. - Palmeiras SP": {
-        "Alt": 1.37,
-        "Üst": 2.12
-    },
-    "CD Cuenca - Delfin": {
-        "Alt": 1.49,
-        "Üst": 1.73
-    },
-    "CD Tecnico Uni. - Orense SC": {
-        "Alt": 4.15,
-        "Üst": 3.2
-    },
-    "Pontevedra - Unionistas": {
-        "Alt": 1.41,
-        "Üst": 1.84
-    },
-    "I. Eivissa - Gimnastic": {
-        "Alt": 1.57,
-        "Üst": 1.64
-    },
-    "AC Milan - Parma": {
-        "Alt": 2.01,
-        "Üst": 1.42
-    },
-    "Marsilya - Nice": {
-        "Alt": 1.98,
-        "Üst": 1.44
-    },
-    "Atl Madrid - Real Betis": {
-        "Alt": 2.01,
-        "Üst": 1.42
-    },
-    "Arsenal Sarandi - Dep. Armenio": {
-        "Alt": 3.48,
-        "Üst": 2.96
-    },
-    "Guabira M. - Academia del Balompie": {
-        "Alt": 1.71,
-        "Üst": 3.61
-    },
-    "Club Bolivar - Club Aurora": {
-        "Alt": 2.25,
-        "Üst": 3.49
-    },
-    "Fus Rabat - I. Tanger": {
-        "Alt": 1.25,
-        "Üst": 2.22
-    },
-    "Girona - Real Valladolid": {
-        "Alt": 1.76,
-        "Üst": 1.58
-    },
-    "Montego Bay Utd - Treasure Beach": {
-        "Alt": 3.53,
-        "Üst": 2.03
-    },
-    "Tru Juice - Arnett Gardens": {
-        "Alt": 2.78,
-        "Üst": 3.49
-    },
-    "Tivoli Gardens - Waterhouse": {
+    "CD Guadalajara - Monterrey": {
         "Alt": 1.7,
-        "Üst": 1.52
+        "Üst": 1.63
     },
-    "CD Mafra - Atletico CP": {
-        "Alt": 1.44,
-        "Üst": 1.81
+    "Dagon - Chinland": {
+        "Alt": 2.3,
+        "Üst": 3.72
+    },
+    "Yangon Royals - Ispe": {
+        "Alt": 3.71,
+        "Üst": 2.32
+    },
+    "Araz Nakhchivan PFK - Karabağ": {
+        "Alt": 1.55,
+        "Üst": 3.5
+    },
+    "Atl Madrid B - Rayo Majadah": {
+        "Alt": 1.84,
+        "Üst": 1.42
+    },
+    "KF Shkendija Haracine - Vardar": {
+        "Alt": 1.5,
+        "Üst": 1.72
+    },
+    "Gil Vicente U23 - Leixoes U23": {
+        "Alt": 1.19,
+        "Üst": 1.1
+    },
+    "Veres Rivne - Levy Bereg Kiev": {
+        "Alt": 1.38,
+        "Üst": 1.92
+    },
+    "Zorya Luhansk - Kudrivka": {
+        "Alt": 1.91,
+        "Üst": 1.38
+    },
+    "SHB Da Nang - CLB Viettel": {
+        "Alt": 1.35,
+        "Üst": 1.99
+    },
+    "Fard - Foolad Khuzestan B": {
+        "Alt": 1.2,
+        "Üst": 1.14
+    },
+    "KF Drita - KF Dukagjini": {
+        "Alt": 1.59,
+        "Üst": 1.61
+    },
+    "Prishtina - SC Gjilani": {
+        "Alt": 1.53,
+        "Üst": 1.68
+    },
+    "GFK Tikvesh 1930 - FK Sileks K.": {
+        "Alt": 1.41,
+        "Üst": 1.85
+    },
+    "Radnicki Nis - FK IMT Novi Beograd": {
+        "Alt": 1.47,
+        "Üst": 1.75
+    },
+    "Prachuap - BG Pathum Utd": {
+        "Alt": 1.51,
+        "Üst": 1.71
+    },
+    "Al Zlfe - Damac": {
+        "Alt": 1.53,
+        "Üst": 1.68
     }
 }
