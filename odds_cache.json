@@ -1,82 +1,94 @@
 {
-    "PSM Makassar - Persik Kediri": {
-        "Alt": 1.72,
+    "AEK Athens - Galatasaray": {
+        "Alt": 1.89,
         "Üst": 1.49
     },
-    "Cd Pozoblanco - Chiclana": {
-        "Alt": 1.6,
-        "Üst": 1.6
+    "Bayern Münih - Slavia Prag": {
+        "Alt": 1.06,
+        "Üst": 1.64
     },
-    "CD Utrera - CD Egabrense": {
-        "Alt": 1.75,
-        "Üst": 1.47
+    "Man. Utd - Leipzig": {
+        "Alt": 2.91,
+        "Üst": 1.17
     },
-    "Atl Onubense - Dos Hermanas 1971": {
+    "Aston Villa - PSG": {
+        "Alt": 2.44,
+        "Üst": 1.27
+    },
+    "Napoli - Club Brugge": {
+        "Alt": 2.97,
+        "Üst": 1.16
+    },
+    "AS Roma - Sporting CP": {
+        "Alt": 2.56,
+        "Üst": 1.23
+    },
+    "Barcelona - Man. City": {
+        "Alt": 3.02,
+        "Üst": 1.15
+    },
+    "Birmingham - Watford": {
         "Alt": 1.87,
-        "Üst": 1.4
+        "Üst": 1.5
     },
-    "RB Linense - Xerez Deportivo": {
-        "Alt": 1.37,
-        "Üst": 1.93
+    "West Ham - Middlesbrough": {
+        "Alt": 1.96,
+        "Üst": 1.45
     },
-    "Cordoba B - Real Betis C": {
-        "Alt": 1.84,
-        "Üst": 1.41
+    "R. Cartagena - Envigado": {
+        "Alt": 1.38,
+        "Üst": 1.91
     },
-    "Ath Bilbao (K) - Deportivo Alaves (K)": {
-        "Alt": 1.61,
-        "Üst": 1.59
+    "U. Deportes - Alianza Lima": {
+        "Alt": 1.32,
+        "Üst": 2.04
     },
-    "Moreirense U23 - Farense U23": {
-        "Alt": 1.92,
-        "Üst": 1.37
+    "Millonarios - Deport Cali": {
+        "Alt": 1.47,
+        "Üst": 1.76
     },
-    "Barcelona U19 - Man. City U19": {
-        "Alt": 2.98,
-        "Üst": 1.1
+    "America De Cali - CA Bucaramanga": {
+        "Alt": 1.42,
+        "Üst": 1.84
     },
-    "Viking FK U19 - Feyenoord U19": {
-        "Alt": 2.8,
-        "Üst": 1.12
+    "INAC Kobe L. (K) - Albirex Niigata (K)": {
+        "Alt": 1.55,
+        "Üst": 1.65
     },
-    "Churriana de la Vega - Atl Mancha Real": {
-        "Alt": 1.08,
-        "Üst": 1.12
-    },
-    "Benevento - Padova": {
-        "Alt": 1.75,
-        "Üst": 1.59
-    },
-    "Farmel - Persija Jakarta": {
-        "Alt": 1.69,
-        "Üst": 3.42
-    },
-    "Madura Utd - Bali Utd": {
-        "Alt": 1.49,
-        "Üst": 3.53
-    },
-    "L. Las Planas (K) - Valencia (K)": {
-        "Alt": 1.62,
-        "Üst": 1.59
-    },
-    "Mladost DG - FK Otrant Olympic U.": {
-        "Alt": 1.7,
-        "Üst": 1.52
-    },
-    "AL Raed - AL Bukayriyah": {
+    "Hang Yuen - Taiwan Power C.": {
         "Alt": 1.58,
         "Üst": 1.63
     },
-    "AL Jabalain - AL Jandal": {
+    "Arema - Malut Utd": {
+        "Alt": 3.54,
+        "Üst": 3.81
+    },
+    "Psim Yogyakarta - PSS Sleman": {
+        "Alt": 1.75,
+        "Üst": 1.48
+    },
+    "Gamba Osaka - Urawa Red": {
         "Alt": 1.73,
         "Üst": 1.49
     },
-    "AL Ansar SC - Al Ahed": {
-        "Alt": 1.66,
-        "Üst": 1.54
+    "Machida Zelvia - Tokyo Verdy": {
+        "Alt": 1.48,
+        "Üst": 1.74
     },
-    "Wigan Ath U21 - Peterborough Utd U21": {
-        "Alt": 1.38,
-        "Üst": 4.15
+    "Seoul E Land - Gwangju": {
+        "Alt": 1.58,
+        "Üst": 1.63
+    },
+    "Yokohama - Tokyo": {
+        "Alt": 1.81,
+        "Üst": 1.44
+    },
+    "Kashima - Cerezo Osaka": {
+        "Alt": 2.1,
+        "Üst": 1.29
+    },
+    "Kashiwa - Fagiano": {
+        "Alt": 1.72,
+        "Üst": 1.49
     }
 }
