@@ -1,27 +1,15 @@
 {
-    "Blooming - Real Potosi": {
-        "Alt": 1.86,
-        "Üst": 1.41
-    },
-    "Independiente P. - Strongest": {
-        "Alt": 2.26,
-        "Üst": 1.34
-    },
-    "Racing Utd - Cavalier": {
-        "Alt": 1.85,
-        "Üst": 1.41
-    },
     "PSM Makassar - Persik Kediri": {
-        "Alt": 1.79,
-        "Üst": 1.45
+        "Alt": 1.72,
+        "Üst": 1.49
     },
     "Cd Pozoblanco - Chiclana": {
         "Alt": 1.6,
         "Üst": 1.6
     },
     "CD Utrera - CD Egabrense": {
-        "Alt": 1.72,
-        "Üst": 1.5
+        "Alt": 1.75,
+        "Üst": 1.47
     },
     "Atl Onubense - Dos Hermanas 1971": {
         "Alt": 1.87,
@@ -32,24 +20,24 @@
         "Üst": 1.93
     },
     "Cordoba B - Real Betis C": {
-        "Alt": 1.61,
-        "Üst": 1.59
+        "Alt": 1.84,
+        "Üst": 1.41
     },
     "Ath Bilbao (K) - Deportivo Alaves (K)": {
         "Alt": 1.61,
         "Üst": 1.59
     },
     "Moreirense U23 - Farense U23": {
-        "Alt": 1.85,
-        "Üst": 1.41
+        "Alt": 1.92,
+        "Üst": 1.37
     },
     "Barcelona U19 - Man. City U19": {
-        "Alt": 2.82,
-        "Üst": 1.12
+        "Alt": 2.98,
+        "Üst": 1.1
     },
     "Viking FK U19 - Feyenoord U19": {
-        "Alt": 2.75,
-        "Üst": 1.13
+        "Alt": 2.8,
+        "Üst": 1.12
     },
     "Churriana de la Vega - Atl Mancha Real": {
         "Alt": 1.08,
@@ -60,35 +48,35 @@
         "Üst": 1.59
     },
     "Farmel - Persija Jakarta": {
-        "Alt": 1.73,
-        "Üst": 3.4
+        "Alt": 1.69,
+        "Üst": 3.42
     },
     "Madura Utd - Bali Utd": {
-        "Alt": 1.47,
-        "Üst": 3.56
+        "Alt": 1.49,
+        "Üst": 3.53
     },
     "L. Las Planas (K) - Valencia (K)": {
         "Alt": 1.62,
         "Üst": 1.59
     },
     "Mladost DG - FK Otrant Olympic U.": {
-        "Alt": 1.71,
-        "Üst": 1.51
+        "Alt": 1.7,
+        "Üst": 1.52
     },
     "AL Raed - AL Bukayriyah": {
         "Alt": 1.58,
         "Üst": 1.63
     },
     "AL Jabalain - AL Jandal": {
-        "Alt": 1.77,
-        "Üst": 1.47
+        "Alt": 1.73,
+        "Üst": 1.49
     },
     "AL Ansar SC - Al Ahed": {
-        "Alt": 1.76,
-        "Üst": 1.47
+        "Alt": 1.66,
+        "Üst": 1.54
     },
     "Wigan Ath U21 - Peterborough Utd U21": {
         "Alt": 1.38,
-        "Üst": 4.19
+        "Üst": 4.15
     }
 }
