@@ -1,98 +1,94 @@
 {
-    "Hang Yuen - Taiwan Power C.": {
-        "Alt": 1.72,
-        "Üst": 1.5
-    },
-    "Arema - Malut Utd": {
-        "Alt": 3.42,
-        "Üst": 3.75
-    },
-    "Psim Yogyakarta - PSS Sleman": {
-        "Alt": 1.78,
-        "Üst": 1.47
-    },
-    "Gamba Osaka - Urawa Red": {
-        "Alt": 1.72,
-        "Üst": 1.49
-    },
-    "Machida Zelvia - Tokyo Verdy": {
-        "Alt": 1.48,
-        "Üst": 1.75
-    },
-    "Seoul E Land - Gwangju": {
-        "Alt": 1.55,
-        "Üst": 1.65
-    },
-    "Yokohama - Tokyo": {
-        "Alt": 1.78,
-        "Üst": 1.46
-    },
-    "Kashima - Cerezo Osaka": {
-        "Alt": 2.06,
+    "Plymouth - Peterborough": {
+        "Alt": 2.28,
         "Üst": 1.31
     },
-    "Kashiwa - Fagiano": {
-        "Alt": 1.7,
-        "Üst": 1.52
+    "Huddersfield T. U21 - Birmingham City U21": {
+        "Alt": 2.34,
+        "Üst": 3.43
     },
-    "Kyoto Sanga - S. Hiroshima": {
-        "Alt": 1.78,
-        "Üst": 1.47
-    },
-    "Kawasaki Frontale - Yokohama M.": {
-        "Alt": 2.14,
-        "Üst": 1.28
-    },
-    "Vissel Kobe - Shimizu": {
-        "Alt": 1.5,
-        "Üst": 1.72
-    },
-    "Kaohsiung Attackers - Tainan City": {
-        "Alt": 1.88,
-        "Üst": 1.4
-    },
-    "Siarka Tarnobrzeg - Stal Rzeszow": {
-        "Alt": 1.95,
-        "Üst": 1.36
-    },
-    "Estoril Praia U23 - Estrela A. U23": {
-        "Alt": 2.61,
-        "Üst": 3.52
-    },
-    "Kolos Kovalivka - Polissya Zhytomyr": {
-        "Alt": 1.63,
-        "Üst": 1.58
-    },
-    "Odisha - Goa": {
-        "Alt": 1.62,
-        "Üst": 1.59
-    },
-    "AL Sahel SC - Baish": {
-        "Alt": 1.47,
-        "Üst": 1.76
-    },
-    "Mudhar - AL Taraji Club": {
-        "Alt": 1.54,
-        "Üst": 1.67
-    },
-    "Nairea - AL Batin": {
+    "Gillingham U21 - Swansea U21": {
         "Alt": 1.71,
-        "Üst": 1.51
+        "Üst": 3.54
     },
-    "Bhayangkara - Garuda Yaksa": {
-        "Alt": 1.88,
-        "Üst": 1.4
+    "Sevilla (K) - Granada (K)": {
+        "Alt": 1.6,
+        "Üst": 1.6
     },
-    "Persebaya - Dewa Utd": {
-        "Alt": 1.75,
+    "Empoli - Sudtirol": {
+        "Alt": 1.47,
+        "Üst": 1.93
+    },
+    "SS Arezzo - AC Cesena": {
+        "Alt": 1.44,
+        "Üst": 1.97
+    },
+    "Catanzaro - V. Entella": {
+        "Alt": 1.53,
+        "Üst": 1.83
+    },
+    "US Palermo - Cremonese": {
+        "Alt": 1.87,
+        "Üst": 1.5
+    },
+    "Felgueiras 1932 U23 - Penafiel U23": {
+        "Alt": 1.84,
+        "Üst": 1.41
+    },
+    "St Patricks Athletic U19 - Tallinna Flora U19": {
+        "Alt": 1.57,
+        "Üst": 1.64
+    },
+    "Holywell Town - Llandudno": {
+        "Alt": 2.0,
+        "Üst": 1.34
+    },
+    "Derby County - Bristol City": {
+        "Alt": 1.42,
+        "Üst": 2.01
+    },
+    "Lincoln City - Stoke City": {
+        "Alt": 1.5,
+        "Üst": 1.88
+    },
+    "Preston - Portsmouth": {
+        "Alt": 1.46,
+        "Üst": 1.95
+    },
+    "Scunthorpe - AFC Fylde": {
+        "Alt": 2.68,
+        "Üst": 1.15
+    },
+    "Gateshead - Halifax Town": {
+        "Alt": 2.09,
+        "Üst": 1.29
+    },
+    "Yeovil Town - Wealdstone": {
+        "Alt": 2.04,
+        "Üst": 1.32
+    },
+    "Barrow - Tamworth": {
+        "Alt": 1.93,
+        "Üst": 1.37
+    },
+    "Arsenal - Real Madrid": {
+        "Alt": 2.07,
         "Üst": 1.47
     },
-    "OFK Petrovac - FK Bokelj Kotor": {
-        "Alt": 3.08,
-        "Üst": 2.96
+    "LASK - Fenerbahçe": {
+        "Alt": 2.44,
+        "Üst": 1.26
     },
-    "AL Tadamon Sour - Al Hikma": {
-        "Alt": 1.47,
-        "Üst": 1.76
+    "B. Dortmund - Inter": {
+        "Alt": 2.31,
+        "Üst": 1.3
+    },
+    "Stuttgart - Lille": {
+        "Alt": 2.35,
+        "Üst": 1.29
+    },
+    "Liverpool - Porto": {
+        "Alt": 2.22,
+        "Üst": 1.33
     }
 }
