@@ -1,94 +1,90 @@
 {
-    "Plymouth - Peterborough": {
-        "Alt": 2.28,
-        "Üst": 1.31
+    "AL Shoulla - Najran SC": {
+        "Alt": 1.56,
+        "Üst": 1.65
     },
-    "Huddersfield T. U21 - Birmingham City U21": {
-        "Alt": 2.34,
-        "Üst": 3.43
+    "Lugazi Municipal - Updf": {
+        "Alt": 5.46,
+        "Üst": 3.49
     },
-    "Gillingham U21 - Swansea U21": {
-        "Alt": 1.71,
-        "Üst": 3.54
+    "Asyut Petroleum - ZED": {
+        "Alt": 1.22,
+        "Üst": 2.33
     },
-    "Sevilla (K) - Granada (K)": {
-        "Alt": 1.6,
-        "Üst": 1.6
+    "K. Almaty - Un. Craiova": {
+        "Alt": 1.48,
+        "Üst": 1.9
     },
-    "Empoli - Sudtirol": {
-        "Alt": 1.47,
-        "Üst": 1.93
+    "Iberia 1999 - Kızıl Yıldız": {
+        "Alt": 2.01,
+        "Üst": 1.42
     },
-    "SS Arezzo - AC Cesena": {
-        "Alt": 1.44,
-        "Üst": 1.97
+    "R. Sociedad - Torreense": {
+        "Alt": 1.15,
+        "Üst": 1.72
     },
-    "Catanzaro - V. Entella": {
-        "Alt": 1.53,
-        "Üst": 1.83
+    "Benfica - Ofi Crete": {
+        "Alt": 1.1,
+        "Üst": 1.65
     },
-    "US Palermo - Cremonese": {
-        "Alt": 1.87,
-        "Üst": 1.5
+    "AC Milan - Sunderland": {
+        "Alt": 1.58,
+        "Üst": 1.76
     },
-    "Felgueiras 1932 U23 - Penafiel U23": {
-        "Alt": 1.84,
-        "Üst": 1.41
+    "Preston Lions - South Melbourne": {
+        "Alt": 1.65,
+        "Üst": 1.56
     },
-    "St Patricks Athletic U19 - Tallinna Flora U19": {
-        "Alt": 1.57,
-        "Üst": 1.64
+    "Adelaide Utd - Macarthur": {
+        "Alt": 2.18,
+        "Üst": 1.35
     },
-    "Holywell Town - Llandudno": {
-        "Alt": 2.0,
-        "Üst": 1.34
+    "Ethiopia Nigd Bank - Halaba Ketema": {
+        "Alt": 3.35,
+        "Üst": 2.98
     },
-    "Derby County - Bristol City": {
-        "Alt": 1.42,
-        "Üst": 2.01
+    "Hawassa Kenema SC - Ethiopia Electricity": {
+        "Alt": 1.18,
+        "Üst": 3.39
     },
-    "Lincoln City - Stoke City": {
-        "Alt": 1.5,
-        "Üst": 1.88
+    "Duhok - AL Nafit Maysan": {
+        "Alt": 1.48,
+        "Üst": 1.75
     },
-    "Preston - Portsmouth": {
-        "Alt": 1.46,
-        "Üst": 1.95
+    "Al Najma - AL Ittifaq": {
+        "Alt": 1.73,
+        "Üst": 1.49
     },
-    "Scunthorpe - AFC Fylde": {
-        "Alt": 2.68,
-        "Üst": 1.15
-    },
-    "Gateshead - Halifax Town": {
-        "Alt": 2.09,
-        "Üst": 1.29
-    },
-    "Yeovil Town - Wealdstone": {
-        "Alt": 2.04,
-        "Üst": 1.32
-    },
-    "Barrow - Tamworth": {
-        "Alt": 1.93,
+    "Al Mesaimeer - Al Khoor": {
+        "Alt": 1.92,
         "Üst": 1.37
     },
-    "Arsenal - Real Madrid": {
-        "Alt": 2.07,
-        "Üst": 1.47
+    "AL Ittihad - Ahli Saudi": {
+        "Alt": 2.18,
+        "Üst": 1.27
     },
-    "LASK - Fenerbahçe": {
-        "Alt": 2.44,
+    "K. Marrakech - Moghreb": {
+        "Alt": 1.29,
+        "Üst": 2.13
+    },
+    "Eupen - KAA Gent II": {
+        "Alt": 2.2,
         "Üst": 1.26
     },
-    "B. Dortmund - Inter": {
+    "Excelsior V. - RFC Liege": {
+        "Alt": 2.01,
+        "Üst": 1.34
+    },
+    "Roda - Den Bosch": {
         "Alt": 2.31,
-        "Üst": 1.3
+        "Üst": 1.23
     },
-    "Stuttgart - Lille": {
-        "Alt": 2.35,
-        "Üst": 1.29
+    "Vitesse - Helmond": {
+        "Alt": 1.99,
+        "Üst": 1.34
     },
-    "Liverpool - Porto": {
-        "Alt": 2.22,
-        "Üst": 1.33
+    "Stade Ouchy - Aarau": {
+        "Alt": 1.97,
+        "Üst": 1.35
     }
 }
