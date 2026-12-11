@@ -1,90 +1,78 @@
 {
-    "AL Shoulla - Najran SC": {
-        "Alt": 1.56,
-        "Üst": 1.65
+    "Motagua - Marathon": {
+        "Alt": 1.36,
+        "Üst": 1.95
     },
-    "Lugazi Municipal - Updf": {
-        "Alt": 5.46,
-        "Üst": 3.49
+    "Sporting San Jose - CS Cartagines": {
+        "Alt": 1.44,
+        "Üst": 1.81
     },
-    "Asyut Petroleum - ZED": {
-        "Alt": 1.22,
-        "Üst": 2.33
+    "Cruz Azul - CD Guadalajara": {
+        "Alt": 1.44,
+        "Üst": 1.96
     },
-    "K. Almaty - Un. Craiova": {
-        "Alt": 1.48,
-        "Üst": 1.9
+    "Adelaide Utd (K) - Sydney (K)": {
+        "Alt": 1.87,
+        "Üst": 1.41
     },
-    "Iberia 1999 - Kızıl Yıldız": {
-        "Alt": 2.01,
+    "Western S. W. (K) - Newcastle Jets (K)": {
+        "Alt": 1.84,
         "Üst": 1.42
     },
-    "R. Sociedad - Torreense": {
-        "Alt": 1.15,
-        "Üst": 1.72
-    },
-    "Benfica - Ofi Crete": {
-        "Alt": 1.1,
-        "Üst": 1.65
-    },
-    "AC Milan - Sunderland": {
-        "Alt": 1.58,
-        "Üst": 1.76
-    },
     "Preston Lions - South Melbourne": {
-        "Alt": 1.65,
-        "Üst": 1.56
+        "Alt": 1.59,
+        "Üst": 1.61
     },
     "Adelaide Utd - Macarthur": {
         "Alt": 2.18,
         "Üst": 1.35
     },
-    "Ethiopia Nigd Bank - Halaba Ketema": {
-        "Alt": 3.35,
-        "Üst": 2.98
-    },
-    "Hawassa Kenema SC - Ethiopia Electricity": {
-        "Alt": 1.18,
-        "Üst": 3.39
-    },
-    "Duhok - AL Nafit Maysan": {
-        "Alt": 1.48,
-        "Üst": 1.75
-    },
-    "Al Najma - AL Ittifaq": {
-        "Alt": 1.73,
-        "Üst": 1.49
-    },
-    "Al Mesaimeer - Al Khoor": {
-        "Alt": 1.92,
-        "Üst": 1.37
-    },
-    "AL Ittihad - Ahli Saudi": {
-        "Alt": 2.18,
-        "Üst": 1.27
-    },
-    "K. Marrakech - Moghreb": {
-        "Alt": 1.29,
-        "Üst": 2.13
-    },
-    "Eupen - KAA Gent II": {
-        "Alt": 2.2,
-        "Üst": 1.26
-    },
-    "Excelsior V. - RFC Liege": {
-        "Alt": 2.01,
-        "Üst": 1.34
-    },
-    "Roda - Den Bosch": {
-        "Alt": 2.31,
-        "Üst": 1.23
-    },
-    "Vitesse - Helmond": {
-        "Alt": 1.99,
-        "Üst": 1.34
-    },
-    "Stade Ouchy - Aarau": {
-        "Alt": 1.97,
+    "Sabah - Kuala Lumpur": {
+        "Alt": 1.96,
         "Üst": 1.35
+    },
+    "Shamakhi FK - Sumgayit": {
+        "Alt": 1.61,
+        "Üst": 1.59
+    },
+    "Perth Glory - Melbourne City": {
+        "Alt": 1.84,
+        "Üst": 1.53
+    },
+    "Cagliari U20 - Atalanta U20": {
+        "Alt": 1.83,
+        "Üst": 1.43
+    },
+    "Posta Ranger - Kakamega Homeboyz": {
+        "Alt": 1.29,
+        "Üst": 2.14
+    },
+    "Pamba SC - Kagera Sugar": {
+        "Alt": 1.35,
+        "Üst": 1.97
+    },
+    "Nam Dinh - Song Lam": {
+        "Alt": 1.76,
+        "Üst": 1.47
+    },
+    "AL Qadisiyah - AL Fateh SC": {
+        "Alt": 1.06,
+        "Üst": 1.94
+    },
+    "AL Karkh - AL Minaa": {
+        "Alt": 1.3,
+        "Üst": 2.08
+    },
+    "Mombasa Elite - 3K": {
+        "Alt": 4.39,
+        "Üst": 3.26
+    },
+    "Feronikeli - KF Drenica Skenderaj": {
+        "Alt": 1.7,
+        "Üst": 1.52
+    },
+    "FK Shkendija - KF Shkendija Haracine": {
+        "Alt": 1.59,
+        "Üst": 1.6
     }
 }
