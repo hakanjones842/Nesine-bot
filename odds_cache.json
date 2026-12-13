@@ -1,82 +1,82 @@
 {
-    "Angel Firpo - Fundacion F. Un Atleta": {
-        "Alt": 1.59,
-        "Üst": 1.6
-    },
-    "Municipal - Deportivo Mixco": {
+    "Kocaelispor - Gençlerbirliği": {
         "Alt": 1.6,
-        "Üst": 1.6
+        "Üst": 1.73
     },
-    "CD Olimpia - Real CD Espana": {
-        "Alt": 1.67,
+    "Bandırmaspor - Kayserispor": {
+        "Alt": 1.8,
+        "Üst": 1.45
+    },
+    "Boluspor - İstanbulspor": {
+        "Alt": 1.59,
+        "Üst": 1.62
+    },
+    "AD Torrejon - RC Alcobendas": {
+        "Alt": 1.69,
         "Üst": 1.53
     },
-    "Monterrey (K) - Guadalajara (K)": {
-        "Alt": 2.09,
-        "Üst": 3.28
+    "SFC Minerva - Algar": {
+        "Alt": 1.54,
+        "Üst": 1.66
     },
-    "Real Esteli - Managua": {
-        "Alt": 1.35,
-        "Üst": 1.99
+    "Sporting Gijon B - UC Ceares": {
+        "Alt": 3.37,
+        "Üst": 2.26
     },
-    "Auckland City - Wellington Oly.": {
-        "Alt": 2.42,
-        "Üst": 3.38
+    "Cp Parla Escuela - AD Cala Pozuelo": {
+        "Alt": 1.66,
+        "Üst": 1.54
     },
-    "V. Whitecaps - S. Louis City SC": {
-        "Alt": 2.03,
-        "Üst": 1.41
+    "Casalarreina - CA River Ebro": {
+        "Alt": 1.98,
+        "Üst": 1.35
     },
-    "Metapan - CD Fas": {
-        "Alt": 1.51,
-        "Üst": 1.71
+    "Cdb Siello - CD Leganes B": {
+        "Alt": 2.06,
+        "Üst": 3.33
     },
-    "D. Saprissa - Alajuelense": {
-        "Alt": 1.58,
-        "Üst": 1.63
+    "SD Eibar B - Sestao River Club": {
+        "Alt": 1.45,
+        "Üst": 1.79
     },
-    "J Lease - Okinawa SV": {
-        "Alt": 1.56,
-        "Üst": 1.65
-    },
-    "Tiamo Hirakata - Veertien Mie": {
-        "Alt": 1.7,
-        "Üst": 1.52
-    },
-    "Maruyasu Okazaki - Vonds Ichihara": {
-        "Alt": 1.47,
+    "San Sebastian R. - CD Atletico Paso": {
+        "Alt": 1.48,
         "Üst": 1.75
     },
-    "Honda Lock - Verspah Oita": {
-        "Alt": 1.82,
-        "Üst": 1.43
+    "Getafe B - Atl Madrid C": {
+        "Alt": 1.81,
+        "Üst": 1.44
     },
-    "Yokohama M. - V Varen": {
-        "Alt": 1.99,
-        "Üst": 1.43
+    "UD Castellonense - Pena Deportiva": {
+        "Alt": 1.75,
+        "Üst": 1.48
     },
-    "M. Yamagata - V. Hachinohe": {
-        "Alt": 1.5,
-        "Üst": 1.72
+    "Sevilla Atl - CD Xerez": {
+        "Alt": 1.38,
+        "Üst": 1.92
     },
-    "R. Kumamoto - Z. Kanazawa": {
+    "Don Benito - UD Tamaraceite": {
+        "Alt": 1.65,
+        "Üst": 1.56
+    },
+    "Tainan City - Taipei Tatung": {
+        "Alt": 1.74,
+        "Üst": 1.48
+    },
+    "Mostoles Urjc - Colonia Moscardo": {
         "Alt": 1.63,
         "Üst": 1.58
     },
-    "S. Hiroshima - Kashima": {
-        "Alt": 1.84,
-        "Üst": 1.53
+    "UD Valle de A. U19 - CE Sabadell U19": {
+        "Alt": 3.58,
+        "Üst": 3.8
     },
-    "Fagiano - Kashiwa": {
-        "Alt": 1.7,
-        "Üst": 1.63
-    },
-    "Kyoto Sanga - JEF Utd": {
-        "Alt": 1.64,
+    "San Felix U19 - Cadiz U19": {
+        "Alt": 1.52,
         "Üst": 1.7
     },
-    "Iwata Jubilo - Niigata": {
-        "Alt": 1.58,
-        "Üst": 1.63
+    "Villarreal U19 - UCAM Murcia U19": {
+        "Alt": 1.62,
+        "Üst": 3.33
     }
 }
