@@ -1,82 +1,90 @@
 {
-    "CD Guadalajara - Cruz Azul": {
-        "Alt": 1.68,
-        "Üst": 1.65
-    },
-    "Psim Yogyakarta - Arema": {
-        "Alt": 1.81,
-        "Üst": 1.44
-    },
-    "Persita Tangerang - Bhayangkara": {
-        "Alt": 1.81,
-        "Üst": 1.44
-    },
-    "Thitsar Arman - Chinland": {
-        "Alt": 1.1,
-        "Üst": 1.6
-    },
-    "Obolon Kiev - Epicentr Dunaivtsi": {
-        "Alt": 1.35,
-        "Üst": 1.96
-    },
-    "AL Taraji Club - Hetten": {
-        "Alt": 1.53,
-        "Üst": 1.68
-    },
-    "AL Safa - Arar": {
-        "Alt": 1.63,
-        "Üst": 1.58
-    },
-    "Persik Kediri - Persijap Jepara": {
-        "Alt": 1.9,
-        "Üst": 1.38
-    },
-    "Persib Bandung - PSS Sleman": {
-        "Alt": 3.47,
-        "Üst": 1.92
-    },
-    "Police Tero - Chiangma Utd": {
-        "Alt": 1.67,
-        "Üst": 1.53
-    },
-    "Tripoli AC - Nejmeh SC": {
-        "Alt": 1.77,
+    "Atalanta - Genoa": {
+        "Alt": 1.93,
         "Üst": 1.47
     },
-    "AL Saqer - Al Zlfe": {
-        "Alt": 1.45,
-        "Üst": 1.79
+    "Otelul Galati - Petrolul Ploiesti": {
+        "Alt": 1.47,
+        "Üst": 1.76
     },
-    "AL Tai - AL Najma": {
+    "Teplice - Sparta Prag": {
+        "Alt": 2.05,
+        "Üst": 1.32
+    },
+    "Nordsjælland - Lyngby BK": {
+        "Alt": 2.66,
+        "Üst": 1.15
+    },
+    "Pyramids - N. Bank Egypt": {
+        "Alt": 1.64,
+        "Üst": 1.57
+    },
+    "El Ahly (Mıs) - Asyut Petroleum": {
+        "Alt": 1.47,
+        "Üst": 2.26
+    },
+    "Piast Gliwice - Zaglebie Lubin": {
         "Alt": 1.72,
         "Üst": 1.49
     },
-    "AL Rayan - AL Qwarah": {
-        "Alt": 1.87,
-        "Üst": 1.4
+    "Benfica B - Vizela": {
+        "Alt": 1.6,
+        "Üst": 1.6
     },
-    "AL Qala - AL Gottah": {
-        "Alt": 1.65,
-        "Üst": 1.56
+    "Ferencvaros - Puskas A.": {
+        "Alt": 2.14,
+        "Üst": 1.29
     },
-    "Ethiopian Insurance - Hadiya Hossana": {
-        "Alt": 4.18,
-        "Üst": 3.17
+    "Felgueiras 1932 - Torreense": {
+        "Alt": 1.53,
+        "Üst": 1.67
     },
-    "Baish - Nairea": {
-        "Alt": 1.75,
-        "Üst": 1.47
+    "Volendam - Eindhoven": {
+        "Alt": 2.95,
+        "Üst": 1.1
     },
-    "Turan Tovuz - Araz Nakhchivan PFK": {
-        "Alt": 1.83,
-        "Üst": 1.43
+    "Emmen - Helmond": {
+        "Alt": 2.39,
+        "Üst": 1.21
     },
-    "SN Abadan - GOL Gohar": {
-        "Alt": 1.38,
-        "Üst": 1.15
+    "Reading U21 - W. Ham U21": {
+        "Alt": 1.31,
+        "Üst": 1.06
     },
-    "Police - Gasogi Utd": {
-        "Alt": 3.38,
-        "Üst": 3.02
+    "Leeds Utd U21 - Brentford U21": {
+        "Alt": 2.67,
+        "Üst": 3.73
+    },
+    "Crystal Palace U21 - Burnley U21": {
+        "Alt": 1.91,
+        "Üst": 3.46
+    },
+    "Birmingham City U21 - Man. City U21": {
+        "Alt": 3.69,
+        "Üst": 1.93
+    },
+    "Blackburn R. U21 - Norwich City U21": {
+        "Alt": 1.27,
+        "Üst": 1.05
+    },
+    "Bournemouth U21 - Sunderland U21": {
+        "Alt": 2.59,
+        "Üst": 3.92
+    },
+    "Derby County U21 - Fulham U21": {
+        "Alt": 1.49,
+        "Üst": 3.9
+    },
+    "W. Bromwich U21 - Brighton U21": {
+        "Alt": 1.85,
+        "Üst": 3.5
+    },
+    "Chelsea U21 - Wolverhampton U21": {
+        "Alt": 2.27,
+        "Üst": 3.78
+    },
+    "C. Dep. Eldense - Andorra": {
+        "Alt": 1.57,
+        "Üst": 1.78
     }
 }
