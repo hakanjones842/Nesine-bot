@@ -1,98 +1,78 @@
 {
-    "Persija Jakarta - Madura Utd": {
-        "Alt": 2.02,
-        "Üst": 1.33
+    "Castellon - Albacete": {
+        "Alt": 1.98,
+        "Üst": 1.35
     },
-    "Lecce U20 - Como 1907 U20": {
-        "Alt": 1.93,
-        "Üst": 1.37
+    "Girona - Alaves": {
+        "Alt": 1.72,
+        "Üst": 1.5
     },
-    "Azul Claro N. - Tiamo Hirakata": {
-        "Alt": 1.83,
-        "Üst": 1.43
+    "Reus Reddis - R. Sociedad": {
+        "Alt": 1.62,
+        "Üst": 3.51
     },
-    "Gamba Osaka - Kashiwa": {
-        "Alt": 1.83,
-        "Üst": 1.53
+    "Santutxu U19 - Arratia CD U19": {
+        "Alt": 2.52,
+        "Üst": 3.7
     },
-    "Kashima - Machida Zelvia": {
-        "Alt": 1.55,
-        "Üst": 1.79
+    "Ads Hortaleza U19 - Talavera U19": {
+        "Alt": 2.94,
+        "Üst": 3.54
     },
-    "Mathare Utd - Mombasa Elite": {
-        "Alt": 1.3,
-        "Üst": 2.09
-    },
-    "Havadar SC - Naft Gachsaran": {
-        "Alt": 1.23,
-        "Üst": 2.28
-    },
-    "Besat Kermanshah - NM Soleyman": {
-        "Alt": 1.16,
-        "Üst": 1.16
-    },
-    "Manila Digger - Buriram Utd": {
-        "Alt": 2.08,
-        "Üst": 1.3
-    },
-    "TP HO Chi Minh - Kuching FA": {
-        "Alt": 1.74,
-        "Üst": 1.49
-    },
-    "Barcelona U19 - UD Valle de A. U19": {
-        "Alt": 3.87,
-        "Üst": 2.16
-    },
-    "AD Alcorcon U19 - Getafe U19": {
-        "Alt": 1.59,
-        "Üst": 1.61
-    },
-    "RC Celta de Vigo U19 - Real Oviedo U19": {
-        "Alt": 3.48,
-        "Üst": 2.02
-    },
-    "R. Santander U19 - Minor Nigran U19": {
-        "Alt": 1.76,
-        "Üst": 3.32
-    },
-    "CD Castellon U19 - Levante U19": {
-        "Alt": 3.46,
-        "Üst": 3.72
-    },
-    "UCAM Murcia U19 - Murcia Promises U19": {
-        "Alt": 1.74,
-        "Üst": 1.48
-    },
-    "Cordoba U19 - Calavera U19": {
-        "Alt": 2.35,
+    "Arucas U19 - Tenerife U19": {
+        "Alt": 2.56,
         "Üst": 3.42
     },
-    "Posta Ranger - Migori Youth": {
-        "Alt": 1.24,
-        "Üst": 3.13
+    "Enppi Club - Talaea Gaish": {
+        "Alt": 1.12,
+        "Üst": 2.8
     },
-    "Nam Dinh - Bac Ninh": {
-        "Alt": 1.76,
-        "Üst": 1.47
+    "Al Masry - Ghazl El Mahallah": {
+        "Alt": 1.17,
+        "Üst": 2.57
     },
-    "Song Lam - SHB Da Nang": {
-        "Alt": 1.32,
-        "Üst": 2.04
+    "Maritimo - Lusitania": {
+        "Alt": 1.61,
+        "Üst": 1.59
     },
-    "Chennaiyin - Inter Kashi": {
-        "Alt": 1.28,
-        "Üst": 1.95
+    "SD Leioa U19 - Dep. Alaves U19": {
+        "Alt": 1.52,
+        "Üst": 3.56
     },
-    "Mes Rafsanjan - Saipa": {
-        "Alt": 1.08,
-        "Üst": 1.23
+    "Ef Mareo Logrono U19 - Danok Bat U19": {
+        "Alt": 3.8,
+        "Üst": 2.5
     },
-    "Ario Eslamshahr - Shahin Bandar Ameri": {
-        "Alt": 1.24,
-        "Üst": 2.26
+    "Hoek - AZ Alkmaar": {
+        "Alt": 1.06,
+        "Üst": 2.25
     },
-    "RCD Mallorca U19 - Kelme U19": {
-        "Alt": 3.43,
-        "Üst": 2.24
+    "Beerschot - C. Brugge U23": {
+        "Alt": 2.73,
+        "Üst": 1.13
+    },
+    "Gimnastic Manresa U19 - SD Huesca U19": {
+        "Alt": 1.29,
+        "Üst": 3.82
+    },
+    "Santiago Comp. U19 - CD Lugo U19": {
+        "Alt": 1.7,
+        "Üst": 1.52
+    },
+    "Granadilla (K) - Deportivo Alaves (K)": {
+        "Alt": 1.5,
+        "Üst": 1.72
+    },
+    "J. Bialystok - Pogon Szczecin": {
+        "Alt": 1.84,
+        "Üst": 1.41
+    },
+    "Crystal Palace - Sunderland": {
+        "Alt": 1.87,
+        "Üst": 1.5
+    },
+    "Larne - Limavady Utd": {
+        "Alt": 1.21,
+        "Üst": 1.96
     }
 }
