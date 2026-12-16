@@ -1,78 +1,90 @@
 {
-    "Castellon - Albacete": {
-        "Alt": 1.98,
-        "Üst": 1.35
+    "CA Bucaramanga - I. Santa Fe": {
+        "Alt": 1.68,
+        "Üst": 1.53
     },
-    "Girona - Alaves": {
-        "Alt": 1.72,
-        "Üst": 1.5
-    },
-    "Reus Reddis - R. Sociedad": {
-        "Alt": 1.62,
-        "Üst": 3.51
-    },
-    "Santutxu U19 - Arratia CD U19": {
-        "Alt": 2.52,
-        "Üst": 3.7
-    },
-    "Ads Hortaleza U19 - Talavera U19": {
-        "Alt": 2.94,
-        "Üst": 3.54
-    },
-    "Arucas U19 - Tenerife U19": {
-        "Alt": 2.56,
-        "Üst": 3.42
-    },
-    "Enppi Club - Talaea Gaish": {
-        "Alt": 1.12,
-        "Üst": 2.8
-    },
-    "Al Masry - Ghazl El Mahallah": {
-        "Alt": 1.17,
-        "Üst": 2.57
-    },
-    "Maritimo - Lusitania": {
-        "Alt": 1.61,
-        "Üst": 1.59
-    },
-    "SD Leioa U19 - Dep. Alaves U19": {
-        "Alt": 1.52,
-        "Üst": 3.56
-    },
-    "Ef Mareo Logrono U19 - Danok Bat U19": {
-        "Alt": 3.8,
-        "Üst": 2.5
-    },
-    "Hoek - AZ Alkmaar": {
-        "Alt": 1.06,
-        "Üst": 2.25
-    },
-    "Beerschot - C. Brugge U23": {
-        "Alt": 2.73,
-        "Üst": 1.13
-    },
-    "Gimnastic Manresa U19 - SD Huesca U19": {
-        "Alt": 1.29,
-        "Üst": 3.82
-    },
-    "Santiago Comp. U19 - CD Lugo U19": {
-        "Alt": 1.7,
-        "Üst": 1.52
-    },
-    "Granadilla (K) - Deportivo Alaves (K)": {
+    "Marathon - CD Olimpia": {
         "Alt": 1.5,
         "Üst": 1.72
     },
-    "J. Bialystok - Pogon Szczecin": {
-        "Alt": 1.84,
-        "Üst": 1.41
+    "PSM Makassar - Garuda Yaksa": {
+        "Alt": 1.74,
+        "Üst": 1.48
     },
-    "Crystal Palace - Sunderland": {
-        "Alt": 1.87,
-        "Üst": 1.5
+    "Thanh Hoa - Ha Noi": {
+        "Alt": 1.79,
+        "Üst": 1.45
     },
-    "Larne - Limavady Utd": {
-        "Alt": 1.21,
+    "Sabah - Sumgayit": {
+        "Alt": 3.52,
+        "Üst": 1.91
+    },
+    "Roma U20 - Albinoleffe U20": {
+        "Alt": 3.55,
+        "Üst": 2.42
+    },
+    "Torino U20 - Lazio U20": {
+        "Alt": 1.96,
+        "Üst": 1.35
+    },
+    "Hong Linh - Phu Dong": {
+        "Alt": 1.52,
+        "Üst": 1.7
+    },
+    "Shan Utd - Port": {
+        "Alt": 3.92,
+        "Üst": 2.08
+    },
+    "Mumbai City - Mohun Bagan": {
+        "Alt": 1.74,
+        "Üst": 1.48
+    },
+    "TS Tabriz - Nassaji Maz.": {
+        "Alt": 1.36,
+        "Üst": 1.94
+    },
+    "Shams Azar Qazvin - Mes Shahr e B.": {
+        "Alt": 1.15,
+        "Üst": 1.11
+    },
+    "Preah Khan R. S. - Lion C. Sailors": {
+        "Alt": 1.83,
+        "Üst": 1.43
+    },
+    "Persib Bandung - Johor Darul": {
+        "Alt": 2.46,
+        "Üst": 1.19
+    },
+    "Dewa Utd - Farmel": {
+        "Alt": 3.37,
         "Üst": 1.96
+    },
+    "Bandari - Mara Sugar": {
+        "Alt": 1.22,
+        "Üst": 3.43
+    },
+    "Aps Bomet - Tusker": {
+        "Alt": 1.28,
+        "Üst": 3.27
+    },
+    "Cong An Nhan Dan - Hai Phong": {
+        "Alt": 2.55,
+        "Üst": 3.46
+    },
+    "Farco - Tanta": {
+        "Alt": 3.3,
+        "Üst": 2.86
+    },
+    "Maleyat Kafr El Z. - Entag Harby": {
+        "Alt": 4.18,
+        "Üst": 3.06
+    },
+    "El Daklyeh - La Viena": {
+        "Alt": 1.19,
+        "Üst": 1.23
+    },
+    "Kahrabaa Ismailia - Dayrout": {
+        "Alt": 1.59,
+        "Üst": 2.41
     }
 }
