@@ -1,12 +1,4 @@
 {
-    "CA Bucaramanga - I. Santa Fe": {
-        "Alt": 1.68,
-        "Üst": 1.53
-    },
-    "Marathon - CD Olimpia": {
-        "Alt": 1.5,
-        "Üst": 1.72
-    },
     "PSM Makassar - Garuda Yaksa": {
         "Alt": 1.74,
         "Üst": 1.48
@@ -17,7 +9,7 @@
     },
     "Sabah - Sumgayit": {
         "Alt": 3.52,
-        "Üst": 1.91
+        "Üst": 1.9
     },
     "Roma U20 - Albinoleffe U20": {
         "Alt": 3.55,
@@ -32,7 +24,7 @@
         "Üst": 1.7
     },
     "Shan Utd - Port": {
-        "Alt": 3.92,
+        "Alt": 3.88,
         "Üst": 2.08
     },
     "Mumbai City - Mohun Bagan": {
@@ -44,8 +36,8 @@
         "Üst": 1.94
     },
     "Shams Azar Qazvin - Mes Shahr e B.": {
-        "Alt": 1.15,
-        "Üst": 1.11
+        "Alt": 1.46,
+        "Üst": 1.78
     },
     "Preah Khan R. S. - Lion C. Sailors": {
         "Alt": 1.83,
@@ -57,7 +49,7 @@
     },
     "Dewa Utd - Farmel": {
         "Alt": 3.37,
-        "Üst": 1.96
+        "Üst": 2.0
     },
     "Bandari - Mara Sugar": {
         "Alt": 1.22,
@@ -86,5 +78,17 @@
     "Kahrabaa Ismailia - Dayrout": {
         "Alt": 1.59,
         "Üst": 2.41
+    },
+    "AL Nahda - Sohar": {
+        "Alt": 1.64,
+        "Üst": 1.57
+    },
+    "3K - Shabana": {
+        "Alt": 1.31,
+        "Üst": 2.06
+    },
+    "Bul - Maroons": {
+        "Alt": 1.33,
+        "Üst": 2.02
     }
 }
