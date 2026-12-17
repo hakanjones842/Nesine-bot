@@ -1,11 +1,7 @@
 {
-    "Xelaju - Municipal": {
-        "Alt": 1.29,
-        "Üst": 2.12
-    },
     "PSS Sleman - Persijap Jepara": {
-        "Alt": 1.76,
-        "Üst": 1.47
+        "Alt": 1.78,
+        "Üst": 1.45
     },
     "Persik Kediri - Malut Utd": {
         "Alt": 3.49,
@@ -20,8 +16,8 @@
         "Üst": 1.59
     },
     "Bali Utd - Psim Yogyakarta": {
-        "Alt": 2.57,
-        "Üst": 3.58
+        "Alt": 1.64,
+        "Üst": 3.36
     },
     "Kheybar K. - Malavan Bandar A.": {
         "Alt": 1.46,
@@ -78,5 +74,21 @@
     "Imigresen - Brunei Dpmm": {
         "Alt": 1.35,
         "Üst": 3.73
+    },
+    "AL Khaleej Saihat - AL Draih": {
+        "Alt": 1.88,
+        "Üst": 1.4
+    },
+    "URA - Mbarara": {
+        "Alt": 1.5,
+        "Üst": 1.72
+    },
+    "NEC - Gaddafi": {
+        "Alt": 1.42,
+        "Üst": 1.84
+    },
+    "Hay AL Amir Hassan - Ramtha SC": {
+        "Alt": 3.66,
+        "Üst": 1.85
     }
 }
