@@ -1,90 +1,102 @@
 {
-    "Sabah - Sumgayit": {
-        "Alt": 3.54,
-        "Üst": 1.91
-    },
-    "Roma U20 - Albinoleffe U20": {
-        "Alt": 3.59,
-        "Üst": 2.12
-    },
-    "Torino U20 - Lazio U20": {
-        "Alt": 1.88,
+    "Kongsvinger - Hamkam": {
+        "Alt": 2.06,
         "Üst": 1.4
     },
-    "Hong Linh - Phu Dong": {
-        "Alt": 1.49,
-        "Üst": 1.73
-    },
-    "Shan Utd - Port": {
-        "Alt": 1.06,
-        "Üst": 1.69
-    },
-    "Mumbai City - Mohun Bagan": {
-        "Alt": 1.74,
-        "Üst": 1.48
-    },
-    "TS Tabriz - Nassaji Maz.": {
-        "Alt": 1.36,
-        "Üst": 1.94
-    },
-    "Shams Azar Qazvin - Mes Shahr e B.": {
-        "Alt": 1.46,
-        "Üst": 1.78
-    },
-    "Preah Khan R. S. - Lion C. Sailors": {
-        "Alt": 1.78,
-        "Üst": 1.46
-    },
-    "Persib Bandung - Johor Darul": {
-        "Alt": 2.0,
-        "Üst": 1.34
-    },
-    "Dewa Utd - Farmel": {
-        "Alt": 3.37,
+    "Excelsior '31 - NEC Nijmegen": {
+        "Alt": 4.0,
         "Üst": 1.96
     },
-    "Bandari - Mara Sugar": {
-        "Alt": 5.05,
-        "Üst": 3.15
+    "Cadiz - S. Gijon": {
+        "Alt": 1.45,
+        "Üst": 1.79
     },
-    "Aps Bomet - Tusker": {
-        "Alt": 1.24,
-        "Üst": 3.26
+    "Andorra - Tenerife": {
+        "Alt": 1.47,
+        "Üst": 1.77
     },
-    "Cong An Nhan Dan - Hai Phong": {
-        "Alt": 2.48,
-        "Üst": 3.44
+    "CD Pamplona - CD Cantolagua": {
+        "Alt": 1.99,
+        "Üst": 1.35
     },
-    "Farco - Tanta": {
-        "Alt": 3.21,
-        "Üst": 2.83
+    "Wisla Plock - Lech Poznan": {
+        "Alt": 1.98,
+        "Üst": 1.35
     },
-    "Maleyat Kafr El Z. - Entag Harby": {
-        "Alt": 3.76,
-        "Üst": 3.01
+    "Uniao Leiria - Porto": {
+        "Alt": 1.7,
+        "Üst": 3.43
     },
-    "El Daklyeh - La Viena": {
-        "Alt": 1.22,
-        "Üst": 3.45
+    "CSKA Sofya - Thun": {
+        "Alt": 2.54,
+        "Üst": 1.23
     },
-    "Kahrabaa Ismailia - Dayrout": {
-        "Alt": 1.54,
-        "Üst": 2.4
+    "Kızıl Yıldız - Trabzonspor": {
+        "Alt": 2.06,
+        "Üst": 1.4
     },
-    "AL Nahda - Sohar": {
-        "Alt": 1.66,
-        "Üst": 1.54
+    "Zalgiris Kaunas - Freiburg": {
+        "Alt": 1.47,
+        "Üst": 2.02
     },
-    "3K - Shabana": {
-        "Alt": 5.15,
-        "Üst": 3.4
+    "Banja Luka - Riga": {
+        "Alt": 2.14,
+        "Üst": 1.36
     },
-    "Bul - Maroons": {
-        "Alt": 1.49,
-        "Üst": 1.72
+    "Jablonec - Iberia 1999": {
+        "Alt": 2.01,
+        "Üst": 1.42
     },
-    "Ntungasaze - Lugazi Municipal": {
-        "Alt": 1.48,
+    "Nordsjælland - Kuopion": {
+        "Alt": 1.11,
+        "Üst": 1.46
+    },
+    "Braga - KF Egnatia R.": {
+        "Alt": 2.53,
+        "Üst": 1.24
+    },
+    "Pafos - Hearts": {
+        "Alt": 2.16,
+        "Üst": 1.35
+    },
+    "Atalanta - Mjallby": {
+        "Alt": 1.13,
         "Üst": 1.74
+    },
+    "Ajax - Getafe": {
+        "Alt": 2.32,
+        "Üst": 1.29
+    },
+    "Panathinaikos - Brighton": {
+        "Alt": 1.99,
+        "Üst": 1.43
+    },
+    "Twente - K. Almaty": {
+        "Alt": 1.16,
+        "Üst": 1.86
+    },
+    "Midtjylland - Hajduk Split": {
+        "Alt": 2.01,
+        "Üst": 1.42
+    },
+    "KAA Gent - Brann": {
+        "Alt": 2.13,
+        "Üst": 1.37
+    },
+    "Monaco - Lincoln Red": {
+        "Alt": 1.68,
+        "Üst": 4.18
+    },
+    "Inter Escaldes - AGF Aarhus": {
+        "Alt": 2.18,
+        "Üst": 1.35
+    },
+    "Lugano - St. Truidense": {
+        "Alt": 2.16,
+        "Üst": 1.35
+    },
+    "Un. Craiova - Kopenhag": {
+        "Alt": 1.65,
+        "Üst": 1.68
     }
 }
