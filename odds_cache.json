@@ -1,70 +1,90 @@
 {
-    "Al Kuveyt SC - Kazma SC": {
-        "Alt": 1.84,
-        "Üst": 1.42
+    "V. Whitecaps - N. E. Revolution": {
+        "Alt": 1.9,
+        "Üst": 1.48
     },
-    "Kasımpaşa - Fenerbahçe": {
-        "Alt": 2.34,
-        "Üst": 1.29
+    "Monterrey (K) - America (K)": {
+        "Alt": 1.6,
+        "Üst": 3.5
     },
-    "Amed Sportif - Göztepe": {
-        "Alt": 1.75,
+    "Wellington P. - Auckland": {
+        "Alt": 1.69,
+        "Üst": 1.65
+    },
+    "Vonds Ichihara - Honda": {
+        "Alt": 1.62,
+        "Üst": 1.58
+    },
+    "Verspah Oita - Veertien Mie": {
+        "Alt": 1.78,
+        "Üst": 1.96
+    },
+    "Yscc Yokohama - Maruyasu Okazaki": {
+        "Alt": 1.68,
+        "Üst": 1.53
+    },
+    "Tokyo Musashino City - J Lease": {
+        "Alt": 1.51,
+        "Üst": 1.72
+    },
+    "Kyoto Sanga - Fagiano": {
+        "Alt": 1.45,
+        "Üst": 1.96
+    },
+    "JEF Utd - Cerezo Osaka": {
+        "Alt": 1.76,
         "Üst": 1.59
     },
-    "Bursaspor - Ümraniyespor": {
-        "Alt": 1.94,
-        "Üst": 1.36
+    "M. Hollyhock - Tokyo": {
+        "Alt": 1.68,
+        "Üst": 1.65
     },
-    "Police Xi - Prisons Xi Gaborone": {
-        "Alt": 1.36,
-        "Üst": 1.94
+    "Nagoya - S. Hiroshima": {
+        "Alt": 2.08,
+        "Üst": 1.39
     },
-    "Reims - Rouen": {
-        "Alt": 1.53,
-        "Üst": 1.69
+    "Fukuoka - Shimizu": {
+        "Alt": 1.31,
+        "Üst": 2.27
     },
-    "Nimes - Cannes": {
-        "Alt": 1.47,
-        "Üst": 1.75
+    "V Varen - Urawa Red": {
+        "Alt": 1.9,
+        "Üst": 1.48
     },
-    "Nice - Toulouse": {
-        "Alt": 1.93,
-        "Üst": 1.37
+    "Melbourne City (K) - Melbourne V. (K)": {
+        "Alt": 1.63,
+        "Üst": 1.58
     },
-    "NK Istra 61 - Osijek": {
-        "Alt": 1.81,
-        "Üst": 1.44
+    "Brisbane Roar - W. S. Wanderers": {
+        "Alt": 2.03,
+        "Üst": 1.41
     },
-    "Frosinone - Lazio": {
-        "Alt": 2.69,
-        "Üst": 1.2
+    "Canberra Utd (K) - Newcastle Jets (K)": {
+        "Alt": 2.19,
+        "Üst": 3.36
     },
-    "Nürnberg - Osnabrück": {
-        "Alt": 2.13,
-        "Üst": 1.37
+    "Vissel Kobe - Yokohama M.": {
+        "Alt": 1.89,
+        "Üst": 1.49
     },
-    "E. Cottbus - Holstein Kiel": {
-        "Alt": 2.23,
-        "Üst": 1.33
+    "Kashima - Tokyo Verdy": {
+        "Alt": 1.6,
+        "Üst": 1.73
     },
-    "E. Frankfurt (K) - SC Freiburg (K)": {
-        "Alt": 2.32,
-        "Üst": 3.56
+    "Eastern Sports - Lee Man Warriors": {
+        "Alt": 1.88,
+        "Üst": 3.35
     },
-    "Viktoria Köln - Mannheim 07": {
-        "Alt": 2.44,
-        "Üst": 1.27
+    "Kawasaki Frontale - Kashiwa": {
+        "Alt": 2.05,
+        "Üst": 1.4
     },
-    "PSG U19 - Racing U19": {
-        "Alt": 1.85,
-        "Üst": 3.52
+    "Gamba Osaka - Machida Zelvia": {
+        "Alt": 1.66,
+        "Üst": 1.66
     },
-    "Atl Madrid B - Algeciras": {
-        "Alt": 1.81,
-        "Üst": 1.44
-    },
-    "Estoril Praia U23 - Benfica U23": {
-        "Alt": 1.41,
-        "Üst": 3.66
+    "Penang FA - N. Sembilan": {
+        "Alt": 1.79,
+        "Üst": 1.45
     }
 }
