@@ -1,11 +1,11 @@
 {
     "V. Whitecaps - N. E. Revolution": {
-        "Alt": 1.9,
-        "Üst": 1.48
+        "Alt": 1.96,
+        "Üst": 1.45
     },
     "Monterrey (K) - America (K)": {
-        "Alt": 1.6,
-        "Üst": 3.5
+        "Alt": 1.47,
+        "Üst": 3.59
     },
     "Wellington P. - Auckland": {
         "Alt": 1.69,
@@ -32,8 +32,8 @@
         "Üst": 1.96
     },
     "JEF Utd - Cerezo Osaka": {
-        "Alt": 1.76,
-        "Üst": 1.59
+        "Alt": 1.73,
+        "Üst": 1.6
     },
     "M. Hollyhock - Tokyo": {
         "Alt": 1.68,
@@ -52,12 +52,12 @@
         "Üst": 1.48
     },
     "Melbourne City (K) - Melbourne V. (K)": {
-        "Alt": 1.63,
-        "Üst": 1.58
+        "Alt": 1.66,
+        "Üst": 1.54
     },
     "Brisbane Roar - W. S. Wanderers": {
-        "Alt": 2.03,
-        "Üst": 1.41
+        "Alt": 2.09,
+        "Üst": 1.38
     },
     "Canberra Utd (K) - Newcastle Jets (K)": {
         "Alt": 2.19,
@@ -76,15 +76,23 @@
         "Üst": 3.35
     },
     "Kawasaki Frontale - Kashiwa": {
-        "Alt": 2.05,
-        "Üst": 1.4
+        "Alt": 2.04,
+        "Üst": 1.41
     },
     "Gamba Osaka - Machida Zelvia": {
-        "Alt": 1.66,
-        "Üst": 1.66
+        "Alt": 1.64,
+        "Üst": 1.69
     },
     "Penang FA - N. Sembilan": {
-        "Alt": 1.79,
-        "Üst": 1.45
+        "Alt": 1.62,
+        "Üst": 1.59
+    },
+    "Melbourne City - Melbourne V.": {
+        "Alt": 1.62,
+        "Üst": 1.71
+    },
+    "Araz Nakhchivan PFK - Shamakhi FK": {
+        "Alt": 1.67,
+        "Üst": 1.54
     }
 }
