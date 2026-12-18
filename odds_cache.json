@@ -1,10 +1,10 @@
 {
     "PSS Sleman - Persijap Jepara": {
-        "Alt": 1.78,
-        "Üst": 1.45
+        "Alt": 1.82,
+        "Üst": 1.43
     },
     "Persik Kediri - Malut Utd": {
-        "Alt": 3.49,
+        "Alt": 3.52,
         "Üst": 3.76
     },
     "Sydney - Perth Glory": {
@@ -16,7 +16,7 @@
         "Üst": 1.59
     },
     "Bali Utd - Psim Yogyakarta": {
-        "Alt": 1.64,
+        "Alt": 1.67,
         "Üst": 3.36
     },
     "Kheybar K. - Malavan Bandar A.": {
@@ -63,32 +63,32 @@
         "Alt": 1.35,
         "Üst": 1.98
     },
-    "Norwich City U21 - Ipswich Town U21": {
-        "Alt": 2.14,
-        "Üst": 3.72
-    },
     "Esteghlal K. - F. Khuzestan": {
         "Alt": 1.35,
         "Üst": 1.97
     },
     "Imigresen - Brunei Dpmm": {
-        "Alt": 1.35,
-        "Üst": 3.73
+        "Alt": 1.34,
+        "Üst": 3.72
     },
     "AL Khaleej Saihat - AL Draih": {
         "Alt": 1.88,
         "Üst": 1.4
     },
     "URA - Mbarara": {
-        "Alt": 1.5,
-        "Üst": 1.72
+        "Alt": 1.42,
+        "Üst": 1.83
     },
     "NEC - Gaddafi": {
-        "Alt": 1.42,
-        "Üst": 1.84
+        "Alt": 3.87,
+        "Üst": 3.18
     },
     "Hay AL Amir Hassan - Ramtha SC": {
         "Alt": 3.66,
         "Üst": 1.85
+    },
+    "Bdf Xi - Matebele": {
+        "Alt": 1.42,
+        "Üst": 1.84
     }
 }
