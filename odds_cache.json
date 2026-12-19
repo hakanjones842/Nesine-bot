@@ -1,94 +1,74 @@
 {
-    "Man. City - Hull City": {
-        "Alt": 1.18,
-        "Üst": 2.0
+    "RSB Berkane - Simba SC": {
+        "Alt": 1.27,
+        "Üst": 2.16
     },
-    "Bournemouth - Coventry": {
-        "Alt": 2.21,
-        "Üst": 1.34
+    "Mas Maghrib A Fes - Horoya AC": {
+        "Alt": 1.34,
+        "Üst": 2.01
     },
-    "Leeds Utd - Fulham": {
-        "Alt": 1.38,
-        "Üst": 2.1
+    "AS Far Rabat - Azam": {
+        "Alt": 1.51,
+        "Üst": 1.71
     },
-    "SK Beveren - Mechelen": {
-        "Alt": 2.0,
-        "Üst": 1.42
+    "Durban City 2024 - Al Ahli Tripoli": {
+        "Alt": 1.55,
+        "Üst": 1.65
     },
-    "KF Skenderbeu Korce - Partizani Tirana": {
-        "Alt": 1.37,
-        "Üst": 1.94
-    },
-    "AL Shabbab - AL Hala": {
-        "Alt": 1.73,
-        "Üst": 1.49
-    },
-    "AL Hidd - Malkiya Club": {
-        "Alt": 1.53,
-        "Üst": 1.67
-    },
-    "SV Zulte Waregem (K) - OH Leuven (K)": {
-        "Alt": 1.6,
-        "Üst": 3.46
-    },
-    "FCV Dender EH - Eupen": {
-        "Alt": 1.93,
-        "Üst": 1.37
-    },
-    "KAA Gent II - RFC Liege": {
+    "C. Brugge U23 - Francs Borains": {
         "Alt": 2.01,
         "Üst": 1.34
     },
-    "Hawassa Kenema SC - Saint George SC": {
-        "Alt": 1.35,
-        "Üst": 3.1
+    "Almere City - Vitesse": {
+        "Alt": 2.56,
+        "Üst": 1.17
     },
-    "Middlesbrough - Portsmouth": {
-        "Alt": 1.76,
+    "Bochum - Magdeburg": {
+        "Alt": 1.9,
+        "Üst": 1.48
+    },
+    "Basel - Zürih": {
+        "Alt": 2.18,
+        "Üst": 1.35
+    },
+    "AS Roma - Juventus": {
+        "Alt": 1.92,
+        "Üst": 1.47
+    },
+    "Charleroi - KRC Genk": {
+        "Alt": 1.9,
+        "Üst": 1.48
+    },
+    "Lommel SK - RAAL La Louviere": {
+        "Alt": 1.74,
+        "Üst": 1.59
+    },
+    "Tamworth - Hartlepool": {
+        "Alt": 1.84,
+        "Üst": 1.41
+    },
+    "Barcelona - R. Sociedad": {
+        "Alt": 1.62,
+        "Üst": 4.12
+    },
+    "Utrecht - Heerenveen": {
+        "Alt": 2.02,
+        "Üst": 1.41
+    },
+    "O. Lyon (K) - Fleury (K)": {
+        "Alt": 3.87,
+        "Üst": 2.38
+    },
+    "Almeria - Real Valladolid": {
+        "Alt": 1.77,
         "Üst": 1.58
     },
-    "Derby County - Lincoln City": {
-        "Alt": 1.46,
-        "Üst": 1.94
+    "Lugo - Barakaldo": {
+        "Alt": 1.42,
+        "Üst": 1.84
     },
-    "Norwich City - Wolverhampton": {
-        "Alt": 1.73,
-        "Üst": 1.6
-    },
-    "Burnley - Stoke City": {
-        "Alt": 1.6,
-        "Üst": 1.73
-    },
-    "Wrexham - QPR": {
-        "Alt": 1.5,
-        "Üst": 1.87
-    },
-    "Southampton - Blackburn R.": {
-        "Alt": 2.37,
-        "Üst": 1.29
-    },
-    "Wimbledon - Oxford": {
-        "Alt": 1.84,
-        "Üst": 1.42
-    },
-    "Stockport - MK Dons": {
-        "Alt": 1.95,
-        "Üst": 1.36
-    },
-    "Reading - Leicester City": {
-        "Alt": 2.08,
-        "Üst": 1.3
-    },
-    "Wigan Ath - Peterborough": {
-        "Alt": 1.7,
-        "Üst": 1.52
-    },
-    "Leyton Orient - Notts County": {
-        "Alt": 1.65,
-        "Üst": 1.56
-    },
-    "Blackpool - Burton Albion": {
-        "Alt": 1.85,
-        "Üst": 1.41
+    "Arouca - Casa Pia": {
+        "Alt": 1.55,
+        "Üst": 1.8
     }
 }
