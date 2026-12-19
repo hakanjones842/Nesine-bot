@@ -1,74 +1,78 @@
 {
-    "RSB Berkane - Simba SC": {
-        "Alt": 1.27,
-        "Üst": 2.16
+    "River Plate - Belgrano": {
+        "Alt": 1.38,
+        "Üst": 1.91
     },
-    "Mas Maghrib A Fes - Horoya AC": {
-        "Alt": 1.34,
-        "Üst": 2.01
+    "Once Caldas - America De Cali": {
+        "Alt": 1.35,
+        "Üst": 1.97
     },
-    "AS Far Rabat - Azam": {
-        "Alt": 1.51,
-        "Üst": 1.71
+    "CD Olimpia - Marathon": {
+        "Alt": 1.5,
+        "Üst": 1.72
     },
-    "Durban City 2024 - Al Ahli Tripoli": {
-        "Alt": 1.55,
+    "Managua - Real Esteli": {
+        "Alt": 1.53,
+        "Üst": 1.68
+    },
+    "CD Fas - Fundacion F. Un Atleta": {
+        "Alt": 1.57,
+        "Üst": 1.64
+    },
+    "Wellington P. (K) - Brisbane R. (K)": {
+        "Alt": 1.64,
+        "Üst": 3.36
+    },
+    "Honda Lock - Briobecca Urayasu": {
+        "Alt": 1.56,
         "Üst": 1.65
     },
-    "C. Brugge U23 - Francs Borains": {
-        "Alt": 2.01,
-        "Üst": 1.34
+    "Tiamo Hirakata - Reinmeer Aomori": {
+        "Alt": 1.35,
+        "Üst": 3.74
     },
-    "Almere City - Vitesse": {
-        "Alt": 2.56,
-        "Üst": 1.17
+    "Okinawa SV - Criacao Shinjuku": {
+        "Alt": 1.41,
+        "Üst": 1.86
     },
-    "Bochum - Magdeburg": {
-        "Alt": 1.9,
-        "Üst": 1.48
+    "Azul Claro N. - Grulla Morioka": {
+        "Alt": 1.83,
+        "Üst": 1.43
     },
-    "Basel - Zürih": {
-        "Alt": 2.18,
+    "Metro Gallery - Central Western": {
+        "Alt": 2.31,
+        "Üst": 3.55
+    },
+    "Sydney (K) - C. Coast Marin. (K)": {
+        "Alt": 1.96,
         "Üst": 1.35
     },
-    "AS Roma - Juventus": {
-        "Alt": 1.92,
-        "Üst": 1.47
+    "H. Kong Rangers - Wofoo Tai PO": {
+        "Alt": 1.61,
+        "Üst": 3.74
     },
-    "Charleroi - KRC Genk": {
-        "Alt": 1.9,
-        "Üst": 1.48
+    "Kui Tan SC - South China": {
+        "Alt": 1.78,
+        "Üst": 3.38
     },
-    "Lommel SK - RAAL La Louviere": {
-        "Alt": 1.74,
-        "Üst": 1.59
+    "Adelaide Utd - Newcastle Utd Jets": {
+        "Alt": 2.84,
+        "Üst": 1.17
     },
-    "Tamworth - Hartlepool": {
-        "Alt": 1.84,
+    "Bhayangkara - Pusamania Borneo": {
+        "Alt": 1.66,
+        "Üst": 1.54
+    },
+    "Arema - Persib Bandung": {
+        "Alt": 1.85,
         "Üst": 1.41
     },
-    "Barcelona - R. Sociedad": {
-        "Alt": 1.62,
-        "Üst": 4.12
+    "Hong Kong - Kitchee SC": {
+        "Alt": 3.58,
+        "Üst": 1.96
     },
-    "Utrecht - Heerenveen": {
-        "Alt": 2.02,
-        "Üst": 1.41
-    },
-    "O. Lyon (K) - Fleury (K)": {
-        "Alt": 3.87,
-        "Üst": 2.38
-    },
-    "Almeria - Real Valladolid": {
-        "Alt": 1.77,
-        "Üst": 1.58
-    },
-    "Lugo - Barakaldo": {
-        "Alt": 1.42,
-        "Üst": 1.84
-    },
-    "Arouca - Casa Pia": {
-        "Alt": 1.55,
-        "Üst": 1.8
+    "Kuching FA - Selangor FA": {
+        "Alt": 1.94,
+        "Üst": 1.36
     }
 }
