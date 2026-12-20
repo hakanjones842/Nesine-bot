@@ -1,86 +1,70 @@
 {
-    "Beşiktaş - Rizespor": {
-        "Alt": 2.77,
-        "Üst": 1.19
+    "Atalanta - Napoli": {
+        "Alt": 2.45,
+        "Üst": 1.26
     },
-    "Muğlaspor - A. Keçiörengücü": {
-        "Alt": 1.74,
-        "Üst": 1.48
+    "RC Deportivo - Real Madrid": {
+        "Alt": 3.04,
+        "Üst": 1.15
     },
-    "Colombe - Orlando Pirates": {
-        "Alt": 1.18,
-        "Üst": 2.49
+    "Arsenal Sarandi - Atl Camioneros": {
+        "Alt": 3.56,
+        "Üst": 2.98
     },
-    "Wiliete SC - Nouadhibou": {
-        "Alt": 1.25,
-        "Üst": 2.22
+    "Castellon - Granada": {
+        "Alt": 2.01,
+        "Üst": 1.42
     },
-    "El Ahly (Mıs) - R. Casablanca": {
-        "Alt": 1.53,
-        "Üst": 1.67
+    "Humble Lions - Tivoli Gardens": {
+        "Alt": 3.78,
+        "Üst": 2.4
     },
-    "AS Real Bamako - Black Bulls": {
-        "Alt": 1.23,
-        "Üst": 2.3
-    },
-    "East Riffa - Al Najma": {
-        "Alt": 1.52,
-        "Üst": 1.7
-    },
-    "Hassania A. - CODM Meknes": {
-        "Alt": 1.35,
-        "Üst": 1.98
-    },
-    "Carlisle - Aldershot": {
-        "Alt": 2.43,
-        "Üst": 1.2
-    },
-    "Partick Thistle (K) - Motherwell Lfc (K)": {
+    "Cavalier - Dunbeholden": {
         "Alt": 1.81,
         "Üst": 1.44
     },
-    "Rayo Ciudad U19 - AD Alcorcon U19": {
-        "Alt": 1.67,
-        "Üst": 1.54
+    "Mount Pleasant - Tru Juice": {
+        "Alt": 1.71,
+        "Üst": 1.51
     },
-    "Villarrubia - Manchego Ciudad R.": {
-        "Alt": 1.41,
-        "Üst": 1.85
+    "Santa Clara - V. Guimaraes": {
+        "Alt": 1.44,
+        "Üst": 1.97
     },
-    "Club Deportivo Aoiz - UD Mutilvera": {
-        "Alt": 1.63,
-        "Üst": 1.58
+    "Waterhouse - Portmore Utd": {
+        "Alt": 1.38,
+        "Üst": 1.91
     },
-    "Oyonesa - Alfaro": {
-        "Alt": 1.58,
-        "Üst": 1.63
+    "Municipal - Xelaju": {
+        "Alt": 1.59,
+        "Üst": 1.62
     },
-    "RB Linense - CD Egabrense": {
-        "Alt": 1.62,
-        "Üst": 1.59
+    "Macarthur - C. C. Mariners": {
+        "Alt": 1.99,
+        "Üst": 1.43
     },
-    "CD Mosconia - Club Siero": {
-        "Alt": 1.7,
-        "Üst": 1.52
-    },
-    "Osasuna B - Naxara CD": {
-        "Alt": 1.47,
-        "Üst": 1.75
-    },
-    "CD Cieza - Real Murcia B": {
-        "Alt": 1.53,
-        "Üst": 1.68
-    },
-    "Badajoz - CD Estepona": {
+    "Farmel - PSM Makassar": {
         "Alt": 1.72,
         "Üst": 1.5
     },
-    "CD Xerez - Mijas Las Lagunas": {
-        "Alt": 1.76,
-        "Üst": 1.47
+    "Chinland - Shan Utd": {
+        "Alt": 3.93,
+        "Üst": 2.28
     },
-    "Real Avila - Talavera R.": {
-        "Alt": 1.52,
-        "Üst": 1.7
+    "Lazio U20 - Hellas Verona U20": {
+        "Alt": 1.48,
+        "Üst": 1.75
+    },
+    "Ulinzi Stars - Aps Bomet": {
+        "Alt": 1.33,
+        "Üst": 3.14
+    },
+    "Imisli FK - Sabah": {
+        "Alt": 1.89,
+        "Üst": 1.39
+    },
+    "Migori Youth - Bandari": {
+        "Alt": 4.01,
+        "Üst": 2.93
     }
 }
