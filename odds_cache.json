@@ -1,94 +1,86 @@
 {
-    "Zira - Turan Tovuz": {
-        "Alt": 1.29,
-        "Üst": 2.1
+    "Beşiktaş - Rizespor": {
+        "Alt": 2.77,
+        "Üst": 1.19
     },
-    "Saint Lo Manche U19 - Merignac Sa U19": {
-        "Alt": 2.68,
-        "Üst": 1.14
-    },
-    "Real Valladolid U19 - CD Betono U19": {
-        "Alt": 3.86,
-        "Üst": 2.08
-    },
-    "Danok Bat U19 - Real Sociedad U19": {
-        "Alt": 1.35,
-        "Üst": 3.78
-    },
-    "CYD Leonesa Sad U19 - Santutxu U19": {
-        "Alt": 2.01,
-        "Üst": 1.34
-    },
-    "CD Oberena U19 - UE Sant Andreu U19": {
-        "Alt": 1.95,
-        "Üst": 1.36
-    },
-    "Girona U19 - CA Osasuna U19": {
-        "Alt": 2.48,
-        "Üst": 1.18
-    },
-    "Damm U19 - Real Zaragoza U19": {
-        "Alt": 1.87,
-        "Üst": 1.41
-    },
-    "Badalona U19 - R. Club Zaragoza U19": {
-        "Alt": 2.08,
-        "Üst": 3.32
-    },
-    "CD Espanyol Barca U19 - Barcelona U19": {
-        "Alt": 3.88,
-        "Üst": 3.89
-    },
-    "UD Valle de A. U19 - Atl de Monzon U19": {
-        "Alt": 2.48,
-        "Üst": 1.18
-    },
-    "AD Union Adarve U19 - Las Rozas U19": {
-        "Alt": 1.64,
-        "Üst": 1.57
-    },
-    "R. Majadahonda U19 - CD Toledo U19": {
-        "Alt": 1.91,
-        "Üst": 1.38
-    },
-    "Getafe U19 - Ads Hortaleza U19": {
-        "Alt": 1.98,
-        "Üst": 1.35
-    },
-    "Atl Madrid U19 - Rayo Vallecano U19": {
-        "Alt": 2.66,
-        "Üst": 3.49
-    },
-    "Leganes U19 - Real Madrid U19": {
-        "Alt": 1.84,
-        "Üst": 1.42
-    },
-    "Minor Nigran U19 - Santiago Comp. U19": {
-        "Alt": 1.96,
-        "Üst": 3.32
-    },
-    "G. de Torrelavega U19 - R. Santander U19": {
-        "Alt": 2.94,
-        "Üst": 1.1
-    },
-    "CD Marina U19 - Victoria U19": {
-        "Alt": 3.06,
-        "Üst": 3.56
-    },
-    "Real Sporting Gijon U19 - RC Celta de Vigo U19": {
-        "Alt": 2.48,
-        "Üst": 1.18
-    },
-    "Real Oviedo U19 - Real Aviles S. J. U19": {
-        "Alt": 1.95,
-        "Üst": 1.36
-    },
-    "Ural U19 - D. La Coruna U19": {
-        "Alt": 2.19,
+    "Muğlaspor - A. Keçiörengücü": {
+        "Alt": 1.74,
         "Üst": 1.48
     },
-    "CD Lugo U19 - CD Roces U19": {
-        "Alt": 1.83,
-        "Üst": 1.43
+    "Colombe - Orlando Pirates": {
+        "Alt": 1.18,
+        "Üst": 2.49
+    },
+    "Wiliete SC - Nouadhibou": {
+        "Alt": 1.25,
+        "Üst": 2.22
+    },
+    "El Ahly (Mıs) - R. Casablanca": {
+        "Alt": 1.53,
+        "Üst": 1.67
+    },
+    "AS Real Bamako - Black Bulls": {
+        "Alt": 1.23,
+        "Üst": 2.3
+    },
+    "East Riffa - Al Najma": {
+        "Alt": 1.52,
+        "Üst": 1.7
+    },
+    "Hassania A. - CODM Meknes": {
+        "Alt": 1.35,
+        "Üst": 1.98
+    },
+    "Carlisle - Aldershot": {
+        "Alt": 2.43,
+        "Üst": 1.2
+    },
+    "Partick Thistle (K) - Motherwell Lfc (K)": {
+        "Alt": 1.81,
+        "Üst": 1.44
+    },
+    "Rayo Ciudad U19 - AD Alcorcon U19": {
+        "Alt": 1.67,
+        "Üst": 1.54
+    },
+    "Villarrubia - Manchego Ciudad R.": {
+        "Alt": 1.41,
+        "Üst": 1.85
+    },
+    "Club Deportivo Aoiz - UD Mutilvera": {
+        "Alt": 1.63,
+        "Üst": 1.58
+    },
+    "Oyonesa - Alfaro": {
+        "Alt": 1.58,
+        "Üst": 1.63
+    },
+    "RB Linense - CD Egabrense": {
+        "Alt": 1.62,
+        "Üst": 1.59
+    },
+    "CD Mosconia - Club Siero": {
+        "Alt": 1.7,
+        "Üst": 1.52
+    },
+    "Osasuna B - Naxara CD": {
+        "Alt": 1.47,
+        "Üst": 1.75
+    },
+    "CD Cieza - Real Murcia B": {
+        "Alt": 1.53,
+        "Üst": 1.68
+    },
+    "Badajoz - CD Estepona": {
+        "Alt": 1.72,
+        "Üst": 1.5
+    },
+    "CD Xerez - Mijas Las Lagunas": {
+        "Alt": 1.76,
+        "Üst": 1.47
+    },
+    "Real Avila - Talavera R.": {
+        "Alt": 1.52,
+        "Üst": 1.7
     }
 }
