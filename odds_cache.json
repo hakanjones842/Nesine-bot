@@ -1,55 +1,27 @@
 {
-    "Managua - Real Esteli": {
-        "Alt": 1.53,
-        "Üst": 1.68
-    },
-    "CD Fas - Fundacion F. Un Atleta": {
-        "Alt": 1.52,
-        "Üst": 1.7
-    },
-    "Wellington P. (K) - Brisbane R. (K)": {
-        "Alt": 1.6,
-        "Üst": 3.39
-    },
-    "Honda Lock - Briobecca Urayasu": {
-        "Alt": 1.56,
-        "Üst": 1.65
-    },
-    "Tiamo Hirakata - Reinmeer Aomori": {
-        "Alt": 1.97,
-        "Üst": 1.35
-    },
-    "Okinawa SV - Criacao Shinjuku": {
-        "Alt": 1.41,
-        "Üst": 1.86
-    },
-    "Azul Claro N. - Grulla Morioka": {
-        "Alt": 1.83,
-        "Üst": 1.43
-    },
     "Metro Gallery - Central Western": {
-        "Alt": 2.22,
-        "Üst": 3.77
+        "Alt": 1.86,
+        "Üst": 3.7
     },
     "Sydney (K) - C. Coast Marin. (K)": {
-        "Alt": 1.96,
-        "Üst": 1.35
+        "Alt": 1.88,
+        "Üst": 1.4
     },
     "H. Kong Rangers - Wofoo Tai PO": {
-        "Alt": 1.58,
-        "Üst": 3.76
+        "Alt": 1.53,
+        "Üst": 3.77
     },
     "Kui Tan SC - South China": {
-        "Alt": 1.78,
-        "Üst": 3.38
+        "Alt": 1.47,
+        "Üst": 3.55
     },
     "Adelaide Utd - Newcastle Utd Jets": {
-        "Alt": 2.84,
+        "Alt": 2.88,
         "Üst": 1.17
     },
     "Bhayangkara - Pusamania Borneo": {
-        "Alt": 1.66,
-        "Üst": 1.54
+        "Alt": 1.64,
+        "Üst": 1.57
     },
     "Arema - Persib Bandung": {
         "Alt": 1.85,
@@ -63,6 +35,10 @@
         "Alt": 1.91,
         "Üst": 1.38
     },
+    "UD Las Palmas U19 - AD Huracan U19": {
+        "Alt": 2.12,
+        "Üst": 3.55
+    },
     "UD Sanse - Fuenlabrada": {
         "Alt": 1.63,
         "Üst": 1.58
@@ -74,5 +50,9 @@
     "Gençlerbirliği - Çorum FK": {
         "Alt": 1.67,
         "Üst": 1.65
+    },
+    "İstanbulspor - Sivasspor": {
+        "Alt": 1.72,
+        "Üst": 1.5
     }
 }
