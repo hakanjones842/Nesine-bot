@@ -1,35 +1,23 @@
 {
-    "River Plate - Belgrano": {
-        "Alt": 1.38,
-        "Üst": 1.91
-    },
-    "Once Caldas - America De Cali": {
-        "Alt": 1.35,
-        "Üst": 1.97
-    },
-    "CD Olimpia - Marathon": {
-        "Alt": 1.5,
-        "Üst": 1.72
-    },
     "Managua - Real Esteli": {
         "Alt": 1.53,
         "Üst": 1.68
     },
     "CD Fas - Fundacion F. Un Atleta": {
-        "Alt": 1.57,
-        "Üst": 1.64
+        "Alt": 1.52,
+        "Üst": 1.7
     },
     "Wellington P. (K) - Brisbane R. (K)": {
-        "Alt": 1.64,
-        "Üst": 3.36
+        "Alt": 1.6,
+        "Üst": 3.39
     },
     "Honda Lock - Briobecca Urayasu": {
         "Alt": 1.56,
         "Üst": 1.65
     },
     "Tiamo Hirakata - Reinmeer Aomori": {
-        "Alt": 1.35,
-        "Üst": 3.74
+        "Alt": 1.97,
+        "Üst": 1.35
     },
     "Okinawa SV - Criacao Shinjuku": {
         "Alt": 1.41,
@@ -40,16 +28,16 @@
         "Üst": 1.43
     },
     "Metro Gallery - Central Western": {
-        "Alt": 2.31,
-        "Üst": 3.55
+        "Alt": 2.22,
+        "Üst": 3.77
     },
     "Sydney (K) - C. Coast Marin. (K)": {
         "Alt": 1.96,
         "Üst": 1.35
     },
     "H. Kong Rangers - Wofoo Tai PO": {
-        "Alt": 1.61,
-        "Üst": 3.74
+        "Alt": 1.58,
+        "Üst": 3.76
     },
     "Kui Tan SC - South China": {
         "Alt": 1.78,
@@ -69,10 +57,22 @@
     },
     "Hong Kong - Kitchee SC": {
         "Alt": 3.58,
-        "Üst": 1.96
+        "Üst": 1.98
     },
     "Kuching FA - Selangor FA": {
-        "Alt": 1.94,
-        "Üst": 1.36
+        "Alt": 1.91,
+        "Üst": 1.38
+    },
+    "UD Sanse - Fuenlabrada": {
+        "Alt": 1.63,
+        "Üst": 1.58
+    },
+    "Juventus U20 - Fiorentina U20": {
+        "Alt": 1.72,
+        "Üst": 1.51
+    },
+    "Gençlerbirliği - Çorum FK": {
+        "Alt": 1.67,
+        "Üst": 1.65
     }
 }
