@@ -1,86 +1,94 @@
 {
-    "Un. Craiova - Otelul Galati": {
-        "Alt": 1.89,
-        "Üst": 1.39
-    },
-    "Rio Ave - Benfica": {
-        "Alt": 1.06,
-        "Üst": 1.81
-    },
-    "Wolverhampton U21 - Derby County U21": {
-        "Alt": 2.65,
-        "Üst": 3.54
-    },
-    "Sunderland U21 - Fulham U21": {
-        "Alt": 3.28,
-        "Üst": 4.13
-    },
-    "Everton U21 - W. Bromwich U21": {
-        "Alt": 2.12,
-        "Üst": 3.56
-    },
-    "Birmingham City U21 - Reading U21": {
-        "Alt": 1.9,
-        "Üst": 3.37
-    },
-    "Leicester City U21 - Chelsea U21": {
-        "Alt": 1.65,
-        "Üst": 3.64
-    },
-    "Tottenham U21 - Brighton U21": {
-        "Alt": 2.65,
-        "Üst": 3.73
-    },
-    "Newcastle U21 - Bournemouth U21": {
-        "Alt": 3.01,
-        "Üst": 3.74
-    },
-    "Celta Vigo B - C. Dep. Eldense": {
-        "Alt": 1.71,
-        "Üst": 1.62
-    },
-    "Redditch Utd - Worcester City": {
-        "Alt": 1.52,
-        "Üst": 1.69
-    },
-    "Chelsea - Aston Villa": {
-        "Alt": 2.11,
-        "Üst": 1.37
-    },
-    "Ath Bilbao - Real Betis": {
-        "Alt": 2.09,
-        "Üst": 1.38
-    },
-    "Famalicao - Porto": {
-        "Alt": 1.91,
-        "Üst": 1.47
-    },
-    "Chapelton Maroons - Montego Bay Utd": {
-        "Alt": 3.72,
-        "Üst": 1.72
-    },
     "Arnett Gardens - Racing Utd": {
-        "Alt": 1.78,
-        "Üst": 1.46
+        "Alt": 1.98,
+        "Üst": 1.35
     },
     "Dewa Utd - Bali Utd": {
-        "Alt": 2.44,
-        "Üst": 3.43
-    },
-    "Psim Yogyakarta - Garuda Yaksa": {
-        "Alt": 1.72,
-        "Üst": 1.5
-    },
-    "Malut Utd - PSS Sleman": {
-        "Alt": 1.87,
+        "Alt": 2.3,
         "Üst": 3.44
     },
+    "Psim Yogyakarta - Garuda Yaksa": {
+        "Alt": 1.74,
+        "Üst": 1.48
+    },
+    "Malut Utd - PSS Sleman": {
+        "Alt": 2.14,
+        "Üst": 1.32
+    },
     "Hoang Anh - Hong Linh": {
-        "Alt": 1.33,
-        "Üst": 2.02
+        "Alt": 1.21,
+        "Üst": 3.51
     },
     "Mes Kerman - Pars Jonoubi": {
         "Alt": 1.12,
         "Üst": 2.81
+    },
+    "Saipa - Fard": {
+        "Alt": 1.19,
+        "Üst": 2.46
+    },
+    "Farense U23 - Penafiel U23": {
+        "Alt": 1.84,
+        "Üst": 1.41
+    },
+    "Braga U23 - Estrela A. U23": {
+        "Alt": 2.15,
+        "Üst": 3.31
+    },
+    "Portimonense U23 - Leixoes U23": {
+        "Alt": 1.96,
+        "Üst": 1.35
+    },
+    "Rayong - Sisaket Utd": {
+        "Alt": 1.84,
+        "Üst": 1.42
+    },
+    "Phu Dong - CLB Viettel": {
+        "Alt": 1.5,
+        "Üst": 1.72
+    },
+    "Bengaluru - Punjab": {
+        "Alt": 1.61,
+        "Üst": 1.59
+    },
+    "Persebaya - Persik Kediri": {
+        "Alt": 1.59,
+        "Üst": 1.62
+    },
+    "Persijap Jepara - Persija Jakarta": {
+        "Alt": 1.61,
+        "Üst": 3.45
+    },
+    "Bangkok Utd - Chiangrai Utd": {
+        "Alt": 1.7,
+        "Üst": 1.52
+    },
+    "Al Zlfe - AL Akhdood": {
+        "Alt": 1.83,
+        "Üst": 1.43
+    },
+    "AL Raed - AL Jandal": {
+        "Alt": 1.56,
+        "Üst": 1.65
+    },
+    "Samail SC - Oman": {
+        "Alt": 1.64,
+        "Üst": 1.57
+    },
+    "Bolton Wanderers U21 - Wigan Ath U21": {
+        "Alt": 2.13,
+        "Üst": 3.98
+    },
+    "S. Wednesday U21 - Peterborough Utd U21": {
+        "Alt": 1.31,
+        "Üst": 4.24
+    },
+    "Hull City U21 - Huddersfield T. U21": {
+        "Alt": 3.18,
+        "Üst": 4.0
+    },
+    "Esperance T. - ES Zarzis": {
+        "Alt": 1.56,
+        "Üst": 1.65
     }
 }
