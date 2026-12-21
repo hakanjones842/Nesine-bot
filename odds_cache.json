@@ -1,35 +1,35 @@
 {
     "Macarthur - C. C. Mariners": {
-        "Alt": 1.99,
-        "Üst": 1.43
+        "Alt": 1.95,
+        "Üst": 1.46
     },
     "Farmel - PSM Makassar": {
-        "Alt": 1.69,
-        "Üst": 1.53
+        "Alt": 1.61,
+        "Üst": 1.59
     },
     "Chinland - Shan Utd": {
-        "Alt": 3.93,
-        "Üst": 2.28
+        "Alt": 3.88,
+        "Üst": 2.08
     },
     "Lazio U20 - Hellas Verona U20": {
         "Alt": 1.48,
         "Üst": 1.75
     },
     "Ulinzi Stars - Aps Bomet": {
-        "Alt": 1.53,
-        "Üst": 2.88
+        "Alt": 1.4,
+        "Üst": 3.0
     },
     "Imisli FK - Sabah": {
-        "Alt": 1.89,
-        "Üst": 1.39
+        "Alt": 1.96,
+        "Üst": 1.36
     },
     "Migori Youth - Bandari": {
-        "Alt": 4.01,
-        "Üst": 2.93
+        "Alt": 3.72,
+        "Üst": 2.92
     },
     "Shabana - KCB Nairobi": {
-        "Alt": 1.52,
-        "Üst": 2.91
+        "Alt": 1.49,
+        "Üst": 2.89
     },
     "Bac Ninh - Thanh Hoa": {
         "Alt": 1.53,
@@ -44,47 +44,43 @@
         "Üst": 1.65
     },
     "Sassuolo U20 - Roma U20": {
-        "Alt": 1.78,
-        "Üst": 3.34
+        "Alt": 1.74,
+        "Üst": 3.36
     },
     "Mara Sugar - Muranga Seal": {
-        "Alt": 4.06,
-        "Üst": 3.11
+        "Alt": 4.36,
+        "Üst": 3.17
     },
     "AL Jeel - AL Bukayriyah": {
         "Alt": 1.42,
         "Üst": 1.83
     },
     "Ha Noi - Nam Dinh": {
-        "Alt": 1.77,
-        "Üst": 1.47
+        "Alt": 1.71,
+        "Üst": 1.51
     },
     "AL Orubah - AL Wehda": {
         "Alt": 1.72,
         "Üst": 1.49
     },
     "Ethiopia Nigd Bank - Hadiya Hossana": {
-        "Alt": 4.8,
-        "Üst": 3.09
-    },
-    "AL Ula - AL Tai": {
-        "Alt": 3.77,
-        "Üst": 1.56
+        "Alt": 4.71,
+        "Üst": 3.04
     },
     "Ibri - AL Nahda": {
-        "Alt": 1.63,
-        "Üst": 1.57
+        "Alt": 1.58,
+        "Üst": 1.63
     },
     "Sohar - AL Nasr": {
         "Alt": 1.46,
         "Üst": 1.78
     },
     "Negelle Arsi - Welwalu Adigrat": {
-        "Alt": 3.58,
-        "Üst": 2.92
+        "Alt": 3.55,
+        "Üst": 2.94
     },
     "Umm Salal SC - AL Shamal": {
-        "Alt": 1.96,
-        "Üst": 1.35
+        "Alt": 2.13,
+        "Üst": 1.29
     }
 }
