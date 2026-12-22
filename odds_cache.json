@@ -1,59 +1,7 @@
 {
-    "Braga - A. de Viseu": {
-        "Alt": 2.14,
-        "Üst": 1.36
-    },
-    "CR Belouizdad - JS Kabylie": {
-        "Alt": 1.22,
-        "Üst": 2.35
-    },
-    "Notts County - Blackpool": {
-        "Alt": 1.76,
-        "Üst": 1.47
-    },
-    "Barnet - Leicester City": {
-        "Alt": 2.14,
-        "Üst": 1.29
-    },
-    "Luton Town - Crystal Palace U21": {
-        "Alt": 1.05,
-        "Üst": 1.74
-    },
-    "Wycombe - Arsenal U21": {
-        "Alt": 2.87,
-        "Üst": 1.11
-    },
-    "W. Ham U21 - Millwall U21": {
-        "Alt": 2.86,
-        "Üst": 3.64
-    },
-    "Charlton Ath U21 - Stoke City U21": {
-        "Alt": 2.45,
-        "Üst": 3.84
-    },
-    "Caernarfon - Haverfordwest C.": {
-        "Alt": 1.85,
-        "Üst": 1.41
-    },
-    "Mansfield - Leyton Orient": {
-        "Alt": 1.96,
-        "Üst": 1.35
-    },
-    "Taunton Town - Frome": {
-        "Alt": 2.25,
-        "Üst": 3.5
-    },
-    "Inter - Lazio": {
-        "Alt": 2.18,
-        "Üst": 1.35
-    },
-    "Sporting CP - Estoril Praia": {
-        "Alt": 1.17,
-        "Üst": 1.93
-    },
     "America (K) - Monterrey (K)": {
-        "Alt": 1.74,
-        "Üst": 3.56
+        "Alt": 1.76,
+        "Üst": 3.59
     },
     "Madura Utd - Persita Tangerang": {
         "Alt": 1.71,
@@ -78,5 +26,65 @@
     "N. Zamini Tehran - Palayesh Naft B. A.": {
         "Alt": 1.13,
         "Üst": 1.25
+    },
+    "Rasisalai Utd - Prachuap": {
+        "Alt": 2.09,
+        "Üst": 3.28
+    },
+    "Naft Gachsaran - Mes Rafsanjan": {
+        "Alt": 1.24,
+        "Üst": 1.23
+    },
+    "Mes Shahr e B. - Esteghlal K.": {
+        "Alt": 1.35,
+        "Üst": 1.98
+    },
+    "Sukhothai - BG Pathum Utd": {
+        "Alt": 1.68,
+        "Üst": 1.53
+    },
+    "Malavan Bandar A. - Esteghlal": {
+        "Alt": 1.37,
+        "Üst": 1.93
+    },
+    "Persib Bandung - Bhayangkara": {
+        "Alt": 1.78,
+        "Üst": 3.23
+    },
+    "Shahin Bandar Ameri - Besat Kermanshah": {
+        "Alt": 1.15,
+        "Üst": 1.17
+    },
+    "Uthai Thani - Buriram Utd": {
+        "Alt": 2.34,
+        "Üst": 3.25
+    },
+    "Reyady Abaseya - AL Ansar SC": {
+        "Alt": 1.88,
+        "Üst": 1.4
+    },
+    "Johor Darul - Selangor FA": {
+        "Alt": 2.05,
+        "Üst": 3.59
+    },
+    "AL Najma - AL Saqer": {
+        "Alt": 1.5,
+        "Üst": 1.72
+    },
+    "AL Jabalain - AL Adalh": {
+        "Alt": 1.78,
+        "Üst": 1.46
+    },
+    "KF Laci - KF Skenderbeu Korce": {
+        "Alt": 3.99,
+        "Üst": 3.13
+    },
+    "Partizani Tirana - Af Elbasani": {
+        "Alt": 1.43,
+        "Üst": 1.82
+    },
+    "AL Ittihad K. - Baniyas": {
+        "Alt": 1.88,
+        "Üst": 1.4
     }
 }
