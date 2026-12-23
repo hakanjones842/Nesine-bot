@@ -1,71 +1,15 @@
 {
-    "Mas Maghrib A Fes - Moghreb": {
-        "Alt": 1.43,
-        "Üst": 1.83
-    },
-    "Smouha SC - Pyramids": {
-        "Alt": 1.23,
-        "Üst": 2.27
-    },
-    "Zamalek - Talaea Gaish": {
-        "Alt": 1.31,
-        "Üst": 2.05
-    },
-    "Portimonense - Lusitania": {
-        "Alt": 1.41,
-        "Üst": 1.86
-    },
-    "Olympiakos - AEK Athens": {
-        "Alt": 1.69,
-        "Üst": 1.53
-    },
-    "Arbroath - Inverness": {
-        "Alt": 1.65,
-        "Üst": 1.56
-    },
-    "Ayr Utd - G. Morton": {
-        "Alt": 1.61,
-        "Üst": 1.59
-    },
-    "Ross County - Montrose": {
-        "Alt": 1.08,
-        "Üst": 2.21
-    },
-    "Alloa - East Fife": {
-        "Alt": 1.6,
-        "Üst": 1.6
-    },
-    "Stranraer - Annan Ath": {
-        "Alt": 1.91,
-        "Üst": 1.38
-    },
-    "Elgin City - Forfar": {
-        "Alt": 1.96,
-        "Üst": 1.35
-    },
-    "AS Far Rabat - U. Sp. Amal Tiznit": {
-        "Alt": 1.64,
-        "Üst": 1.57
-    },
-    "Portmore Utd - Cavalier": {
-        "Alt": 1.62,
-        "Üst": 1.59
-    },
-    "Tondela - Benfica B": {
-        "Alt": 1.92,
-        "Üst": 1.37
-    },
     "Waterhouse - Humble Lions": {
-        "Alt": 3.68,
-        "Üst": 2.1
+        "Alt": 3.76,
+        "Üst": 2.16
     },
     "Alajuelense - CS Cartagines": {
-        "Alt": 1.58,
-        "Üst": 1.63
+        "Alt": 1.29,
+        "Üst": 2.1
     },
     "Pusamania Borneo - Arema": {
-        "Alt": 1.88,
-        "Üst": 1.4
+        "Alt": 1.84,
+        "Üst": 1.41
     },
     "Pattani - Chonburi": {
         "Alt": 1.83,
@@ -74,5 +18,69 @@
     "Zob Ahan - Kheybar K.": {
         "Alt": 1.29,
         "Üst": 2.12
+    },
+    "Fajr Sepasi - Shams Azar Qazvin": {
+        "Alt": 1.28,
+        "Üst": 2.14
+    },
+    "AL Taraji Club - AL Rayan": {
+        "Alt": 1.61,
+        "Üst": 1.59
+    },
+    "Lamphun Warrior - Ratchaburi": {
+        "Alt": 1.84,
+        "Üst": 1.42
+    },
+    "Al Jazeera - AL Arabi": {
+        "Alt": 1.48,
+        "Üst": 1.74
+    },
+    "Haras Hodood - Maleyat Kafr El Z.": {
+        "Alt": 3.97,
+        "Üst": 2.91
+    },
+    "Entag Harby - Masar": {
+        "Alt": 1.47,
+        "Üst": 3.02
+    },
+    "Ismaily Sc - Team Cairo": {
+        "Alt": 4.6,
+        "Üst": 3.22
+    },
+    "Tanta - Kahrabaa Ismailia": {
+        "Alt": 1.44,
+        "Üst": 3.04
+    },
+    "La Viena - Baladiyyat AL M.": {
+        "Alt": 1.19,
+        "Üst": 3.48
+    },
+    "AL Nasr Cairo - Telecom Egypt": {
+        "Alt": 1.29,
+        "Üst": 2.12
+    },
+    "S Sazi Qeshm - Ario Eslamshahr": {
+        "Alt": 1.07,
+        "Üst": 3.17
+    },
+    "Al Nasr Dubai - Khor Fakkan": {
+        "Alt": 2.14,
+        "Üst": 1.28
+    },
+    "AL Kahraba - AL Mosul SC": {
+        "Alt": 1.34,
+        "Üst": 2.0
+    },
+    "Paykan - M. Sepahan": {
+        "Alt": 1.46,
+        "Üst": 1.78
+    },
+    "Olympique B. - Club Sportif Sfaxien": {
+        "Alt": 1.25,
+        "Üst": 2.24
+    },
+    "Khaitan SC - AL Tadhamon": {
+        "Alt": 1.99,
+        "Üst": 1.35
     }
 }
