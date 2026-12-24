@@ -1,12 +1,4 @@
 {
-    "Waterhouse - Humble Lions": {
-        "Alt": 3.76,
-        "Üst": 2.16
-    },
-    "Alajuelense - CS Cartagines": {
-        "Alt": 1.29,
-        "Üst": 2.1
-    },
     "Pusamania Borneo - Arema": {
         "Alt": 1.84,
         "Üst": 1.41
@@ -16,16 +8,16 @@
         "Üst": 1.43
     },
     "Zob Ahan - Kheybar K.": {
-        "Alt": 1.29,
-        "Üst": 2.12
+        "Alt": 1.28,
+        "Üst": 2.15
     },
     "Fajr Sepasi - Shams Azar Qazvin": {
         "Alt": 1.28,
-        "Üst": 2.14
+        "Üst": 2.15
     },
     "AL Taraji Club - AL Rayan": {
-        "Alt": 1.61,
-        "Üst": 1.59
+        "Alt": 1.8,
+        "Üst": 1.44
     },
     "Lamphun Warrior - Ratchaburi": {
         "Alt": 1.84,
@@ -41,11 +33,11 @@
     },
     "Entag Harby - Masar": {
         "Alt": 1.47,
-        "Üst": 3.02
+        "Üst": 3.0
     },
     "Ismaily Sc - Team Cairo": {
-        "Alt": 4.6,
-        "Üst": 3.22
+        "Alt": 4.38,
+        "Üst": 3.17
     },
     "Tanta - Kahrabaa Ismailia": {
         "Alt": 1.44,
@@ -82,5 +74,13 @@
     "Khaitan SC - AL Tadhamon": {
         "Alt": 1.99,
         "Üst": 1.35
+    },
+    "AL Ittihad - ZED": {
+        "Alt": 1.24,
+        "Üst": 2.25
+    },
+    "AL Talaba - Erbil SC": {
+        "Alt": 1.48,
+        "Üst": 1.75
     }
 }
