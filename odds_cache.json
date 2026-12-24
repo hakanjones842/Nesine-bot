@@ -1,86 +1,78 @@
 {
-    "Gaziantep FK - Balıkesirspor": {
-        "Alt": 3.54,
-        "Üst": 2.12
+    "Al Kuveyt SC - Al Fehaheel": {
+        "Alt": 2.38,
+        "Üst": 1.21
     },
-    "Pattani - Chonburi": {
-        "Alt": 1.83,
-        "Üst": 1.43
+    "Teuta - KF Egnatia R.": {
+        "Alt": 1.37,
+        "Üst": 1.93
     },
-    "Zob Ahan - Kheybar K.": {
-        "Alt": 1.28,
-        "Üst": 2.15
-    },
-    "Fajr Sepasi - Shams Azar Qazvin": {
-        "Alt": 1.28,
-        "Üst": 2.15
-    },
-    "AL Taraji Club - AL Rayan": {
-        "Alt": 1.84,
-        "Üst": 1.42
-    },
-    "A. Keçiörengücü - Kocaelispor": {
-        "Alt": 1.94,
-        "Üst": 1.36
-    },
-    "Lamphun Warrior - Ratchaburi": {
-        "Alt": 1.87,
-        "Üst": 1.4
-    },
-    "Al Jazeera - AL Arabi": {
-        "Alt": 1.48,
-        "Üst": 1.74
-    },
-    "Haras Hodood - Maleyat Kafr El Z.": {
-        "Alt": 3.97,
-        "Üst": 2.91
-    },
-    "Entag Harby - Masar": {
+    "D. Tirana - KF Tirana": {
         "Alt": 1.3,
         "Üst": 2.08
     },
-    "Ismaily Sc - Team Cairo": {
-        "Alt": 5.04,
-        "Üst": 3.32
+    "Dodoma - Young Africans SC": {
+        "Alt": 1.4,
+        "Üst": 1.79
     },
-    "Tanta - Kahrabaa Ismailia": {
-        "Alt": 1.44,
-        "Üst": 3.04
-    },
-    "La Viena - Baladiyyat AL M.": {
-        "Alt": 5.35,
-        "Üst": 3.45
-    },
-    "AL Nasr Cairo - Telecom Egypt": {
-        "Alt": 5.08,
-        "Üst": 3.42
-    },
-    "S Sazi Qeshm - Ario Eslamshahr": {
-        "Alt": 1.06,
-        "Üst": 3.22
-    },
-    "Al Nasr Dubai - Khor Fakkan": {
-        "Alt": 2.14,
-        "Üst": 1.28
-    },
-    "AL Kahraba - AL Mosul SC": {
-        "Alt": 1.34,
-        "Üst": 2.0
-    },
-    "Paykan - M. Sepahan": {
-        "Alt": 1.46,
-        "Üst": 1.78
-    },
-    "Olympique B. - Club Sportif Sfaxien": {
+    "R. Casablanca - Wydad": {
         "Alt": 1.23,
-        "Üst": 2.27
+        "Üst": 2.31
     },
-    "Göztepe - Çorum FK": {
-        "Alt": 2.02,
-        "Üst": 1.33
+    "Petrojet - Modern Sport Club": {
+        "Alt": 1.35,
+        "Üst": 1.96
     },
-    "Khaitan SC - AL Tadhamon": {
-        "Alt": 1.84,
-        "Üst": 1.41
+    "Cer. Cleopatra - El Ahly (Mıs)": {
+        "Alt": 1.51,
+        "Üst": 1.71
+    },
+    "Tru Juice - Montego Bay Utd": {
+        "Alt": 1.79,
+        "Üst": 1.45
+    },
+    "Dunbeholden - Arnett Gardens": {
+        "Alt": 1.87,
+        "Üst": 1.4
+    },
+    "Racing Utd - Mount Pleasant": {
+        "Alt": 1.76,
+        "Üst": 1.47
+    },
+    "AL Shorta - AL Jawiya": {
+        "Alt": 1.49,
+        "Üst": 1.73
+    },
+    "Nassaji Maz. - SN Abadan": {
+        "Alt": 1.26,
+        "Üst": 2.2
+    },
+    "AL Sahel SC - AL Qala": {
+        "Alt": 1.47,
+        "Üst": 1.76
+    },
+    "Nairea - Arar": {
+        "Alt": 1.64,
+        "Üst": 1.57
+    },
+    "Chainat - Police Tero": {
+        "Alt": 1.72,
+        "Üst": 1.5
+    },
+    "Cong An Nhan Dan - Bac Ninh": {
+        "Alt": 2.45,
+        "Üst": 1.53
+    },
+    "Gas Alshimal - AL Naft": {
+        "Alt": 5.01,
+        "Üst": 3.29
+    },
+    "Dayrout - EL Terasanah": {
+        "Alt": 2.04,
+        "Üst": 2.73
+    },
+    "El Sekka El Hadid - Farco": {
+        "Alt": 1.29,
+        "Üst": 3.13
     }
 }
