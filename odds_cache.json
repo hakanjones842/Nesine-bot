@@ -1,7 +1,7 @@
 {
     "AL Shorta - AL Jawiya": {
-        "Alt": 1.57,
-        "Üst": 1.64
+        "Alt": 1.5,
+        "Üst": 1.72
     },
     "Nassaji Maz. - SN Abadan": {
         "Alt": 1.26,
@@ -12,32 +12,32 @@
         "Üst": 1.77
     },
     "Nairea - Arar": {
-        "Alt": 1.82,
-        "Üst": 1.43
+        "Alt": 1.86,
+        "Üst": 1.41
     },
     "Chainat - Police Tero": {
         "Alt": 1.67,
         "Üst": 1.53
     },
     "Cong An Nhan Dan - Bac Ninh": {
-        "Alt": 2.49,
-        "Üst": 1.59
+        "Alt": 2.58,
+        "Üst": 1.62
     },
     "Gas Alshimal - AL Naft": {
-        "Alt": 5.66,
-        "Üst": 3.3
+        "Alt": 1.21,
+        "Üst": 3.37
     },
     "Dayrout - EL Terasanah": {
-        "Alt": 2.04,
-        "Üst": 2.73
+        "Alt": 2.05,
+        "Üst": 2.68
     },
     "El Sekka El Hadid - Farco": {
         "Alt": 1.29,
-        "Üst": 3.13
+        "Üst": 3.16
     },
     "Mega Sport Belqas - El Mansurah": {
-        "Alt": 1.32,
-        "Üst": 2.03
+        "Alt": 1.34,
+        "Üst": 1.99
     },
     "Proxy SC - El Daklyeh": {
         "Alt": 4.05,
@@ -60,31 +60,27 @@
         "Üst": 1.35
     },
     "AL Jazira (Bae) - AL Dhafra Scc": {
-        "Alt": 1.23,
-        "Üst": 2.09
+        "Alt": 1.2,
+        "Üst": 1.96
     },
     "AL Arabi (Bae) - Gulf": {
         "Alt": 1.85,
         "Üst": 1.41
     },
     "CA Bizertin - A Sakiet Edayer": {
-        "Alt": 1.11,
-        "Üst": 2.87
+        "Alt": 1.09,
+        "Üst": 3.02
     },
     "Stade Tunisien - Js Omrane": {
         "Alt": 1.31,
         "Üst": 2.06
     },
     "AL Zawraa - AL Karma": {
-        "Alt": 1.34,
-        "Üst": 2.0
+        "Alt": 1.32,
+        "Üst": 2.03
     },
     "F. Khuzestan - GOL Gohar": {
         "Alt": 1.19,
         "Üst": 2.44
-    },
-    "ESM Kolea - JSM Tiaret": {
-        "Alt": 1.33,
-        "Üst": 2.02
     }
 }
