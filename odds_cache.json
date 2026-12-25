@@ -1,24 +1,4 @@
 {
-    "Etehad Alreef - AL Hala": {
-        "Alt": 3.4,
-        "Üst": 1.87
-    },
-    "K. Marrakech - Fus Rabat": {
-        "Alt": 1.32,
-        "Üst": 2.04
-    },
-    "Baish - AL Safa": {
-        "Alt": 1.67,
-        "Üst": 1.54
-    },
-    "Al Tadhmon - AL Shabbab": {
-        "Alt": 1.64,
-        "Üst": 3.43
-    },
-    "USM Alger - MC Alger": {
-        "Alt": 1.2,
-        "Üst": 2.4
-    },
     "Bali Utd - Persebaya": {
         "Alt": 1.95,
         "Üst": 1.36
@@ -33,7 +13,7 @@
     },
     "Caerau Ely - Cardiff Draconians": {
         "Alt": 1.83,
-        "Üst": 3.46
+        "Üst": 3.49
     },
     "Buriram Utd - Bangkok Utd": {
         "Alt": 1.79,
@@ -52,27 +32,55 @@
         "Üst": 3.64
     },
     "Persijap Jepara - PSM Makassar": {
-        "Alt": 1.66,
-        "Üst": 1.55
+        "Alt": 1.7,
+        "Üst": 1.52
     },
     "PSS Sleman - Persija Jakarta": {
-        "Alt": 2.44,
-        "Üst": 3.31
+        "Alt": 2.42,
+        "Üst": 3.28
     },
     "Garuda Yaksa - Farmel": {
-        "Alt": 1.77,
-        "Üst": 1.47
+        "Alt": 1.8,
+        "Üst": 1.45
     },
     "Sheger Ketema - Welwalu Adigrat": {
-        "Alt": 4.54,
-        "Üst": 3.1
+        "Alt": 4.18,
+        "Üst": 3.04
     },
     "Barry Town - Penybont": {
-        "Alt": 1.72,
-        "Üst": 1.5
+        "Alt": 1.77,
+        "Üst": 1.47
     },
     "AL Jabil - AL Shoulla": {
         "Alt": 1.53,
         "Üst": 1.68
+    },
+    "Port - Uthai Thani": {
+        "Alt": 1.7,
+        "Üst": 3.32
+    },
+    "Muang Thong Utd - Chanthaburi": {
+        "Alt": 1.79,
+        "Üst": 1.45
+    },
+    "TP HO Chi Minh - Binh Phuoc": {
+        "Alt": 1.67,
+        "Üst": 1.54
+    },
+    "AL Lewaa Club - Jubbah Club": {
+        "Alt": 1.66,
+        "Üst": 1.54
+    },
+    "AL Arabi (Sar) - AL Rawdhah": {
+        "Alt": 1.37,
+        "Üst": 1.92
+    },
+    "Aston Villa - Leeds Utd": {
+        "Alt": 1.74,
+        "Üst": 1.59
+    },
+    "Club Brugge - Charleroi": {
+        "Alt": 2.73,
+        "Üst": 1.2
     }
 }
