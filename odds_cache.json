@@ -1,82 +1,94 @@
 {
-    "Bali Utd - Persebaya": {
-        "Alt": 1.95,
-        "Üst": 1.36
+    "Llantwit Major - Pontypridd Town": {
+        "Alt": 1.64,
+        "Üst": 3.46
     },
-    "Malut Utd - Dewa Utd": {
-        "Alt": 1.96,
-        "Üst": 1.35
+    "Carmarthen - Pontardawe T.": {
+        "Alt": 2.69,
+        "Üst": 3.65
     },
-    "W. S. Wanderers - Newcastle Utd Jets": {
-        "Alt": 2.98,
-        "Üst": 1.16
+    "Ynyshir Albions - Newport City": {
+        "Alt": 1.32,
+        "Üst": 3.78
     },
-    "Caerau Ely - Cardiff Draconians": {
-        "Alt": 1.83,
-        "Üst": 3.49
+    "Treowen Stars - Aberystwyth": {
+        "Alt": 1.89,
+        "Üst": 3.42
     },
-    "Buriram Utd - Bangkok Utd": {
-        "Alt": 1.75,
-        "Üst": 1.48
+    "Llanelli - Swansea U.": {
+        "Alt": 3.7,
+        "Üst": 1.9
     },
-    "Phrae Utd - Chiangma Utd": {
-        "Alt": 1.65,
-        "Üst": 1.56
+    "Brickfield Rangers - Gresford Ath": {
+        "Alt": 3.37,
+        "Üst": 1.9
     },
-    "Prachuap - Ayutthaya Utd": {
-        "Alt": 1.8,
-        "Üst": 1.44
+    "Penrhyncoch - Guilsfield": {
+        "Alt": 1.63,
+        "Üst": 3.47
     },
-    "SGB Kanchanaburi - Nongbua Pitc.": {
-        "Alt": 2.8,
-        "Üst": 3.66
+    "Rhyl - Bangor 1876": {
+        "Alt": 1.68,
+        "Üst": 3.43
     },
-    "Persijap Jepara - PSM Makassar": {
-        "Alt": 1.66,
-        "Üst": 1.54
+    "Bala Town - Llanuwchllyn": {
+        "Alt": 3.55,
+        "Üst": 2.06
     },
-    "PSS Sleman - Persija Jakarta": {
-        "Alt": 2.39,
-        "Üst": 3.28
+    "Buckley Town - Mold Alexandra": {
+        "Alt": 1.38,
+        "Üst": 3.71
     },
-    "Garuda Yaksa - Farmel": {
-        "Alt": 1.8,
-        "Üst": 1.45
+    "AL Nafit Maysan - Al Garaf": {
+        "Alt": 1.36,
+        "Üst": 1.94
     },
-    "Sheger Ketema - Welwalu Adigrat": {
-        "Alt": 4.23,
-        "Üst": 3.04
+    "H. Hempstead - Chesham Utd": {
+        "Alt": 1.73,
+        "Üst": 1.49
     },
-    "Barry Town - Penybont": {
-        "Alt": 1.77,
-        "Üst": 1.47
-    },
-    "AL Jabil - AL Shoulla": {
-        "Alt": 1.47,
-        "Üst": 1.77
-    },
-    "Port - Uthai Thani": {
-        "Alt": 1.72,
-        "Üst": 3.32
-    },
-    "Muang Thong Utd - Chanthaburi": {
-        "Alt": 1.79,
-        "Üst": 1.45
-    },
-    "TP HO Chi Minh - Binh Phuoc": {
-        "Alt": 1.69,
+    "Ballinamallard Utd - Moyola Park": {
+        "Alt": 1.68,
         "Üst": 1.53
     },
-    "AL Washm - AL Kawkab": {
-        "Alt": 1.95,
-        "Üst": 1.36
+    "U. Sp. Musulmane Oujda - C. Atlas Khenifra": {
+        "Alt": 3.33,
+        "Üst": 2.9
     },
-    "AL Lewaa Club - Jubbah Club": {
-        "Alt": 1.87,
-        "Üst": 1.4
+    "Sportive Boujaad - Mouloudia": {
+        "Alt": 4.06,
+        "Üst": 3.12
     },
-    "AL Arabi (Sar) - AL Rawdhah": {
-        "Alt": 1.37,
-        "Üst": 1.92
+    "KAC Kenitra - CRS Salmi": {
+        "Alt": 3.07,
+        "Üst": 2.85
+    },
+    "Newtown - Caersws": {
+        "Alt": 2.09,
+        "Üst": 3.32
+    },
+    "Porthmadog - Holyhead Hotspur": {
+        "Alt": 1.94,
+        "Üst": 1.37
+    },
+    "Llandudno - Colwyn Bay": {
+        "Alt": 1.43,
+        "Üst": 1.82
+    },
+    "Connah's - TNS": {
+        "Alt": 1.73,
+        "Üst": 1.49
+    },
+    "Caernarfon - Broughton": {
+        "Alt": 2.23,
+        "Üst": 1.25
+    },
+    "Haverfordwest C. - Ammanford": {
+        "Alt": 1.83,
+        "Üst": 1.43
+    },
+    "Holywell Town - Flint Town Utd": {
+        "Alt": 2.13,
+        "Üst": 1.29
     }
 }
