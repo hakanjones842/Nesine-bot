@@ -5,7 +5,7 @@
     },
     "Malut Utd - Dewa Utd": {
         "Alt": 1.96,
-        "Üst": 1.36
+        "Üst": 1.35
     },
     "W. S. Wanderers - Newcastle Utd Jets": {
         "Alt": 2.98,
@@ -16,8 +16,8 @@
         "Üst": 3.49
     },
     "Buriram Utd - Bangkok Utd": {
-        "Alt": 1.79,
-        "Üst": 1.45
+        "Alt": 1.75,
+        "Üst": 1.48
     },
     "Phrae Utd - Chiangma Utd": {
         "Alt": 1.65,
@@ -36,15 +36,15 @@
         "Üst": 1.54
     },
     "PSS Sleman - Persija Jakarta": {
-        "Alt": 2.46,
-        "Üst": 3.3
+        "Alt": 2.39,
+        "Üst": 3.28
     },
     "Garuda Yaksa - Farmel": {
         "Alt": 1.8,
         "Üst": 1.45
     },
     "Sheger Ketema - Welwalu Adigrat": {
-        "Alt": 4.18,
+        "Alt": 4.23,
         "Üst": 3.04
     },
     "Barry Town - Penybont": {
@@ -56,7 +56,7 @@
         "Üst": 1.77
     },
     "Port - Uthai Thani": {
-        "Alt": 1.7,
+        "Alt": 1.72,
         "Üst": 3.32
     },
     "Muang Thong Utd - Chanthaburi": {
@@ -64,23 +64,19 @@
         "Üst": 1.45
     },
     "TP HO Chi Minh - Binh Phuoc": {
-        "Alt": 1.72,
-        "Üst": 1.51
+        "Alt": 1.69,
+        "Üst": 1.53
+    },
+    "AL Washm - AL Kawkab": {
+        "Alt": 1.95,
+        "Üst": 1.36
     },
     "AL Lewaa Club - Jubbah Club": {
-        "Alt": 1.84,
-        "Üst": 1.42
+        "Alt": 1.87,
+        "Üst": 1.4
     },
     "AL Arabi (Sar) - AL Rawdhah": {
         "Alt": 1.37,
         "Üst": 1.92
-    },
-    "Aston Villa - Leeds Utd": {
-        "Alt": 1.74,
-        "Üst": 1.59
-    },
-    "Club Brugge - Charleroi": {
-        "Alt": 2.73,
-        "Üst": 1.2
     }
 }
