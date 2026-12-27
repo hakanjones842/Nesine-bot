@@ -1,28 +1,4 @@
 {
-    "CS Cartagines - Alajuelense": {
-        "Alt": 3.77,
-        "Üst": 3.06
-    },
-    "Kashiwa - Gamba Osaka": {
-        "Alt": 1.86,
-        "Üst": 1.41
-    },
-    "Melbourne City (K) - Sydney (K)": {
-        "Alt": 1.95,
-        "Üst": 1.36
-    },
-    "Adelaide Utd (K) - C. Coast Marin. (K)": {
-        "Alt": 1.69,
-        "Üst": 1.53
-    },
-    "Kashima - Yokohama": {
-        "Alt": 1.85,
-        "Üst": 1.41
-    },
-    "Melbourne City - Auckland": {
-        "Alt": 1.74,
-        "Üst": 1.59
-    },
     "Bhayangkara - Persik Kediri": {
         "Alt": 1.72,
         "Üst": 1.5
@@ -35,25 +11,29 @@
         "Alt": 1.51,
         "Üst": 1.72
     },
+    "Ratchaburi - Rasisalai Utd": {
+        "Alt": 3.69,
+        "Üst": 2.42
+    },
     "Chonburi - Sukhothai": {
         "Alt": 1.84,
         "Üst": 1.41
     },
     "Nakhon R. - Satun Utd": {
-        "Alt": 1.48,
-        "Üst": 1.74
+        "Alt": 1.5,
+        "Üst": 1.72
     },
     "Khon Kaen Utd - Uttaradit": {
-        "Alt": 1.97,
-        "Üst": 1.35
+        "Alt": 2.15,
+        "Üst": 3.33
     },
     "Modena - US Palermo": {
         "Alt": 1.7,
         "Üst": 1.63
     },
     "Sisaket Utd - Pattani": {
-        "Alt": 1.97,
-        "Üst": 1.35
+        "Alt": 1.94,
+        "Üst": 1.36
     },
     "Songkhla - Kasetsart": {
         "Alt": 1.72,
@@ -64,19 +44,31 @@
         "Üst": 1.69
     },
     "Persib Bandung - Psim Yogyakarta": {
-        "Alt": 2.68,
-        "Üst": 3.48
+        "Alt": 1.97,
+        "Üst": 1.35
     },
     "Negelle Arsi - Fasil Kenema": {
-        "Alt": 5.39,
-        "Üst": 3.34
+        "Alt": 5.33,
+        "Üst": 3.36
     },
     "Hearts - Hibernian": {
-        "Alt": 2.04,
-        "Üst": 1.41
+        "Alt": 2.08,
+        "Üst": 1.39
     },
     "BG Pathum Utd - Lamphun Warrior": {
         "Alt": 1.69,
         "Üst": 1.53
+    },
+    "Pattaya Dolphins Utd - Nakhon Pathom Utd": {
+        "Alt": 1.54,
+        "Üst": 1.66
+    },
+    "Kuching FA - Imigresen": {
+        "Alt": 1.75,
+        "Üst": 3.25
+    },
+    "Anderlecht - St. Truidense": {
+        "Alt": 2.17,
+        "Üst": 1.35
     }
 }
