@@ -1,82 +1,78 @@
 {
-    "KRC Genk - Lommel SK": {
-        "Alt": 2.69,
-        "Üst": 1.2
+    "Hassan Jdidi - RSB Berkane": {
+        "Alt": 1.29,
+        "Üst": 2.09
     },
-    "Sidama Bunna SC - Saint George SC": {
-        "Alt": 1.22,
-        "Üst": 1.25
+    "Mount Pleasant - Dunbeholden": {
+        "Alt": 3.31,
+        "Üst": 1.92
     },
-    "Basake Holy Stars - Aduana Stars": {
-        "Alt": 3.39,
-        "Üst": 2.83
+    "Humble Lions - Portmore Utd": {
+        "Alt": 3.79,
+        "Üst": 1.9
     },
-    "Karela Utd - Heart of Lions": {
-        "Alt": 2.01,
-        "Üst": 3.64
+    "Chapelton Maroons - Tivoli Gardens": {
+        "Alt": 1.7,
+        "Üst": 3.36
     },
-    "Dreams - Young Apostles": {
-        "Alt": 1.53,
-        "Üst": 1.68
+    "S. Farense - Portimonense": {
+        "Alt": 1.39,
+        "Üst": 1.89
     },
-    "Bechem Utd - Medeama SC": {
-        "Alt": 1.35,
-        "Üst": 1.98
+    "Montego Bay Utd - Racing Utd": {
+        "Alt": 3.46,
+        "Üst": 1.84
     },
-    "Dundela - Harland Wolff W.": {
-        "Alt": 2.3,
-        "Üst": 1.23
+    "Western S. W. (K) - Canberra Utd (K)": {
+        "Alt": 1.65,
+        "Üst": 1.55
     },
-    "Enppi Club - N. Bank Egypt": {
-        "Alt": 1.23,
-        "Üst": 2.27
-    },
-    "Santa Clara - Estrela": {
-        "Alt": 1.53,
-        "Üst": 1.83
-    },
-    "Al Sailiya - Muaither SC": {
-        "Alt": 2.14,
-        "Üst": 1.29
-    },
-    "AL Nassr - Al Wasl": {
-        "Alt": 2.63,
-        "Üst": 1.15
-    },
-    "AL Khalidiyah - Sitra Club": {
-        "Alt": 2.17,
-        "Üst": 1.27
-    },
-    "Al Muharraq - AL Hidd": {
+    "Sydney - Macarthur": {
         "Alt": 1.84,
-        "Üst": 1.41
+        "Üst": 1.52
     },
-    "U. Sp. Amal Tiznit - R. Casablanca": {
-        "Alt": 1.26,
-        "Üst": 2.2
+    "Arema - Persita Tangerang": {
+        "Alt": 1.35,
+        "Üst": 3.7
     },
-    "Al Merrikh (Sdn) - Kiyovu Sport": {
-        "Alt": 1.31,
-        "Üst": 2.06
+    "Pusamania Borneo - Madura Utd": {
+        "Alt": 1.69,
+        "Üst": 1.53
     },
-    "AC Cesena - AC Pisa": {
-        "Alt": 1.78,
-        "Üst": 1.56
+    "Ethiopian Insurance - Halaba Ketema": {
+        "Alt": 3.62,
+        "Üst": 3.1
     },
-    "Man. Utd - Nottingham F.": {
-        "Alt": 1.95,
-        "Üst": 1.46
+    "AL Tai - AL Jeel": {
+        "Alt": 1.71,
+        "Üst": 1.51
     },
-    "Ajel de Rufisque - AS Pikine": {
-        "Alt": 3.82,
-        "Üst": 2.88
+    "AL Jandal - AL Ula": {
+        "Alt": 1.68,
+        "Üst": 3.44
     },
-    "Stade de Mbour - Casa Sport": {
-        "Alt": 5.61,
-        "Üst": 3.13
+    "Stanway Rovers - Maldon & Tiptree": {
+        "Alt": 1.9,
+        "Üst": 1.39
     },
-    "US Ouakam - ASC Linguere": {
-        "Alt": 4.06,
-        "Üst": 2.98
+    "Arabi Doha - Lusail SC": {
+        "Alt": 2.49,
+        "Üst": 1.18
+    },
+    "Musanze - Bugesera": {
+        "Alt": 4.27,
+        "Üst": 3.18
+    },
+    "NEC - Vipers SC": {
+        "Alt": 4.86,
+        "Üst": 3.36
+    },
+    "Doma Utd - Shooting Stars": {
+        "Alt": 1.34,
+        "Üst": 2.0
+    },
+    "AL Anwar - AL Raed": {
+        "Alt": 1.6,
+        "Üst": 1.6
     }
 }
