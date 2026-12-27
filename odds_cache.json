@@ -1,31 +1,11 @@
 {
-    "Hassan Jdidi - RSB Berkane": {
-        "Alt": 1.29,
-        "Üst": 2.09
-    },
-    "Mount Pleasant - Dunbeholden": {
-        "Alt": 3.31,
-        "Üst": 1.92
-    },
-    "Humble Lions - Portmore Utd": {
-        "Alt": 3.79,
-        "Üst": 1.9
-    },
-    "Chapelton Maroons - Tivoli Gardens": {
-        "Alt": 1.7,
-        "Üst": 3.36
-    },
-    "S. Farense - Portimonense": {
-        "Alt": 1.39,
-        "Üst": 1.89
-    },
     "Montego Bay Utd - Racing Utd": {
-        "Alt": 3.46,
-        "Üst": 1.84
+        "Alt": 2.19,
+        "Üst": 3.48
     },
     "Western S. W. (K) - Canberra Utd (K)": {
-        "Alt": 1.65,
-        "Üst": 1.55
+        "Alt": 1.62,
+        "Üst": 1.59
     },
     "Sydney - Macarthur": {
         "Alt": 1.84,
@@ -40,8 +20,8 @@
         "Üst": 1.53
     },
     "Ethiopian Insurance - Halaba Ketema": {
-        "Alt": 3.62,
-        "Üst": 3.1
+        "Alt": 3.72,
+        "Üst": 3.09
     },
     "AL Tai - AL Jeel": {
         "Alt": 1.71,
@@ -72,7 +52,43 @@
         "Üst": 2.0
     },
     "AL Anwar - AL Raed": {
-        "Alt": 1.6,
-        "Üst": 1.6
+        "Alt": 1.57,
+        "Üst": 1.64
+    },
+    "Chichester City - Gosport": {
+        "Alt": 2.25,
+        "Üst": 3.62
+    },
+    "Uxbridge - Chertsey Town": {
+        "Alt": 1.88,
+        "Üst": 3.39
+    },
+    "Worcester City - Halesowen": {
+        "Alt": 1.65,
+        "Üst": 1.55
+    },
+    "Leatherhead - Carshalton": {
+        "Alt": 3.03,
+        "Üst": 3.65
+    },
+    "Cheshunt - Enfield Town": {
+        "Alt": 2.15,
+        "Üst": 3.34
+    },
+    "Cray Wanderers - AFC Whyteleafe": {
+        "Alt": 1.78,
+        "Üst": 3.63
+    },
+    "Brentwood Town - Aveley": {
+        "Alt": 3.59,
+        "Üst": 3.76
+    },
+    "Lewes - Welling Utd": {
+        "Alt": 1.69,
+        "Üst": 1.53
+    },
+    "Ramsgate - Chatham Town": {
+        "Alt": 2.28,
+        "Üst": 3.41
     }
 }
