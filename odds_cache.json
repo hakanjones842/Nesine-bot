@@ -1,51 +1,35 @@
 {
-    "Western S. W. (K) - Canberra Utd (K)": {
-        "Alt": 1.62,
-        "Üst": 1.59
-    },
-    "Sydney - Macarthur": {
-        "Alt": 1.84,
-        "Üst": 1.52
-    },
-    "Arema - Persita Tangerang": {
-        "Alt": 1.96,
-        "Üst": 1.35
-    },
     "Pusamania Borneo - Madura Utd": {
-        "Alt": 1.69,
-        "Üst": 1.53
+        "Alt": 1.78,
+        "Üst": 1.47
     },
     "Ethiopian Insurance - Halaba Ketema": {
-        "Alt": 3.76,
-        "Üst": 3.12
+        "Alt": 4.61,
+        "Üst": 3.17
     },
     "AL Tai - AL Jeel": {
-        "Alt": 1.54,
-        "Üst": 1.66
+        "Alt": 1.52,
+        "Üst": 1.7
     },
     "AL Jandal - AL Ula": {
-        "Alt": 1.68,
-        "Üst": 3.44
+        "Alt": 1.7,
+        "Üst": 3.38
     },
     "Stanway Rovers - Maldon & Tiptree": {
         "Alt": 1.9,
         "Üst": 1.39
     },
     "Arabi Doha - Lusail SC": {
-        "Alt": 2.37,
-        "Üst": 1.21
+        "Alt": 2.28,
+        "Üst": 1.23
     },
     "Musanze - Bugesera": {
-        "Alt": 4.27,
-        "Üst": 3.18
+        "Alt": 1.31,
+        "Üst": 2.07
     },
     "NEC - Vipers SC": {
-        "Alt": 1.3,
-        "Üst": 3.24
-    },
-    "Doma Utd - Shooting Stars": {
-        "Alt": 1.34,
-        "Üst": 2.0
+        "Alt": 1.29,
+        "Üst": 3.27
     },
     "AL Anwar - AL Raed": {
         "Alt": 1.57,
@@ -60,24 +44,24 @@
         "Üst": 3.39
     },
     "Worcester City - Halesowen": {
-        "Alt": 1.65,
-        "Üst": 1.55
+        "Alt": 1.71,
+        "Üst": 1.51
     },
     "Leatherhead - Carshalton": {
-        "Alt": 3.03,
-        "Üst": 3.65
+        "Alt": 2.99,
+        "Üst": 3.7
     },
     "Cheshunt - Enfield Town": {
         "Alt": 2.15,
-        "Üst": 3.34
+        "Üst": 3.4
     },
     "Cray Wanderers - AFC Whyteleafe": {
-        "Alt": 1.78,
-        "Üst": 3.63
+        "Alt": 1.9,
+        "Üst": 3.65
     },
     "Brentwood Town - Aveley": {
-        "Alt": 3.59,
-        "Üst": 3.76
+        "Alt": 3.58,
+        "Üst": 3.77
     },
     "Lewes - Welling Utd": {
         "Alt": 1.69,
@@ -88,11 +72,27 @@
         "Üst": 3.41
     },
     "Whitehawk - Eastbourne Bor.": {
-        "Alt": 1.64,
-        "Üst": 3.57
+        "Alt": 1.65,
+        "Üst": 3.59
     },
     "Dartford - Dulwich": {
         "Alt": 1.9,
         "Üst": 3.3
+    },
+    "Three Bridges - Burgess Hill": {
+        "Alt": 1.44,
+        "Üst": 3.67
+    },
+    "Wingate & Finchley - Albans City": {
+        "Alt": 1.34,
+        "Üst": 3.73
+    },
+    "Hornchurch - Boreham Wood": {
+        "Alt": 1.96,
+        "Üst": 1.35
+    },
+    "Worthing - Aldershot": {
+        "Alt": 2.36,
+        "Üst": 1.22
     }
 }
