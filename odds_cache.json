@@ -1,94 +1,98 @@
 {
-    "Kheybar K. - Esteghlal": {
-        "Alt": 1.28,
-        "Üst": 2.15
+    "Tottenham - Brighton": {
+        "Alt": 1.7,
+        "Üst": 1.63
     },
-    "AL Kawkab - Jerash Club": {
-        "Alt": 1.61,
-        "Üst": 1.59
+    "Hull City - Leeds Utd": {
+        "Alt": 1.63,
+        "Üst": 1.71
     },
-    "AL Bukayriyah - AL Najma": {
-        "Alt": 1.72,
-        "Üst": 1.5
+    "Swansea City - QPR": {
+        "Alt": 1.81,
+        "Üst": 1.53
     },
-    "Telecom Egypt - Entag Harby": {
-        "Alt": 4.51,
-        "Üst": 3.28
+    "Norwich City - Charlton": {
+        "Alt": 1.97,
+        "Üst": 1.44
     },
-    "Hetten - Mudhar": {
-        "Alt": 1.53,
-        "Üst": 1.67
+    "Bristol City - Stoke City": {
+        "Alt": 1.51,
+        "Üst": 1.85
     },
-    "Mes Shahr e B. - TS Tabriz": {
-        "Alt": 1.6,
-        "Üst": 1.84
+    "Millwall - Portsmouth": {
+        "Alt": 1.59,
+        "Üst": 1.74
     },
-    "AL Akhdood - AL Orubah": {
+    "Burnley - Lincoln City": {
+        "Alt": 1.59,
+        "Üst": 1.75
+    },
+    "Middlesbrough - Bolton": {
+        "Alt": 2.34,
+        "Üst": 1.29
+    },
+    "Derby County - Sheffield Utd": {
+        "Alt": 1.68,
+        "Üst": 1.65
+    },
+    "W. Bromwich - Preston": {
+        "Alt": 1.69,
+        "Üst": 1.65
+    },
+    "Watford - Wolverhampton": {
+        "Alt": 1.85,
+        "Üst": 1.51
+    },
+    "Plymouth - MK Dons": {
+        "Alt": 1.87,
+        "Üst": 1.41
+    },
+    "Barnsley - Burton Albion": {
+        "Alt": 2.12,
+        "Üst": 1.29
+    },
+    "Stockport - Huddersfield": {
+        "Alt": 1.82,
+        "Üst": 1.43
+    },
+    "Cambridge - Doncaster": {
+        "Alt": 1.49,
+        "Üst": 1.72
+    },
+    "S. Wednesday - Mansfield": {
+        "Alt": 2.0,
+        "Üst": 1.34
+    },
+    "Wigan Ath - Notts County": {
+        "Alt": 1.41,
+        "Üst": 1.85
+    },
+    "Wimbledon - Luton Town": {
+        "Alt": 2.09,
+        "Üst": 1.29
+    },
+    "Bromley - Oxford": {
+        "Alt": 1.83,
+        "Üst": 1.43
+    },
+    "Blackpool - Bradford": {
         "Alt": 1.59,
         "Üst": 1.61
     },
-    "Sharjah - Al Nasr Dubai": {
-        "Alt": 1.59,
-        "Üst": 1.6
+    "Wycombe - Stevenage": {
+        "Alt": 1.58,
+        "Üst": 1.63
     },
-    "Dubai Utd - Khor Fakkan": {
-        "Alt": 2.09,
-        "Üst": 1.3
+    "Leyton Orient - Leicester City": {
+        "Alt": 2.01,
+        "Üst": 1.34
     },
-    "ASM Oran - WA Tlemcen": {
-        "Alt": 1.36,
-        "Üst": 1.95
+    "Swindon Town - Exeter City": {
+        "Alt": 1.47,
+        "Üst": 1.77
     },
-    "Rc Kouba - GC Mascara": {
-        "Alt": 2.7,
-        "Üst": 2.86
-    },
-    "Jrb Taghit - USM Blida": {
-        "Alt": 1.37,
-        "Üst": 2.07
-    },
-    "RC Arbaa - Irb Sidi M Hamed Benali": {
-        "Alt": 1.33,
-        "Üst": 2.02
-    },
-    "MC EL Bayadh - ES Mostaganem": {
-        "Alt": 1.27,
-        "Üst": 3.21
-    },
-    "JSM Tiaret - NA Hussein Dey": {
-        "Alt": 1.38,
-        "Üst": 1.92
-    },
-    "MC Magra - AS Khroub": {
-        "Alt": 1.31,
-        "Üst": 2.06
-    },
-    "Nrb Nezla - CA Batna": {
-        "Alt": 1.46,
-        "Üst": 3.01
-    },
-    "MSP Batna - US Chaouia": {
-        "Alt": 1.29,
-        "Üst": 2.11
-    },
-    "JS Azazga - Paradou AC": {
-        "Alt": 1.36,
-        "Üst": 1.95
-    },
-    "MO Constantine - JS Djidjel": {
-        "Alt": 2.67,
-        "Üst": 2.84
-    },
-    "Nrb Beni Oulbene - USM Annaba": {
-        "Alt": 1.17,
-        "Üst": 3.52
-    },
-    "CR Beni Thour - JSM Skikda": {
-        "Alt": 1.28,
-        "Üst": 2.14
-    },
-    "Kagera Sugar - Pamba SC": {
-        "Alt": 1.29,
-        "Üst": 2.11
+    "York City - Fleetwood": {
+        "Alt": 1.96,
+        "Üst": 1.35
     }
 }
