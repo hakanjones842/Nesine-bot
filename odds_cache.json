@@ -1,11 +1,7 @@
 {
-    "Arnett Gardens - Cavalier": {
-        "Alt": 1.74,
-        "Üst": 1.48
-    },
     "Melbourne V. - Wellington P.": {
-        "Alt": 1.78,
-        "Üst": 1.57
+        "Alt": 1.75,
+        "Üst": 1.59
     },
     "Kheybar K. - Esteghlal": {
         "Alt": 1.28,
@@ -20,71 +16,87 @@
         "Üst": 1.5
     },
     "Hetten - Mudhar": {
-        "Alt": 1.42,
-        "Üst": 1.84
+        "Alt": 1.48,
+        "Üst": 1.74
     },
     "Mes Shahr e B. - TS Tabriz": {
         "Alt": 1.6,
-        "Üst": 1.8
+        "Üst": 1.84
     },
     "AL Akhdood - AL Orubah": {
         "Alt": 1.59,
         "Üst": 1.61
     },
     "Sharjah - Al Nasr Dubai": {
-        "Alt": 1.72,
-        "Üst": 1.5
+        "Alt": 1.75,
+        "Üst": 1.47
     },
     "Dubai Utd - Khor Fakkan": {
         "Alt": 1.91,
         "Üst": 1.38
     },
     "ASM Oran - WA Tlemcen": {
-        "Alt": 1.32,
-        "Üst": 2.03
+        "Alt": 1.39,
+        "Üst": 1.9
     },
     "Rc Kouba - GC Mascara": {
-        "Alt": 1.33,
-        "Üst": 2.02
-    },
-    "RC Arbaa - Irb Sidi M Hamed Benali": {
-        "Alt": 1.34,
-        "Üst": 2.0
-    },
-    "MC EL Bayadh - ES Mostaganem": {
-        "Alt": 1.29,
-        "Üst": 2.12
-    },
-    "JSM Tiaret - NA Hussein Dey": {
-        "Alt": 1.35,
-        "Üst": 1.96
-    },
-    "MC Magra - AS Khroub": {
-        "Alt": 1.46,
-        "Üst": 1.78
-    },
-    "MSP Batna - US Chaouia": {
-        "Alt": 1.35,
-        "Üst": 1.99
-    },
-    "MO Constantine - JS Djidjel": {
-        "Alt": 2.58,
-        "Üst": 2.76
-    },
-    "CR Beni Thour - JSM Skikda": {
-        "Alt": 1.61,
-        "Üst": 2.87
-    },
-    "Kampala C. - Airtel Kitara": {
-        "Alt": 2.68,
+        "Alt": 2.61,
         "Üst": 2.84
     },
+    "Jrb Taghit - USM Blida": {
+        "Alt": 1.4,
+        "Üst": 1.86
+    },
+    "RC Arbaa - Irb Sidi M Hamed Benali": {
+        "Alt": 1.38,
+        "Üst": 1.9
+    },
+    "MC EL Bayadh - ES Mostaganem": {
+        "Alt": 1.25,
+        "Üst": 3.24
+    },
+    "JSM Tiaret - NA Hussein Dey": {
+        "Alt": 1.4,
+        "Üst": 1.88
+    },
+    "MC Magra - AS Khroub": {
+        "Alt": 1.31,
+        "Üst": 2.06
+    },
+    "Nrb Nezla - CA Batna": {
+        "Alt": 1.54,
+        "Üst": 2.95
+    },
+    "MSP Batna - US Chaouia": {
+        "Alt": 1.29,
+        "Üst": 2.11
+    },
+    "JS Azazga - Paradou AC": {
+        "Alt": 1.41,
+        "Üst": 1.85
+    },
+    "MO Constantine - JS Djidjel": {
+        "Alt": 2.42,
+        "Üst": 2.76
+    },
+    "Nrb Beni Oulbene - USM Annaba": {
+        "Alt": 1.21,
+        "Üst": 3.41
+    },
+    "CR Beni Thour - JSM Skikda": {
+        "Alt": 1.31,
+        "Üst": 2.07
+    },
+    "Kampala C. - Airtel Kitara": {
+        "Alt": 1.29,
+        "Üst": 2.13
+    },
     "AL Arabi - AL Hussein Irbid": {
-        "Alt": 1.84,
-        "Üst": 1.42
+        "Alt": 1.91,
+        "Üst": 1.38
     },
     "AL Nasr - Samail SC": {
-        "Alt": 1.55,
-        "Üst": 1.65
+        "Alt": 1.59,
+        "Üst": 1.61
     }
 }
