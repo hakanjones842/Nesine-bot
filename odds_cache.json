@@ -1,27 +1,23 @@
 {
-    "Brisbane R. (K) - Perth Glory (K)": {
+    "Ürdün U20 - Lübnan U20": {
         "Alt": 1.53,
         "Üst": 1.69
     },
-    "Ürdün U20 - Lübnan U20": {
-        "Alt": 1.55,
-        "Üst": 1.65
-    },
     "Brisbane Roar - Perth Glory": {
-        "Alt": 1.8,
-        "Üst": 1.54
+        "Alt": 1.85,
+        "Üst": 1.51
     },
     "Buriram Utd - BG Pathum Utd": {
         "Alt": 1.84,
         "Üst": 1.41
     },
     "Chiangrai Utd - Port": {
-        "Alt": 1.64,
-        "Üst": 1.57
+        "Alt": 1.62,
+        "Üst": 1.59
     },
     "Kuching FA - Penang FA": {
-        "Alt": 2.01,
-        "Üst": 1.33
+        "Alt": 1.82,
+        "Üst": 1.43
     },
     "AL Saqer - Hajer Al Hasa": {
         "Alt": 1.44,
@@ -40,8 +36,8 @@
         "Üst": 1.84
     },
     "Team Cairo - Dayrout": {
-        "Alt": 1.29,
-        "Üst": 2.09
+        "Alt": 2.67,
+        "Üst": 2.82
     },
     "EL Terasanah - Tanta": {
         "Alt": 4.06,
@@ -68,31 +64,35 @@
         "Üst": 1.7
     },
     "Al Ahli Dubai - AL Ittihad K.": {
-        "Alt": 1.92,
-        "Üst": 1.37
+        "Alt": 1.88,
+        "Üst": 1.4
     },
     "AL Wahda - Hatta SC": {
-        "Alt": 2.01,
-        "Üst": 1.34
+        "Alt": 1.96,
+        "Üst": 1.35
     },
     "AL Nahda - Fanja": {
-        "Alt": 1.51,
-        "Üst": 1.71
+        "Alt": 1.53,
+        "Üst": 1.68
     },
     "Wa Mostaganem - USM EL Harrach": {
-        "Alt": 1.34,
-        "Üst": 1.99
+        "Alt": 1.35,
+        "Üst": 3.18
     },
     "MC Saida - ESM Kolea": {
-        "Alt": 1.32,
-        "Üst": 2.03
+        "Alt": 1.36,
+        "Üst": 1.94
     },
     "AL Hilal (Sdn) - Amagaju": {
-        "Alt": 1.63,
-        "Üst": 1.58
+        "Alt": 1.4,
+        "Üst": 2.14
     },
     "Fountain Gate - Geita Gold": {
         "Alt": 1.29,
         "Üst": 2.12
+    },
+    "Al Baqaa - Shabab AL Ordon": {
+        "Alt": 1.46,
+        "Üst": 1.78
     }
 }
