@@ -1,63 +1,39 @@
 {
-    "Auckland - Adelaide Utd": {
-        "Alt": 2.23,
-        "Üst": 1.33
-    },
-    "Kashima - Gamba Osaka": {
-        "Alt": 1.53,
-        "Üst": 1.68
-    },
-    "Newcastle Jets (K) - Wellington P. (K)": {
-        "Alt": 1.98,
-        "Üst": 1.35
-    },
-    "Golik North D. - Eastern Sports": {
-        "Alt": 2.32,
-        "Üst": 3.51
-    },
-    "W. S. Wanderers - Macarthur": {
-        "Alt": 2.43,
-        "Üst": 1.27
-    },
-    "Sagaing Utd - Yangon Utd": {
-        "Alt": 3.64,
-        "Üst": 1.83
-    },
     "AL Shoulla - AL Entesar": {
-        "Alt": 1.64,
-        "Üst": 1.57
+        "Alt": 1.66,
+        "Üst": 1.54
     },
     "AL Qwarah - Mudhar": {
-        "Alt": 1.71,
-        "Üst": 1.51
+        "Alt": 1.76,
+        "Üst": 1.47
     },
     "Defence Force - Adama City": {
-        "Alt": 4.31,
-        "Üst": 3.17
+        "Alt": 4.52,
+        "Üst": 3.11
     },
     "Millwall - Wolverhampton": {
         "Alt": 1.7,
         "Üst": 1.63
     },
     "AL Rayan - AL Ain": {
-        "Alt": 1.77,
-        "Üst": 1.47
+        "Alt": 1.78,
+        "Üst": 1.45
     },
     "Arar - AL Sahel SC": {
         "Alt": 1.55,
         "Üst": 1.65
     },
     "AL Gottah - Nairea": {
-        "Alt": 1.66,
-        "Üst": 1.54
+        "Alt": 1.7,
+        "Üst": 1.52
     },
     "AL Qala - Baish": {
         "Alt": 1.56,
         "Üst": 1.65
     },
     "Afief - AL Taraji Club": {
-        "Alt": 1.69,
-        "Üst": 1.53
+        "Alt": 1.72,
+        "Üst": 1.5
     },
     "Abha Club - AL Fateh SC": {
         "Alt": 1.61,
@@ -68,23 +44,39 @@
         "Üst": 1.74
     },
     "Halaba Ketema - Hawassa Kenema SC": {
-        "Alt": 1.25,
-        "Üst": 3.27
+        "Alt": 1.23,
+        "Üst": 3.25
     },
     "Coastal Union - Mbeya City": {
-        "Alt": 4.26,
-        "Üst": 3.19
+        "Alt": 1.32,
+        "Üst": 2.03
     },
     "Muaither SC - Al Mesaimeer": {
         "Alt": 1.98,
         "Üst": 1.35
     },
     "Gas Alshimal - Diyala": {
-        "Alt": 3.7,
-        "Üst": 3.21
+        "Alt": 3.72,
+        "Üst": 3.25
     },
     "Harland Wolff W. - Glenavon": {
         "Alt": 2.14,
         "Üst": 1.29
+    },
+    "Neom SC - Ahli Saudi": {
+        "Alt": 1.77,
+        "Üst": 1.47
+    },
+    "Briton Ferry - Haverfordwest C.": {
+        "Alt": 1.59,
+        "Üst": 1.62
+    },
+    "Penybont - Cambrian Clydach": {
+        "Alt": 2.11,
+        "Üst": 1.29
+    },
+    "Flint Town Utd - Llandudno": {
+        "Alt": 1.79,
+        "Üst": 1.45
     }
 }
