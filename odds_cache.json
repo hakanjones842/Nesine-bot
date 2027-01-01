@@ -1,82 +1,70 @@
 {
-    "AL Shoulla - AL Entesar": {
-        "Alt": 1.66,
-        "Üst": 1.54
+    "Loughgall - Queens Uni.": {
+        "Alt": 2.15,
+        "Üst": 1.28
     },
-    "AL Qwarah - Mudhar": {
-        "Alt": 1.76,
-        "Üst": 1.47
+    "Leeds Utd - Everton": {
+        "Alt": 1.44,
+        "Üst": 1.98
     },
-    "Defence Force - Adama City": {
-        "Alt": 4.52,
-        "Üst": 3.11
+    "Wellington P. - Newcastle Utd Jets": {
+        "Alt": 2.74,
+        "Üst": 1.2
     },
-    "Millwall - Wolverhampton": {
-        "Alt": 1.7,
-        "Üst": 1.63
-    },
-    "AL Rayan - AL Ain": {
-        "Alt": 1.78,
-        "Üst": 1.45
-    },
-    "Arar - AL Sahel SC": {
-        "Alt": 1.55,
-        "Üst": 1.65
-    },
-    "AL Gottah - Nairea": {
-        "Alt": 1.7,
-        "Üst": 1.52
-    },
-    "AL Qala - Baish": {
-        "Alt": 1.56,
-        "Üst": 1.65
-    },
-    "Afief - AL Taraji Club": {
-        "Alt": 1.72,
-        "Üst": 1.5
-    },
-    "Abha Club - AL Fateh SC": {
-        "Alt": 1.61,
-        "Üst": 1.59
-    },
-    "Wej Taif SC - Hetten": {
-        "Alt": 1.48,
-        "Üst": 1.74
-    },
-    "Halaba Ketema - Hawassa Kenema SC": {
-        "Alt": 1.23,
-        "Üst": 3.25
-    },
-    "Coastal Union - Mbeya City": {
-        "Alt": 1.32,
-        "Üst": 2.03
-    },
-    "Muaither SC - Al Mesaimeer": {
-        "Alt": 1.98,
+    "Sydney (K) - Brisbane R. (K)": {
+        "Alt": 1.97,
         "Üst": 1.35
     },
-    "Gas Alshimal - Diyala": {
-        "Alt": 3.72,
-        "Üst": 3.25
+    "Canberra Utd (K) - Melbourne V. (K)": {
+        "Alt": 1.51,
+        "Üst": 1.72
     },
-    "Harland Wolff W. - Glenavon": {
-        "Alt": 2.14,
-        "Üst": 1.29
+    "Western S. W. (K) - Adelaide Utd (K)": {
+        "Alt": 1.64,
+        "Üst": 1.57
     },
-    "Neom SC - Ahli Saudi": {
-        "Alt": 1.77,
-        "Üst": 1.47
+    "Eastern District - Lee Man Warriors": {
+        "Alt": 1.72,
+        "Üst": 3.38
     },
-    "Briton Ferry - Haverfordwest C.": {
-        "Alt": 1.59,
-        "Üst": 1.62
+    "Shan Utd - Yangon Royals": {
+        "Alt": 2.61,
+        "Üst": 3.37
     },
-    "Penybont - Cambrian Clydach": {
-        "Alt": 2.11,
-        "Üst": 1.29
+    "Sydney - Brisbane Roar": {
+        "Alt": 1.74,
+        "Üst": 1.59
     },
-    "Flint Town Utd - Llandudno": {
-        "Alt": 1.79,
-        "Üst": 1.45
+    "Hantharwady - Dagon": {
+        "Alt": 1.91,
+        "Üst": 1.38
+    },
+    "Kowloon City - Sha Tin": {
+        "Alt": 3.05,
+        "Üst": 3.65
+    },
+    "Lecce U20 - Empoli U20": {
+        "Alt": 1.86,
+        "Üst": 1.41
+    },
+    "Juventus U20 - Bologna U20": {
+        "Alt": 3.25,
+        "Üst": 3.69
+    },
+    "Bac Ninh - DH van Hien": {
+        "Alt": 1.73,
+        "Üst": 1.49
+    },
+    "Song Lam - PHO Hien": {
+        "Alt": 1.52,
+        "Üst": 1.71
+    },
+    "Cagliari - Genoa": {
+        "Alt": 1.35,
+        "Üst": 2.16
+    },
+    "Guilsfield - Newtown": {
+        "Alt": 1.81,
+        "Üst": 1.44
     }
 }
