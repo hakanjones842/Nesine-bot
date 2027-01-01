@@ -4,8 +4,8 @@
         "Üst": 1.33
     },
     "Kashima - Gamba Osaka": {
-        "Alt": 1.55,
-        "Üst": 1.65
+        "Alt": 1.53,
+        "Üst": 1.68
     },
     "Newcastle Jets (K) - Wellington P. (K)": {
         "Alt": 1.98,
@@ -13,7 +13,7 @@
     },
     "Golik North D. - Eastern Sports": {
         "Alt": 2.32,
-        "Üst": 3.52
+        "Üst": 3.51
     },
     "W. S. Wanderers - Macarthur": {
         "Alt": 2.43,
@@ -28,8 +28,8 @@
         "Üst": 1.57
     },
     "AL Qwarah - Mudhar": {
-        "Alt": 1.73,
-        "Üst": 1.49
+        "Alt": 1.71,
+        "Üst": 1.51
     },
     "Defence Force - Adama City": {
         "Alt": 4.31,
@@ -40,8 +40,12 @@
         "Üst": 1.63
     },
     "AL Rayan - AL Ain": {
-        "Alt": 1.73,
-        "Üst": 1.49
+        "Alt": 1.77,
+        "Üst": 1.47
+    },
+    "Arar - AL Sahel SC": {
+        "Alt": 1.55,
+        "Üst": 1.65
     },
     "AL Gottah - Nairea": {
         "Alt": 1.66,
@@ -51,17 +55,21 @@
         "Alt": 1.56,
         "Üst": 1.65
     },
+    "Afief - AL Taraji Club": {
+        "Alt": 1.69,
+        "Üst": 1.53
+    },
     "Abha Club - AL Fateh SC": {
         "Alt": 1.61,
         "Üst": 1.59
     },
     "Wej Taif SC - Hetten": {
-        "Alt": 1.56,
-        "Üst": 1.65
+        "Alt": 1.48,
+        "Üst": 1.74
     },
     "Halaba Ketema - Hawassa Kenema SC": {
-        "Alt": 1.27,
-        "Üst": 3.29
+        "Alt": 1.25,
+        "Üst": 3.27
     },
     "Coastal Union - Mbeya City": {
         "Alt": 4.26,
@@ -72,15 +80,11 @@
         "Üst": 1.35
     },
     "Gas Alshimal - Diyala": {
-        "Alt": 1.29,
-        "Üst": 2.14
+        "Alt": 3.7,
+        "Üst": 3.21
     },
     "Harland Wolff W. - Glenavon": {
         "Alt": 2.14,
-        "Üst": 1.28
-    },
-    "Neom SC - Ahli Saudi": {
-        "Alt": 1.8,
-        "Üst": 1.44
+        "Üst": 1.29
     }
 }
