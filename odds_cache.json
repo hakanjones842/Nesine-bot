@@ -1,22 +1,14 @@
 {
-    "Loughgall - Queens Uni.": {
-        "Alt": 2.15,
-        "Üst": 1.28
-    },
-    "Leeds Utd - Everton": {
-        "Alt": 1.44,
-        "Üst": 1.98
-    },
     "Wellington P. - Newcastle Utd Jets": {
         "Alt": 2.74,
         "Üst": 1.2
     },
     "Sydney (K) - Brisbane R. (K)": {
-        "Alt": 1.97,
-        "Üst": 1.35
+        "Alt": 2.93,
+        "Üst": 3.51
     },
     "Canberra Utd (K) - Melbourne V. (K)": {
-        "Alt": 1.51,
+        "Alt": 1.5,
         "Üst": 1.72
     },
     "Western S. W. (K) - Adelaide Utd (K)": {
@@ -48,12 +40,12 @@
         "Üst": 1.41
     },
     "Juventus U20 - Bologna U20": {
-        "Alt": 3.25,
-        "Üst": 3.69
+        "Alt": 3.4,
+        "Üst": 3.74
     },
     "Bac Ninh - DH van Hien": {
-        "Alt": 1.73,
-        "Üst": 1.49
+        "Alt": 1.62,
+        "Üst": 1.59
     },
     "Song Lam - PHO Hien": {
         "Alt": 1.52,
@@ -66,5 +58,29 @@
     "Guilsfield - Newtown": {
         "Alt": 1.81,
         "Üst": 1.44
+    },
+    "Mirandes - Cultural Leonesa": {
+        "Alt": 1.49,
+        "Üst": 1.73
+    },
+    "Milan U20 - Como 1907 U20": {
+        "Alt": 1.75,
+        "Üst": 1.47
+    },
+    "AL Rawdhah - Jerash Club": {
+        "Alt": 1.44,
+        "Üst": 1.8
+    },
+    "AL Nojoom - AL Arabi (Sar)": {
+        "Alt": 1.47,
+        "Üst": 1.76
+    },
+    "Melaka - Terengganu": {
+        "Alt": 1.94,
+        "Üst": 1.36
+    },
+    "AL Kawkab - AL Qous Club": {
+        "Alt": 1.6,
+        "Üst": 1.6
     }
 }
